@@ -9,6 +9,7 @@
   <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
 <link rel="stylesheet" href="styleTeori.css">
+<link rel="stylesheet" href="numerisk-integrasjon.css">
 </head>
 
 <body>
@@ -149,25 +150,112 @@
 <div class="example">
   <h3>Eksempel</h3>
 
-  <p>
-    For å bestemme integraler numerisk er det vanlig å dele opp arealet
-    mellom grafen og \(x\)-aksen i rektangler:
-  </p>
-
-  <img src="IntegralRek.png" alt="Numerisk integrasjon med rektangler" style="width: 70%;">
+  <p>Bestem integralet ved hjelp av numerisk integrasjon.</p>
 
   \[
-  \begin{aligned}
-  \int_{-1}^{7} f(x)\,dx \approx \sum f(x)\,\Delta x 
-  &= f(-1)\cdot 2 + f(1)\cdot 2 + f(3)\cdot 2 + f(5)\cdot 2 \\
-  &= \left(11+27+35+35\right)\cdot 2 = 108
-  \end{aligned}
+    \int_{-1}^7 \left(-x^2+8x+20\right)\,dx
   \]
+
+  <div class="solution">
+    <strong>Løsning</strong><br>
+Vi regner arealet av rektangler under grafen:
+    <img src="IntegralRek.png" alt="Areal under graf" style="width: 60%;">
+
+    \[
+    \int_{-1}^7 \left(-x^2+8x+20\right)\,dx \approx f(-1) \cdot 2 + f(1) \cdot 2 + f(3) \cdot 2 + f(5) \cdot 2 = 216
+    \]
+
+
+  </div>
 </div>
 
+<p>Simuleringen under viser viser flere måter å løse eksempelet ovenfor på.
+</p>
+
+<div id="numerisk-integrasjon">
+
+    <div class="ni-kontroller">
+
+        <div class="ni-funksjon">
+            \(f(x)=-x^2+8x+20\)
+        </div>
+
+        <label for="niN">
+            Antall rektangler:
+            <strong><i>N</i> = <span id="niNVerdi">4</span></strong>
+        </label>
+
+        <input type="range"
+               id="niN"
+               min="1"
+               max="100"
+               step="1"
+               value="4">
+
+        <div class="ni-knapper">
+
+            <button type="button"
+                    class="ni-aktiv"
+                    data-metode="venstre"
+                    aria-pressed="true">
+                Venstretilnærming
+            </button>
+
+            <button type="button"
+                    data-metode="midt"
+                    aria-pressed="false">
+                Midttilnærming
+            </button>
+
+            <button type="button"
+                    data-metode="hoyre"
+                    aria-pressed="false">
+                Høyretilnærming
+            </button>
+
+        </div>
+
+        <div class="ni-resultater">
+
+            <div>
+                Δ<i>x</i> =
+                <span id="niDx"></span>
+            </div>
+
+            <div class="ni-numerisk">
+                Numerisk verdi:
+                <strong id="niSum"></strong>
+            </div>
+
+            <div>
+                Eksakt verdi:
+                <span id="niEksakt"></span>
+            </div>
+
+            <div>
+                Avvik:
+                <span id="niAvvik"></span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="ni-grafikk">
+
+        <canvas id="niCanvas"
+                width="1400"
+                height="720"></canvas>
+
+    </div>
+
+</div>
+
+<script src="numerisk-integrasjon.js" defer></script>
+
 <p>
-  Ved å bruke programmering kan vi enkelt dele opp arealet i smalere
-  rektangler, og dermed enkelt finne en bedre tilnærming til integralet:
+  Med programmering kan vi enkelt bruke mange rektangler med en liten bredde \(\Delta x\),
+   og dermed finne en god tilnærming til integralet.
 </p>
 
 <div class="codebox">
@@ -175,14 +263,14 @@
 def f(x):
    return -x**2 + 8*x + 20 # Funksjonen som skal integrerers
 
-S = 0 # Startverdi for summen (integralet)
-x = -1 # Startverdi for x
-dx = 0.0001 # Rektangelbredde
+S = 0               # Startverdi for summen (integralet)
+x = -1              # Startverdi for x
+dx = 0.0001         # Rektangelbredde
 
 while x < 7:
-    S = S + f(x)*dx # Summen øker med arealet av et raktangel
-    x = x + dx # x-verdien øker
-print(S) # Skriver ut summen (integralet)
+    S = S + f(x)*dx           # Summen øker med arealet av et raktangel
+    x = x + dx                # x-verdien øker
+print(S)                      # Skriver ut summen (integralet)
 </pre>
 </div>
 </section>

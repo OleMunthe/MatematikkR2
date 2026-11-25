@@ -1,0 +1,131 @@
+#numerisk-integrasjon {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    max-width: 1100px;
+    margin: 0 auto;
+
+    font-family: Arial, sans-serif;
+}
+
+
+/* Kontroller */
+
+#numerisk-integrasjon .ni-kontroller {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    flex: 0 0 240px;
+    gap: 10px;
+}
+
+#numerisk-integrasjon .ni-funksjon {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+#numerisk-integrasjon label {
+    display: block;
+    font-size: 15px;
+}
+
+#numerisk-integrasjon input[type="range"] {
+    width: 200px;
+    margin: 0 0 10px;
+    cursor: pointer;
+}
+
+
+/* Knapper */
+
+#numerisk-integrasjon .ni-knapper {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    width: 200px;
+}
+
+#numerisk-integrasjon .ni-knapper button {
+    padding: 8px 12px;
+
+    border: 1px solid #94a3b8;
+    border-radius: 5px;
+
+    background: #f1f5f9;
+    color: #334155;
+
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+
+    cursor: pointer;
+}
+
+#numerisk-integrasjon .ni-knapper button:hover {
+    background: #e2e8f0;
+}
+
+#numerisk-integrasjon .ni-knapper button.ni-aktiv {
+    background: #27805b;
+    border-color: #27805b;
+    color: white;
+}
+
+
+/* Resultater */
+
+#numerisk-integrasjon .ni-resultater {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    margin-top: 12px;
+
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+#numerisk-integrasjon .ni-numerisk {
+    color: #27805b;
+}
+
+
+/* Grafikk */
+
+#numerisk-integrasjon .ni-grafikk {
+    flex: 1;
+    min-width: 0;
+}
+
+#numerisk-integrasjon canvas {
+    display: block;
+
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+
+    background: white;
+}
+
+
+/* Mobilvisning */
+
+@media (max-width: 650px) {
+
+    #numerisk-integrasjon {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    #numerisk-integrasjon .ni-kontroller {
+        flex: none;
+        width: 100%;
+    }
+
+    #numerisk-integrasjon .ni-grafikk {
+        width: 100%;
+    }
+}

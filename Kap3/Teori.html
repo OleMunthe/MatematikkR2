@@ -9,6 +9,8 @@
   <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
 <link rel="stylesheet" href="styleTeori.css">
+<link rel="stylesheet" href="rettvinklet-trekant.css">
+<link rel="stylesheet" href="sinusfunksjon.css">
 </head>
 
 <body>
@@ -141,15 +143,108 @@
 <section id="del-2">
 <h2>Enhetssirkelen</h2>
 
+<p>Sinus-, cosinus- og tangensverdier til en vinkel er definert slik:</p>
+        <img src="def.png" alt="..." style="width: 60%;">
+Simuleringen nedenfor viser hvordan verdiene endrer seg når vinkelen endres:
+
+<div id="rettvinklet-trekant">
+
+    <div class="rt-kontroller">
+
+        <label for="rtVinkel">
+            Vinkel:
+            <strong>
+                <em>v</em> = <span id="rtVinkelVerdi">30</span>°
+            </strong>
+        </label>
+
+        <input
+            type="range"
+            id="rtVinkel"
+            min="0"
+            max="90"
+            step="1"
+            value="30"
+        >
+
+        <!-- Sinus -->
+
+        <div class="rt-formel">
+
+            <span>sin <i>v</i> =</span>
+
+            <span class="rt-brok">
+                <span class="rt-teller rt-motstaaende"
+                      id="rtSinTeller"></span>
+
+                <span class="rt-nevner rt-hypotenus">2</span>
+            </span>
+
+            <span>≈</span>
+
+            <span id="rtSinVerdi"></span>
+
+        </div>
+
+        <!-- Cosinus -->
+
+        <div class="rt-formel">
+
+            <span>cos <i>v</i> =</span>
+
+            <span class="rt-brok">
+                <span class="rt-teller"
+                      id="rtCosTeller"></span>
+
+                <span class="rt-nevner rt-hypotenus">2</span>
+            </span>
+
+            <span>≈</span>
+
+            <span id="rtCosVerdi"></span>
+
+        </div>
+
+        <!-- Tangens -->
+
+        <div class="rt-formel">
+
+            <span>tan <i>v</i> =</span>
+
+            <span class="rt-brok">
+                <span class="rt-teller rt-motstaaende"
+                      id="rtTanTeller"></span>
+
+                <span class="rt-nevner"
+                      id="rtTanNevner"></span>
+            </span>
+
+            <span id="rtTanLikhet">≈</span>
+
+            <span id="rtTanVerdi"></span>
+
+        </div>
+
+    </div>
+
+    <div class="rt-grafikk">
+
+        <canvas
+            id="rtCanvas"
+            width="1000"
+            height="800"
+        ></canvas>
+
+    </div>
+
+</div>
+
+<script src="rettvinklet-trekant.js" defer></script>
+
 <div class="definition">
   <h3>Enhetssirkelen</h3>
 
-  <p>
-    Sinus og cosinus defineres utfra enhetssirkelen, altså en sirkel med
-    \(r=1\):
-  </p>
-
-  <img src="enhet.png" alt="Enhetssirkelen" style="width: 35%;">
+   <img src="enhet.png" alt="Enhetssirkelen" style="width: 35%;">
 
   <p>
     Trekanten til høyre viser sammenhengen mellom enhetssirkelen og
@@ -165,14 +260,65 @@
   \]
 
   <p>
-    hvor vi bruker at hypotenus \(=1\), siden \(r=1\).
+    hvor vi bruker at hypotenus \(= r=1\).
   </p>
 
   <p>
-En utvidelse av denne definisjonen er at sinus- og cosinusverdiene er henholdsvis \(y\)- og \(x\)-verdiene når vi roterer vinkelbeinet \(v\) grader/radianer opp fra \(x\)-aksen.
+En utvidelse av definisjonen til sinus og cosinus, er at sinus- og cosinusverdiene er henholdsvis \(y\)- og \(x\)-verdiene når vi roterer vinkelbeinet \(v\) grader/radianer opp fra \(x\)-aksen.
   </p>
 </div>
 
+
+ <link rel="stylesheet" href="enhetssirkel.css">
+
+<div id="enhetssirkel">
+
+    <div class="es-kontroller">
+
+        <label for="esVinkel">
+            Vinkel:
+            <strong>
+                \(v =\) <span id="esVinkelVerdi">30</span>°
+            </strong>
+        </label>
+
+        <input
+            type="range"
+            id="esVinkel"
+            min="0"
+            max="360"
+            step="1"
+            value="30"
+        >
+
+        <div class="es-cosinus">
+            cos <i>v</i> =
+            <span id="esCosVerdi">0,866</span>
+        </div>
+
+        <div class="es-sinus">
+            sin <i>v</i> =
+            <span id="esSinVerdi">0,500</span>
+        </div>
+
+    </div>
+
+    <div class="es-grafikk">
+
+        <canvas
+            id="esCanvas"
+            width="1000"
+            height="1000"
+        ></canvas>
+
+    </div>
+
+</div>
+
+<script src="enhetssirkel.js" defer></script>
+
+
+<h3>Eksakte verdier:</h3>
 <img src="eksakt.png" alt="Eksakte trigonometriske verdier" style="width: 35%;">
 
 <p>
@@ -350,9 +496,65 @@ For å slippe å skrive så mange parenteser, innfører vi føgende skrivemåte:
 
 <div class="definition">
   <h3>Sinusgraf</h3>
-
+Grafen til en sinusfunksjon er bestemt av 4 parametere:
+<ul>
+<li>\(A\): Amplituden</li>
+<li>\(p\): Perioden</li>
+<li>\(c\): Faseforskyvningen</li>
+<li>\(d\): Likevektslinja</li>
+</ul>
   <img src="sinoppskrift.png" alt="Sinusgraf" style="width: 45%;">
 </div>
+
+<p>Simuleringen nedenfor viser hvordan sinusfunksjonen endrer seg når vi endrer verdien på parameterne. </p>
+
+<div id="sinusfunksjon">
+
+    <div class="sf-kontroller">
+
+        <div id="sfFunksjonsuttrykk"></div>
+
+        <label for="sfA">
+            <i>A</i> = <span id="sfAVerdi">2</span>
+        </label>
+
+        <input type="range" id="sfA"
+               min="0" max="3" step="0.1" value="2">
+
+        <label for="sfP">
+            <i>p</i> = <span id="sfPVerdi">6</span>
+        </label>
+
+        <input type="range" id="sfP"
+               min="1" max="10" step="0.1" value="6">
+
+        <label for="sfC">
+            <i>c</i> = <span id="sfCVerdi">2</span>
+        </label>
+
+        <input type="range" id="sfC"
+               min="-4" max="4" step="0.1" value="2">
+
+        <label for="sfD">
+            <i>d</i> = <span id="sfDVerdi">1</span>
+        </label>
+
+        <input type="range" id="sfD"
+               min="-2" max="2" step="0.1" value="1">
+
+    </div>
+
+    <div class="sf-grafikk">
+
+        <canvas id="sfCanvas"
+                width="1400"
+                height="800"></canvas>
+
+    </div>
+
+</div>
+
+<script src="sinusfunksjon.js" defer></script>
 
 <div class="example">
   <h3>Eksempel</h3>
