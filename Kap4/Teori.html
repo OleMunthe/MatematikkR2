@@ -3,7 +3,7 @@
 <head>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta charset="UTF-8">
-  <title>Trigonometri</title>
+  <title>Romgeometri</title>
 
   <!-- MathJax -->
   <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
@@ -21,6 +21,7 @@
 <a href="#del-2">Skalar- og vektorprodukt</a>
 <a href="#del-3">Areal og volum</a>
 <a href="#del-4">Linjer og kurver</a>
+<a href="#del-45">Likningen for et plan</a>
 <a href="#del-5">Vinkler</a>
 <a href="#del-6">Avstander</a>
 <a href="#del-7">Kuleflate</a>
@@ -216,7 +217,8 @@
   \[
     \vec{u}\cdot\vec{v}
     =
-    |\vec{u}|\cdot|\vec{v}|\cdot\cos\alpha
+    |\vec{u}|\cdot|\vec{v}|\cdot\cos\alpha\;\;\text{ og }\;\;   \vec{u}\cdot\vec{v}
+    = u_xv_x + u_yv_y + u_zv_z
   \]
 
   <p>
@@ -250,7 +252,7 @@
   \]
 
   <p>
-    Fra enhetssirkelen ser vi at \(\alpha=150^{\text{o}}\).
+    Fra enhetssirkelen ser vi at \(\alpha=120^{\text{o}}\).
   </p>
 </div>
 
@@ -478,7 +480,7 @@
       =
       \frac{1}{2}|[-1,5,1]|
       =
-      \frac{\sqrt{(-1)^2+5^2+1^1}}{2}
+      \frac{\sqrt{(-1)^2+5^2+1^2}}{2}
       =
       \frac{\sqrt{27}}{2}
     \]
@@ -490,7 +492,7 @@
   <h3>Volum fra vektor- og skalarprodukt</h3>
   <img src="pyramide.png" alt="Pyramide" style="width: 35%;">
   <p>
-    Volumet av pyramiden \(ABCDT\) er
+    Volumet av pyramiden \(ABCDT\), hvor grunnflata \(ABCD\) er et parallellogram, er
   </p>
 
   \[
@@ -549,7 +551,7 @@
       =
       \frac{-1+0+3}{6}
       =
-      \frac{1}{2}
+      \frac{1}{3}
     \]
   </div>
 </div>
@@ -660,7 +662,7 @@
   <h3>Eksempel</h3>
 
   <p>
-    En ball sparkes på skrått. Etter \(t\) sekunder er posisjonen, målt i
+    En ball sparkes på skrå. Etter \(t\) sekunder er posisjonen, målt i
     meter, gitt ved vektorfunksjonen
   </p>
 
@@ -701,12 +703,14 @@
     Strekningen ballen tilbakelegger er arealet under grafen:
   </p>
   \[
-    s=\int_0^2 v(t)\,dx \approx 23 \text{ meter}
+    s=\int_0^2 v(t)\,dt \approx 23 \text{ meter}
   \]
 </div>
 </section>
 
-<section>
+
+
+<section id="del-45">
 <h2>Likningen for et plan</h2>
 
 <div class="definition">
@@ -817,7 +821,7 @@
 <h2>Vinkler</h2>
 
 <p>
-  Utgangspunktet for å finne vinkler er skalarprodukt, som sier at vinkelen
+  Utgangspunktet for å finne vinkler er skalarproduktet, som sier at vinkelen
   \(v\) mellom to vektorer \(\vec{a}\) og \(\vec{b}\) er gitt ved
 </p>
 
@@ -1038,7 +1042,7 @@
   <p>
     En kule har sentrum i \(S(1,2,3)\) og tangerer planet \(5x-11y+z=7\).
   </p>
-  <p> Bestem likningen til kula</p>
+  <p> Bestem likningen til kuleflata.</p>
 <div class="solution">
     <strong>Løsning</strong>
     <p>Radien er avstanden til planet:</p>

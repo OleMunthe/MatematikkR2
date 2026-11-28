@@ -169,7 +169,7 @@ Vi regner arealet av rektangler under grafen:
   </div>
 </div>
 
-<p>Simuleringen under viser viser flere måter å løse eksempelet ovenfor på.
+<p>Simuleringen under viser flere måter å løse eksempelet ovenfor på.
 </p>
 
 <div id="numerisk-integrasjon">
@@ -261,14 +261,14 @@ Vi regner arealet av rektangler under grafen:
 <div class="codebox">
 <pre>
 def f(x):
-   return -x**2 + 8*x + 20 # Funksjonen som skal integrerers
+   return -x**2 + 8*x + 20 # Funksjonen som skal integreres
 
 S = 0               # Startverdi for summen (integralet)
 x = -1              # Startverdi for x
 dx = 0.0001         # Rektangelbredde
 
 while x < 7:
-    S = S + f(x)*dx           # Summen øker med arealet av et raktangel
+    S = S + f(x)*dx           # Summen øker med arealet av et rektangel
     x = x + dx                # x-verdien øker
 print(S)                      # Skriver ut summen (integralet)
 </pre>
@@ -283,7 +283,7 @@ print(S)                      # Skriver ut summen (integralet)
 </p>
 
 <p>
-  I praktiske sammenhengene hvor vi kan bruke rekker,
+  I praktiske sammenhenger hvor vi kan bruke rekker,
   er det ofte mer riktig og/eller enklere å bruke integrasjon.
 </p>
 
@@ -315,10 +315,10 @@ print(S)                      # Skriver ut summen (integralet)
       107\,083
     \]
 
-    <p>Hvis utslippet reduseres kontinuerlig, blir totalt utslipp et integragral, som vi f.eks. kan løse med programmering:</p>
+    <p>Hvis utslippet reduseres kontinuerlig, blir totalt utslipp et integral, som vi f.eks. kan løse med programmering:</p>
 
     \[
-      \int_0^{10} 20\,000\cdot 0,85^x\,dx = 98\,835
+      \int_0^{10} 20\,000\cdot 0\text{,}85^x\,dx = 98\,835
     \]
 
     <p>
@@ -372,7 +372,7 @@ print(S)                      # Skriver ut summen (integralet)
     \]
 
   <p>
-        I tillegg til disse regelen, har vi noen nye regler i R2:
+        I tillegg til disse regelene, har vi noen nye regler i R2:
   </p>
 
    \[
@@ -462,7 +462,7 @@ print(S)                      # Skriver ut summen (integralet)
 Antiderivasjon er sentralt i mange praktiske sammenhenger, særlig i fysikk. 
 F.eks. kan vi utlede bevegelseslikningene med antiderivasjon:<br><br>
 
-Når akselerasjonen \(a\) er konstant, gir definisjon av akselerasjon (den deriverte av fart) og antiderivasjon uttrykket for fart:
+Når akselerasjonen \(a\) er konstant, gir definisjonen av akselerasjon (den deriverte av fart) og antiderivasjon uttrykket for fart:
 \[  a(t) = v'(t) \;\;\; \Rightarrow \;\;  v(t) = \int a \, dt = at + C \]
 I uttrykket over kan vi tolke integrasjonskonstanten \(C\) som startfart \(v_0\), altså er
 \[ v(t) = at + v_0 \]
@@ -475,7 +475,7 @@ hvor \(C=0\) siden startstrekningen er null.
       <img src="basehopper.png" alt="Basehopper" style="width: 42%;">
 En basehopper hopper fra Prekestolen. Ved \(t=0\) sekunder er farten null.<br><br>
 
-Akselerasjonen, målt i m/s\(^2\) er \(a\) = 9,81\(e^{-0\text{,}10 \cdot t}\).<br><br>
+Akselerasjonen, målt i m/s\(^2\), er \(a\) = 9,81\(e^{-0\text{,}10 \cdot t}\).<br><br>
 
 Bestem strekningen han har tilbakelagt etter 3,0 sekunder.
 
@@ -490,7 +490,7 @@ Strekningen er dermed
 hvor \(C\) = \(-\)981, slik at \(s(0)\) = 0 meter.
 
 Etter 3,0 sekunder er da strekningen
-\[ s(3)  = 981 \cdot e^{-0\text{,}10 \cdot t} + 98\text{,}1 \cdot t - 981 = 40 \text{ meter} \]
+\[ s(3)  = 981 \cdot e^{-0\text{,}10 \cdot 3} + 98\text{,}1 \cdot t - 981 = 40 \text{ meter} \]
 (uten luftmotstand ville strekningen vært 44 meter)
 </div>
 </div>
@@ -585,11 +585,11 @@ Etter 3,0 sekunder er da strekningen
     &=
     \ln x\cdot x^2
     -
-    \int \frac{x}{2}\,dx \\
+    \int x\,dx \\
     &=
     \ln x\cdot x^2
     -
-    \frac{x^2}{4}
+    \frac{x^2}{2}
     + C
     \end{aligned}
     \]
@@ -786,7 +786,7 @@ Variabelbytte kan forstås best ved å studere noen eksempler:
 
 <div class="note">
   <strong>Merk:</strong><br>
-Integralet for å bestemme overflateareal er ofte veldig vanskelig å løse, men hvis ikke grafen er veldig bratt, kan man bruke at det er litt mindre (men nesten det samme) som
+Integralet for å bestemme overflateareal er ofte veldig vanskelig å løse, men hvis grafen ikke er veldig bratt, kan man bruke at det er litt mer (men nesten det samme) som
 \[  
     A = 2\pi \int_a^b f(x)
     \sqrt{\left(f'(x)\right)^2+1}\,dx \approx  2\pi \int_a^b f(x) \,dx
