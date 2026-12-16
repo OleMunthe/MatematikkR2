@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="no">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Oppgaver – Trigonometri</title>
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" defer></script>
+        <link rel="stylesheet" href="styleOppgaver.css">
+    </head>
+    <body>
+        <nav class="side-menu" aria-label="Innholdsfortegnelse">
+            <a href="../index.html" class="back-link">👈 Tilbake til hovedsiden</a>
+            <a href="Teori.html" class="back-link">🧐 Til teorisiden</a>
+            <strong>Innhold</strong>
+            <a href="#del-1">Radianer</a>
+            <a href="#del-2">Enhetssirkelen</a>
+            <a href="#del-3">&quot;Enkle&quot; trigonometriske likninger</a>
+            <a href="#del-4">Trigonometriske identiteter</a>
+            <a href="#del-5">Trigonometriske funksjoner</a>
+            <a href="#del-6">Derivasjon og integrasjon</a>
+        </nav>
+        <main>
+            <button class="print-button" onclick="window.print()">🖨️ Skriv til PDF</button>
+            <h1>Oppgaver – Trigonometri</h1>
+
+            <section id="del-1">
+                <h2>Radianer</h2>
+
+                <article class="exercise" id="oppgave-3A1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <div class="subtask"><strong>a)</strong> Bestem radiantallet til \(\text{360}^{\text{o}}\), \(\text{180}^{\text{o}}\) og \(\text{90}^{\text{o}}\).</div>
+                    <div class="subtask"><strong>b)</strong> Bestem radiantallet til \(\text{45}^{\text{o}}\) og \(\text{30}^{\text{o}}\), og \(\text{135}^{\text{o}}\) og \(\text{60}^{\text{o}}\)</div>
+                    <figure><img src="3045.png" alt="3045" style="width: 222px;"></figure>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(2\pi\), \(\pi\) og \(\frac{\pi}{2}\)  &emsp;  <strong>b)</strong> \(\frac{\pi}{4}\) og \(\frac{\pi}{6}\), og \(\frac{3\pi}{4}\) og \(\frac{\pi}{3}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3A2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="packman.png" alt="packman" style="width: 155px;"></figure>
+                    <p>Bestem vinkelen \(v\) både i radianer og i grader.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(\frac{4}{3}\) radianer = \(\frac{720^{\text{o}}}{3\pi} \approx 76^{\text{o}}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3A3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Mellom Oslo og Roma er det ca. \(\text{17}^{\text{o}}\). Jordas radius er ca. 6400 km.</p>
+                    <figure><img src="roma.png" alt="roma" style="width: 132px;"></figure>
+                    <div class="subtask"><strong>a)</strong> Vis at radiantallet til vinkelen er omtrent 0,3.</div>
+                    <div class="subtask"><strong>b)</strong> Hvor langt er det fra Oslo til Roma i luftstrekning?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(17^{\text{o}}\frac{2\pi}{360^{\text{o}}}\) \(\approx\) \(17^{\text{o}}\frac{1}{60^{\text{o}}}\) \(\approx\) 0,3  
+                                &emsp;  <strong>b)</strong> \(6400 \cdot 0\text{,}3\) \approx 1900 km</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section id="del-2">
+                <h2>Enhetssirkelen</h2>
+
+                <article class="exercise" id="oppgave-3B1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="eksakt.png" alt="eksakt" style="width: 333px;"></figure>
+                    <p>Bruk pytagoras og figurene ovenfor til å utlede følgende:</p>
+                    <div class="display-math">\[
+                     \sin 30^{\text{o}} = \cos 60^{\text{o}} = \frac{1}{2} \;\;\;,\;\;\;
+                     \sin 60^{\text{o}} = \cos 30^{\text{o}} = \frac{\sqrt{3}}{2} \;\;\;,\;\;\;
+                     \sin 45^{\text{o}} = \cos 45^{\text{o}} = \frac{\sqrt{2}}{2}  
+                    \]</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Hint: I en 90-60-30-graders trekant er den korteste kateten halvparten av hypotenusen, og i en 90-45-45-graders trekant er katetene like lange.
+                                Bruk dette, og pytagoras, sammen med definisjonene, for å bestemme verdiene.
+                            </p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3B2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Figuren viser en vinkel \(v\) i enhetssirkelen.</p>
+                    <figure><img src="sin14.png" alt="sin14" style="width: 222px;"></figure>
+                    <p>Bestem \(\sin\) \(v\), \(\cos\) \(v\) og \(\tan\) \(v\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(\sin v = \frac{1}{4}\), \(\cos v = \frac{\sqrt{15}}{4}\) og \(\tan v = \frac{1}{\sqrt{15}}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3B3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem \(\sin\,v\) når \(\cos\,v\) = \(\frac{1}{4}\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(\frac{\sqrt{15}}{4}\) eller \(-\frac{\sqrt{15}}{4}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3B4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bruk enhetssirkelen til å forklare følgende sammenhenger:</p>
+                    <div class="display-math">\[\begin{aligned}
+                    	\sin(v) &amp;= \sin(\pi - v) \;\;\text{ og }\;\; \sin(v) =  \cos\left( \frac{\pi}{2} - v \right)\\
+                    	\cos(v) &amp;= -\cos(\pi - v) \;\;\text{ og }\;\; \cos(v) = \sin\left( \frac{\pi}{2} - v \right)
+                    \end{aligned}\]</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>*tegne forklaring*</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section id="del-3">
+                <h2>&quot;Enkle&quot; trigonometriske likninger</h2>
+
+                <article class="exercise" id="oppgave-3C1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Løs likningene når \(x\) \(\in\) [0, 2\(\pi\)].</p>
+                    <div class="math-grid">
+                        <div><strong>a)</strong> \(2\cos x = 1\)</div>
+                        <div><strong>b)</strong> \(2\cos x = -1\)</div>
+                        <div><strong>c)</strong> \(2\sin x = 1\)</div>
+                        <div><strong>d)</strong> \(2\cos 2x = 1\)</div>
+                        <div><strong>e)</strong> \(2\cos 2x = -1\)</div>
+                        <div><strong>f)</strong> \(2\sin 2x = \sqrt{3}\)</div>
+                        <div><strong>g)</strong> \(2\cos \left( \frac{x}{2} \right) = 1\)</div>
+                        <div><strong>h)</strong> \(2\cos \left( \frac{x}{2} \right) = -1\)</div>
+                        <div><strong>i)</strong> \(2\sin \left( \frac{x}{2} \right) = \sqrt{2}\)</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\frac{\pi}{3}\) eller \(\frac{5\pi}{3}\)  &emsp;  <strong>b)</strong> \(\frac{2\pi}{3}\) eller \(\frac{4\pi}{3}\)  
+                                &emsp;  <strong>c)</strong> \(\frac{\pi}{6}\) eller \(\frac{5\pi}{6}\)</p>
+                            <p><strong>d)</strong> \(\frac{\pi}{6}\), \(\frac{5\pi}{6}\), \(\frac{7\pi}{6}\) eller \(\frac{11\pi}{6}\)   &emsp;  <strong>e)</strong> \(\frac{\pi}{3}\), \(\frac{2\pi}{3}\), \(\frac{4\pi}{3}\) eller \(\frac{5\pi}{3}\)  &emsp;  <strong>f)</strong> \(\frac{\pi}{6}\), \(\frac{\pi}{3}\), \(\frac{7\pi}{6}\) eller \(\frac{4\pi}{3}\)</p>
+                            <p><strong>g)</strong> \(\frac{2\pi}{3}\)  &emsp;   &emsp;   &emsp;   &emsp;   &emsp;  <strong>h)</strong> \(\frac{4\pi}{3}\)  &emsp;   &emsp;   &emsp;   &emsp;   &emsp;  
+                                <strong>i)</strong> \(\frac{\pi}{2}\) eller \(\frac{3\pi}{2}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3C2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Løs likningene når \(x\) \(\in\) [0, 2].</p>
+                    <div class="math-grid">
+                        <div><strong>a)</strong> \(2\cos \pi x = 1\)</div>
+                        <div><strong>b)</strong> \(2\cos \pi x = -1\)</div>
+                        <div><strong>c)</strong> \(2\sin \pi x = 1\)</div>
+                        <div><strong>d)</strong> \(2\cos 2\pi x - 1 = 0\)</div>
+                        <div><strong>e)</strong> \(2\cos 2\pi x = 0\)</div>
+                        <div><strong>f)</strong> \(\tan \left( \frac{\pi x}{2} \right) + \sqrt{3} = 0\)</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\frac{1}{3}\) eller \(\frac{5}{3}\)  &emsp;  <strong>b)</strong> \(\frac{2}{3}\) eller \(\frac{4}{3}\)  
+                                &emsp;  <strong>c)</strong> \(\frac{1}{6}\) eller \(\frac{5}{6}\)</p>
+                            <p><strong>d)</strong> \(\frac{1}{6}\), \(\frac{5}{6}\), \(\frac{7}{6}\) eller \(\frac{11}{6}\)   &emsp;  <strong>e)</strong> \(\frac{1}{4}\), \(\frac{3}{4}\), \(\frac{5}{4}\) eller \(\frac{7}{4}\)  &emsp;  <strong>f)</strong> \(\frac{4}{3}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3C3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Løs likningene når \(x\) \(\in\) [0, 4].</p>
+                    <div class="math-grid">
+                        <div><strong>a)</strong> \(2\cos \left( \frac{\pi}{2}x + \pi \right) + 1 = 2\)</div>
+                        <div><strong>b)</strong> \(2\sin \left( \frac{\pi}{2}x + \pi \right) + 1 = 2\)</div>
+                        <div><strong>c)</strong> \(2\cos \left( \frac{\pi}{2}x - \pi \right) + 1 = 2\)</div>
+                        <div><strong>d)</strong> \(2\tan \left( \frac{\pi}{2}x - \pi \right) + 1 = 3\)</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\frac{4}{3}\) eller \(\frac{8}{3}\)  &emsp;  <strong>b)</strong> \(\frac{7}{3}\) eller \(\frac{11}{3}\)  
+                                &emsp;  <strong>c)</strong> \(\frac{4}{3}\) eller \(\frac{8}{3}\)  &emsp;  <strong>d)</strong> \(\frac{1}{2}\) eller \(\frac{5}{2}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3C4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Løs likningene når \(x\) \(\in\) [0, 2\(\pi\)].</p>
+                    <div class="math-grid">
+                        <div><strong>a)</strong> \(\cos x = \sin x\)</div>
+                        <div><strong>b)</strong> \(\cos x = -\sin x\)</div>
+                        <div><strong>c)</strong> \(\sin x = 1\)</div>
+                        <div><strong>d)</strong> \((\sin x)^2 = 1\)</div>
+                        <div><strong>e)</strong> \(\tan x = 1\)</div>
+                        <div><strong>f)</strong> \(\sin x + \sqrt{3}\cos x = 0\)</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\frac{\pi}{4}\) eller \(\frac{5\pi}{4}\)  &emsp;  <strong>b)</strong> \(\frac{3\pi}{4}\) eller \(\frac{7\pi}{4}\)  &emsp;  <strong>c)</strong> \(\frac{\pi}{2}\)</p>
+                            <p><strong>d)</strong> \(\frac{\pi}{2}\) eller \(\frac{3\pi}{2}\)  &emsp;  <strong>e)</strong> \(\frac{\pi}{4}\) eller \(\frac{5\pi}{4}\)  &emsp;  <strong>f)</strong> \(\frac{2\pi}{3}\) eller \(\frac{5\pi}{3}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3C5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Løs likningene når \(x\) \(\in\) [0, 4\(\pi\)].</p>
+                    <div class="math-grid">
+                        <div><strong>a)</strong> \(\cos x = \sin x\)</div>
+                        <div><strong>b)</strong> \(\cos x = -\sin x\)</div>
+                        <div><strong>c)</strong> \(\sin x = 1\)</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\frac{\pi}{4}\), \(\frac{5\pi}{4}\), \(\frac{9\pi}{4}\) eller \(\frac{13\pi}{4}\)  &emsp;  <strong>b)</strong> \(\frac{3\pi}{4}\), \(\frac{7\pi}{4}\), \(\frac{11\pi}{4}\) eller \(\frac{15\pi}{4}\)  &emsp;  <strong>c)</strong> \(\frac{\pi}{2}\) eller \(\frac{5\pi}{2}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3C6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Løs likningene når \(x\) \(\in\) [0, 360\(^\text{o}\)].</p>
+                    <div class="math-grid">
+                        <div><strong>a)</strong> \(\cos x = \sin x\)</div>
+                        <div><strong>b)</strong> \(\cos x = -\sin x\)</div>
+                        <div><strong>c)</strong> \(\sin x = 1\)</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(45^{\text{o}}\) eller \(225^{\text{o}}\)  &emsp;  <strong>b)</strong> \(135^{\text{o}}\) eller \(315^{\text{o}}\)  &emsp;  <strong>c)</strong> \(90^{\text{o}}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3C7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Du får vite at \(\sin\) 37\(^{\text{o}}\) = 0,60. Bruk dette til å løse likningene.</p>
+                    <div class="math-grid">
+                        <div><strong>a)</strong> \(\sin\) \(x\) = 0,60 når \(x\) \(\in\) [0, 360\(^{\text{o}}\)]</div>
+                        <div><strong>b)</strong> \(\sin\) \(x\) = \(-\)0,60 når \(x\) \(\in\) [0, 360\(^{\text{o}}\)]</div>
+                        <div><strong>c)</strong> \(\cos\) \(x\) = 0,60 når \(x\) \(\in\) [0, 360\(^{\text{o}}\)]</div>
+                        <div><strong>d)</strong> \(\cos\) \(x\) = 0,60 når \(x\) \(\in\) [\(-\)180\(^{\text{o}}\), 180\(^{\text{o}}\)]</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(37^{\text{o}}\) eller \(143^{\text{o}}\)  &emsp;  <strong>b)</strong> \(217^{\text{o}}\) eller \(323^{\text{o}}\)  &emsp;  <strong>c)</strong> \(53^{\text{o}}\) eller \(307^{\text{o}}\)  &emsp;  <strong>d)</strong> \(-53^{\text{o}}\) eller \(53^{\text{o}}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3C8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Gitt følgende likning:</p>
+                    <div class="display-math">\[ \sin x = a \;\;\;,\;\;\; x \in [0, 2\pi \rangle \]</div>
+                    <p>For hvilke verdier av \(a\) har likningen</p>
+                    <div class="math-grid">
+                        <div><strong>a)</strong> to løsninger</div>
+                        <div><strong>b)</strong> én løsning</div>
+                        <div><strong>c)</strong> ingen løsning?</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(-1 &lt; a &lt; 1\)  &emsp;  <strong>b)</strong> \(a=1\) eller \(a=-1\)  &emsp;  <strong>c)</strong> \(a&lt;-1\) eller \(a&gt;1\)</p>
+                            <p>NB: Husk at svaret må begrunnes på en prøve (f.eks. vha. enhetssirkelen).</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3C9">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem løsning<strong>ene</strong> av ulikheten</p>
+                    <div class="display-math">\[ 2\sin x &lt; 1 \;\;\;, \;\;\; x \in [0, 2\pi] \]</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(0\leq x&lt;\frac{\pi}{6}\) eller \(\frac{5\pi}{6}&lt;x\leq 2\pi\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3C10">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem løsning<strong>ene</strong> av ulikheten</p>
+                    <div class="display-math">\[ 4(\sin x)^2 &lt; 3 \;\;\;, \;\;\; x \in [0, 2\pi] \]</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(0\leq x &lt; \frac{\pi}{3}\) eller \(\frac{2\pi}{3} &lt; x &lt; \frac{4\pi}{3}\) eller \(\frac{5\pi}{3} &lt; x \leq 2\pi\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3C11">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem konvergensområdet til den uendelige geometriske rekka</p>
+                    <div class="display-math">\[ \frac{1}{2} + \cos x + 2(\cos x)^2 + 4(\cos x)^3 + \cdots \]</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Mellom \(0\) og \(2\pi\) er løsningene \(\frac{\pi}{3}&lt;x&lt;\frac{2\pi}{3}\) og \(\frac{4\pi}{3}&lt;x&lt;\frac{5\pi}{3}\)</p>
+                            <p>I tillegg er rekka = \(\frac{1}{2}\) hvis \(x=\frac{\pi}{2}\) eller \(x = \frac{3\pi}{2}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3C12">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem konvergensområdet til den uendelige geometriske rekka</p>
+                    <div class="display-math">\[ \cos x + 2\cos x \sin x + 4\cos x (\sin x)^2 + 8\cos x (\sin x)^3 + \cdots \]</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Mellom \(0\) og \(2\pi\) er løsningene \(0\leq x&lt;\frac{\pi}{6}\), \(\frac{5\pi}{6}&lt;x&lt;\frac{7\pi}{6}\) og \(\frac{11\pi}{6}&lt;x\leq 2\pi\)</p>
+                            <p>I tillegg er rekka = 0 hvis \(x=\frac{\pi}{2}\) eller \(x = \frac{3\pi}{2}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section id="del-4">
+                <h2>Trigonometriske identiteter</h2>
+
+                <article class="exercise" id="oppgave-3D1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bruk enhetsformelen til å bestemme \(\sin\) \(v\) når \(\cos\) \(v\) = \(\frac{1}{4}\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(\pm\frac{\sqrt{15}}{4}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3D2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bruk formlene for sum og differanse av vinkler til å bestemme</p>
+                    <div class="math-grid">
+                        <div><strong>a)</strong> \(\cos 15^{\text{o}}\)</div>
+                        <div><strong>b)</strong> \(\sin 15^{\text{o}}\)</div>
+                        <div><strong>c)</strong> \(\sin 75^{\text{o}}\)</div>
+                        <div><strong>d)</strong> \(\tan 75^{\text{o}}\)</div>
+                        <div><strong>e)</strong> \(\sin 165^{\text{o}}\)</div>
+                        <div><strong>f)</strong> \(\cos 165^{\text{o}}\)</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\frac{\sqrt{6} + \sqrt{2}}{4}\)  &emsp;  <strong>b)</strong>  \(\frac{\sqrt{6} - \sqrt{2}}{4}\)  &emsp;  <strong>c)</strong> \(\frac{\sqrt{6} + \sqrt{2}}{4}\)</p>
+                            <p><strong>d)</strong> \(2 + \sqrt{3}\)  &emsp;  <strong>e)</strong> \(\frac{\sqrt{6} - \sqrt{2}}{4}\)  &emsp;  <strong>f)</strong> \(-\frac{\sqrt{6} + \sqrt{2}}{4}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3D3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Løs likningene når \(x\) \(\in\) [0, 2\(\pi\)].</p>
+                    <div class="math-grid">
+                        <div><strong>a)</strong> \(\left( \sin x + \frac{1}{2} \right)\left( \cos x - \frac{\sqrt{3}}{2} \right) = 0\)</div>
+                        <div><strong>b)</strong> \(2\sin^2 x + \sin x - 1 = 0\)</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\frac{\pi}{6}\), \(\frac{7\pi}{6}\) eller \(\frac{11\pi}{6}\)  &emsp;  <strong>b)</strong> \(\frac{3\pi}{2}\), \(\frac{\pi}{6}\) eller \(\frac{5\pi}{6}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3D4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Løs likningene når \(x\) \(\in\) [0, 2\(\pi\)].</p>
+                    <div class="math-grid">
+                        <div><strong>a)</strong> \(\cos x \left(2\cos x + 1 \right) = 0\)</div>
+                        <div><strong>b)</strong> \(2\sin^2 x = \sin x\)</div>
+                        <div><strong>c)</strong> \(1 - \sin^2 x = 0\)</div>
+                        <div><strong>d)</strong> \(\cos^2 x - \cos x = 0\)</div>
+                        <div><strong>e)</strong> \(1 - \sin^2 x - \cos x = 0\)</div>
+                        <div><strong>f)</strong> \(\cos^2 x - \sin x = 1\)</div>
+                        <div><strong>g)</strong> \(\cos^2 x - \sin^2 x = 0\)</div>
+                        <div><strong>h)</strong> \(\cos^2 x - \sin^2 x = 1\)</div>
+                        <div><strong>i)</strong> \(\cos^2 x - \sin^2 x = -1\)</div>
+                        <div><strong>j)</strong> \(5\cos^2 x + \sin^2 x = 2\)</div>
+                        <div><strong>k)</strong> \(\cos^2x + \sin x + 1 = 0\)</div>
+                        <div><strong>l)</strong> \(\cos^2 x + 2\cos x = 0\)</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\frac{\pi}{2}\), \(\frac{3\pi}{2}\), \(\frac{2\pi}{3}\) eller \(\frac{4\pi}{3}\)  
+                                &emsp;  <strong>b)</strong> \(0\), \(2\pi\), \(\frac{\pi}{6}\) eller \(\frac{5\pi}{6}\)  &emsp;  <strong>c)</strong> \(\frac{\pi}{2}\) eller \(\frac{3\pi}{2}\)</p>
+                            <p><strong>d)</strong> \(\frac{\pi}{2}\), \(\frac{3\pi}{2}\), \(0\) eller \(2\pi\)  &emsp;  <strong>e)</strong> \(\frac{\pi}{2}\), \(\frac{3\pi}{2}\), \(0\) eller \(2\pi\) 
+                                 &emsp;  <strong>f)</strong> \(0\), \(\pi\), \(\frac{3\pi}{2}\) eller \(2\pi\)</p>
+                            <p><strong>g)</strong> \(\frac{\pi}{4}\), \(\frac{3\pi}{4}\), \(\frac{5\pi}{4}\) eller \(\frac{7\pi}{4}\)  &emsp;  <strong>h)</strong> \(0\), \(\pi\) eller \(2\pi\)  
+                                &emsp;  <strong>i)</strong> \(\frac{\pi}{2}\) eller \(\frac{3\pi}{2}\)</p>
+                            <p><strong>j)</strong> \(\frac{\pi}{3}\), \(\frac{2\pi}{3}\), \(\frac{4\pi}{3}\) eller \(\frac{5\pi}{3}\)  &emsp;  <strong>k)</strong> \(\frac{3\pi}{2}\)  
+                                &emsp;  <strong>l)</strong> \(\frac{\pi}{2}\) eller \(\frac{3\pi}{2}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3D5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <div class="subtask"><strong>a)</strong> Vis at \(\sin 2x\) = \(2\sin x \cos x\) og at \(\cos 2x\) = \(2\cos^2x\) \(-\) 1.</div>
+                    <div class="subtask"><strong>b)</strong> Vis at \(\sin 2x + 2\sin^2x = 0\) kan skrives som \(\sin x (\cos x + \sin x) = 0\)</div>
+                    <div class="subtask"><strong>c)</strong> Løs likningen i oppgave <strong>b)</strong> når \(x\) \(\in\) [0, 2\(\pi\)].</div>
+                    <div class="subtask"><strong>d)</strong> Løs likningen i oppgave <strong>b)</strong> når \(x\) \(\in\) [\(-\pi\), \(\pi\)].</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> Hint: Sett \(u=v=x\) i formlene for \(\sin(u+v)\) og \(\cos(u+v)\)</p>
+                            <p><strong>b)</strong> Hint: Bruk den første formelen fra a).</p>
+                            <p><strong>c)</strong> \(0\), \(\pi\), \(2\pi\), \(\frac{3\pi}{4}\) eller \(\frac{7\pi}{4}\)</p>
+                            <p><strong>d)</strong> \(-\pi\), \(0\), \(\pi\), \(-\frac{\pi}{4}\) eller \(\frac{3\pi}{4}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3D6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <div class="subtask"><strong>a)</strong> Uttrykk \(\sin(2x)\) og \(\cos(2x)\) ved hjelp av \(\sin(x)\) og \(\cos(x)\).</div>
+                    <div class="subtask"><strong>b)</strong> Vis at \(\sin(3x)\) = 3\(\sin(x)\) \(-\) 4\(\sin^3(x)\).</div>
+                    <div class="subtask"><strong>c)</strong> Uttrykk \(\cos^4(x)\) \(-\) \(\sin^4(x)\) så enkelt som mulig.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> se <span data-oppgave-ref="3D5">3D5</span>a).  &emsp;  <strong>b)</strong> Hint: \(\sin(2x+x) = \sin(2x)\cos(x)+\cos(2x)\sin(x)\)  &emsp;  <strong>c)</strong> \(\cos 2x\)</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section id="del-5">
+                <h2>Trigonometriske funksjoner</h2>
+
+                <article class="exercise" id="oppgave-3E1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem sinusuttrykk for grafene nedenfor.</p>
+                    <figure><img src="sinGraf.png" alt="sinGraf" style="width: 402px;"></figure>
+                    <figure><img src="sinGraf2.png" alt="sinGraf2" style="width: 402px;"></figure>
+                    <figure><img src="sinGraf3.png" alt="sinGraf3" style="width: 402px;"></figure>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p> \(f(x) = \frac{1}{2}\sin\left( 2x - \frac{5\pi}{4} \right) + \frac{3}{2}\) eller \(f(x) = \frac{1}{2}\sin\left( 2x + \frac{3\pi}{4} \right) + \frac{3}{2}\)</p>
+                            <p> \(g(x) = \sin\left( 2x - \frac{3\pi}{2} \right) + 1\) eller \(g(x) = \sin\left( 2x + \frac{\pi}{2} \right) + 1\)</p>
+                            <p> \(h(x) = \frac{3}{2}\sin\left( \frac{\pi}{2}x - \frac{3\pi}{2} \right) + \frac{1}{2}\) eller \(h(x) = \frac{3}{2}\sin\left( \frac{\pi}{2}x + \frac{\pi}{2} \right) + \frac{1}{2}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3E2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem cosinusuttrykk for grafene i oppgave <span data-oppgave-ref="3E1">3E1</span>.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p> \(f(x) = \frac{1}{2}\cos\left( 2x - \frac{7\pi}{4} \right) + \frac{3}{2}\) eller \(f(x) = \frac{1}{2}\cos\left( 2x + \frac{\pi}{4} \right) + \frac{3}{2}\)</p>
+                            <p> \(g(x) = \cos\left( 2x \right) + 1\) eller \(g(x) = \cos\left( 2x \pm 2\pi \right) + 1\)</p>
+                            <p> \(h(x) = \frac{3}{2}\cos\left( \frac{\pi}{2}x \right) + \frac{1}{2}\) eller \(h(x) = \frac{3}{2}\cos\left( \frac{\pi}{2}x \pm 2\pi \right) + \frac{1}{2}\)</p>
+                            <p>NB: Det er uendelig mange svar her.</p>
+                            <p>Jeg har inkludert de vanligste/enkleste/mest naturlige (?)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3E3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Tegn en skisse av grafen til \(f\).</p>
+                    <div class="subtask"><strong>a)</strong> \(f(x) = 2\sin 2\pi x - 1\) \(\;\;\;\;\) <strong>b)</strong> \(\;\,\) \(f(x) = 2\sin (4\pi x - \pi)\)</div>
+                    <div class="subtask"><strong>c)</strong> \(f(x) = 2\cos 2\pi x - 1\) \(\;\;\;\;\) <strong>d)</strong> \(\;\,\) \(f(x) = 2\sin 2x - 1\)</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Hint: Bestem og tegn inn et toppunkt og et bunnpunkt.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3E4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En bøye beveger seg opp og ned med bølgene. I løpet av 4 s vil bøyen bevege seg 2,4 m i vertikal retning fra det høyeste punktet til det laveste punktet.</p>
+                    <figure><img src="bøye.png" alt="bøye" style="width: 340px;"></figure>
+                    <p>La \(f(t)\) være høyden til bøyen (i meter) over likevektslinjen ved tidspunktet \(t\) (målt i sekunder). Anta at bøyen er på sitt høyeste punkt når \(t\) = 0.</p>
+                    <div class="subtask"><strong>a)</strong> Bestem et uttrykk for \(f(t)\).</div>
+                    <div class="subtask"><strong>b)</strong> Når er bøyen 0,6 m over likevektslinja i løpet av de 10 første sekundene?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> F.eks. \(f(t) = 1\text{,}2\cos\left( \frac{\pi}{4}\cdot t \right)\)  &emsp;  <strong>b)</strong> 1,3 s, 6,7 s og 9,3 s</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3E5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bruk formelen</p>
+                    <div class="display-math">\[ \sin(u + v) = \sin u \cdot \cos v + \sin v \cdot \cos u \]</div>
+                    <p>til å skrive \(f\) fra oppgave <span data-oppgave-ref="3E1">3E1</span> på formen</p>
+                    <div class="display-math">\[ f(x) = a \cdot \sin kx + b \cdot \cos kx + d \]</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(f(x) = \frac{\sqrt{2}}{4}\cos 2x-\frac{\sqrt{2}}{4}\sin 2x + \frac{3}{2}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3E6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Skriv \(f\) på formen</p>
+                    <div class="display-math">\[ f(x) = A \cdot \sin \left( kx + \varphi \right) + d \]</div>
+                    <div class="subtask"><strong>a)</strong> \(f(x) = \sqrt{3} \sin 2x + \cos 2x\)</div>
+                    <div class="subtask"><strong>b)</strong> \(f(x) = \sin x + \cos x\)</div>
+                    <div class="subtask"><strong>c)</strong> \(f(x) = \sqrt{3} \sin 3x - \cos 3x\)</div>
+                    <div class="subtask"><strong>d)</strong> \(f(x) = 5 \sin 3x - 5 \cos 3x - 7\)</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(f(x) = 2\sin\left( 2x + \frac{\pi}{6} \right)\)  &emsp;  <strong>b)</strong> \(f(x) = \sqrt{2}\sin\left( x + \frac{\pi}{4} \right)\)</p>
+                            <p><strong>c)</strong> \(f(x) = 2 \sin\left( 3x - \frac{\pi}{6} \right)\)  &emsp;  <strong>d)</strong> \(f(x) = 5\sqrt{2} \sin\left( 3x - \frac{\pi}{4} \right) -7\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3E7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Tegn skisser av grafene til \(f\) og \(g\) gitt ved</p>
+                    <div class="display-math">\[ f(x) = \sin^2 x \;\; \text{og} \;\; g(x) = \cos^2 x \]</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Begge funksjonene svinger mellom 0 og 1, har amplitude \(\frac{1}{2}\), likevektslinje \(y=\frac{1}{2}\) og periode \(\pi\).</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3E8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="sinx2sin2x.png" alt="sinx2sin2x" style="width: 321px;"></figure>
+                    <div class="display-math">\[ f(x) = \sin(x^2) \;\;\; \text{ og } \;\;\; g(x) = \sin\left( \frac{2}{x} \right) \]</div>
+                    <p>Hvilken av grafene hører til \(f\) og hvilken hører til \(g\)?</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Rød: \(f(x)\)  &emsp;  Blå: \(g(x)\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3E9">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>To funksjoner er gitt ved</p>
+                    <div class="display-math">\[ f(x) = \sin x \;\;\; \text{ og } \;\;\; g(x) = \cos 2x \]</div>
+                    <div class="subtask"><strong>a)</strong> Tegn grafene til \(f\) og \(g\) i samme grafikkfelt.</div>
+                    <p>En annen funksjon er gitt ved</p>
+                    <div class="display-math">\[ h(x) = \sin x + \cos 2x \]</div>
+                    <div class="subtask"><strong>b)</strong> Tegn grafen til \(h\). Bruk grafen til å bestemme perioden til \(h\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> ...  &emsp;  <strong>b)</strong> ...  &emsp;  Periode: \(2\pi\)</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section id="del-6">
+                <h2>Derivasjon og integrasjon</h2>
+
+                <article class="exercise" id="oppgave-3F1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Deriver funksjonene.</p>
+                    <div class="math-grid">
+                        <div><strong>a)</strong> \(a(x) = 2 \cos 3x\)</div>
+                        <div><strong>b)</strong> \(b(x) = 2 \sin 3x\)</div>
+                        <div><strong>c)</strong> \(c(x) = 2 \cos x^2 + 3x\)</div>
+                        <div><strong>d)</strong> \(d(x) = \cos (2x + 3)\)</div>
+                        <div><strong>e)</strong> \(e(x) = \sin (x^2 + 3x)\)</div>
+                        <div><strong>f)</strong> \(f(x) = 2 \cos^2 x + 3x\)</div>
+                        <div><strong>g)</strong> \(g(x) = e^{-x} \cdot \cos 3x\)</div>
+                        <div><strong>h)</strong> \(h(x) = \sin \left( e^{-x^2+x}\right)\)</div>
+                        <div><strong>i)</strong> \(i(x) = 2\pi \cos(x - \pi)\)</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(-6\sin 3x\)  &emsp;  <strong>b)</strong> \(6 \cos 3x\)  &emsp;  <strong>c)</strong> \(-4x \sin x^2 + 3\)</p>
+                            <p><strong>d)</strong> \(-2\sin(2x+3)\)  &emsp;  <strong>e)</strong> \((2x+3)\cos(x^2+3x)\)</p>
+                            <p><strong>f)</strong> \(-4\sin x \cos x +3\)  &emsp;  <strong>g)</strong> \(-e^{-x}\cdot \cos 3x - 3e^{-x}\sin 3x\)</p>
+                            <p><strong>h)</strong> \((-2x+1)e^{-x^2+x}\cos\left( e^{-x^2+x} \right)\)  &emsp;  <strong>i)</strong> \(-2\pi\sin(x-\pi)\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3F2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem integralene.</p>
+                    <div class="math-grid">
+                        <div><strong>a)</strong> \(\int \sin 2x \, dx\)</div>
+                        <div><strong>b)</strong> \(\int \cos \frac{x}{2} \, dx\)</div>
+                        <div><strong>c)</strong> \(\int 2\sin(2x+1) \, dx\)</div>
+                        <div><strong>d)</strong> \(\int \frac{\cos(2-x)}{3} \, dx\)</div>
+                        <div><strong>e)</strong> \(\int 2x \sin x^2 \, dx\)</div>
+                        <div><strong>f)</strong> \(\int 2\cos\left( \frac{2\pi}{3}(x-1) \right) \, dx\)</div>
+                        <div><strong>g)</strong> \(\int x \sin 2x \, dx\)</div>
+                        <div><strong>h)</strong> \(\int x \cos \frac{x}{2} \, dx\)</div>
+                        <div><strong>i)</strong> \(\int x\sin x^2 \, dx\)</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(-\frac{\cos 2x}{2} + C\)  &emsp;  <strong>b)</strong> \(2\sin \frac{x}{2} + C\)  &emsp;  <strong>c)</strong> \(-\cos(2x+1)+C\)</p>
+                            <p><strong>d)</strong> \(-\frac{\sin(2-x)}{3}+C\)  &emsp;  <strong>e)</strong> \(-\cos x^2 + C\)  &emsp;  <strong>f)</strong> \(\frac{3}{\pi}\sin\left( \frac{2\pi}{3}(x-1) \right)+C\)</p>
+                            <p><strong>g)</strong> \(-\frac{x\cos 2x}{2}+\frac{\sin 2x}{4}+C\)  &emsp;  <strong>h)</strong> \(2x\sin \frac{x}{2}+4\cos \frac{x}{2}+C\)
+                            &emsp;  <strong>i)</strong> \(-\frac{1}{2}\cos^2 x^2 + C\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3F3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="sinGraf.png" alt="sinGraf" style="width: 432px;"></figure>
+                    <p>Grafikkfeltet viser grafen til</p>
+                    <div class="display-math">\[ f(x) = \frac{1}{2} \sin \left( 2x - \frac{5\pi}{4} \right) + \frac{3}{2} \]</div>
+                    <p>Bestem integralet</p>
+                    <div class="display-math">\[ \int_0^{\pi} f(x) \, dx \]</div>
+                    <p>Gi en praktisk tolkning av svaret.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(\frac{3\pi}{2}\)  &emsp;  arealet mellom \(f\) og \(x\)-aksen</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3F4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="sinxcos.png" alt="sinxcos" style="width: 333px;"></figure>
+                    <p>Grafikkfeltet viser grafene til</p>
+                    <div class="display-math">\[ f(x) = \sin x \;\;\; \text{ og } \;\;\; g(x) = \cos x \]</div>
+                    <p>Bestem arealet av det skraverte området.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(2\sqrt{2}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3F5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="xsinx2.png" alt="xsinx2" style="width: 432px;"></figure>
+                    <div class="subtask"><strong>a)</strong> Bestem arealet av det markerte området.</div>
+                    <p>Mellom nullpunktene danner grafen til \(f\) og \(x\)-aksen områder som blir smalere og smalere, og høyere og høyere, når vi går mot høyre.</p>
+                    <div class="subtask"><strong>b)</strong> Blir arealene av disse områdene større når vi går mot høyre?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\frac{1-\cos \pi^2}{2}\)  &emsp;  <strong>b)</strong> Nei, arealene blir like store (se utregning i <strong>a)</strong>)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3F6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="sincos.png" alt="sincos" style="width: 432px;"></figure>
+                    <p>Bruk blant annet formlene</p>
+                    <div class="display-math">\[ \cos 2x  = \cos^2 x - \sin^2 x \;\; \text{ og } \;\; \sin^2 x + \cos^2 x = 1\]</div>
+                    <p>for å bestemme arealet av det markerte området mellom grafene.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>1</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3F7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = 2 \cos^2 x + \sin \left( 2x \right) \;\; , \;\; x \in \langle -\pi , \pi \rangle \]</div>
+                    <div class="subtask"><strong>a)</strong> Bestem nullpunktene til \(f\).</div>
+                    <div class="subtask"><strong>b)</strong> Bruk derivasjon for å bestemme ekstremalpunktene til \(f\).</div>
+                    <div class="subtask"><strong>c)</strong> Vis at vi kan skrive funksjonsuttrykket til \(f\) som</div>
+                    <div class="display-math">\[ f(x) = \sqrt{2} \cdot \sin \left( 2x + \frac{\pi}{4} \right) + 1 \]</div>
+                    <div class="subtask"><strong>d)</strong> Lag en skisse av grafen til \(f\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\pm\frac{\pi}{2}\), \(-\frac{\pi}{4}\) og \(\frac{3\pi}{4}\)  
+                                &emsp;  <strong>b)</strong> \(-\frac{21\pi}{24}\), \(-\frac{9\pi}{24}\), \(\frac{3\pi}{24}\) og \(\frac{15\pi}{24}\)  med \(y\)-verdier \(1\pm\sqrt{2}\)</p>
+                                <p><strong>c)</strong> ...  &emsp;  <strong>d)</strong> Amplitude: \(\sqrt{2}\),
+periode: \(\pi\), likevektslinje: \(y=1\).</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section class="print-answers" id="fasit">
+                <h2>Fasit</h2>
+            </section>
+        </main>
+        <script>
+            // Nummerer oppgavene og bygg utskriftsfasiten fra samme kilde.
+            // Kjøres ved innlasting, før MathJax behandler formlene.
+            const fasit = document.getElementById('fasit');
+            document.querySelectorAll('article.exercise').forEach((oppgave, index) => {
+                document.querySelectorAll('[data-oppgave-ref]').forEach(ref => {
+                    if ('oppgave-' + ref.dataset.oppgaveRef === oppgave.id) ref.textContent = index + 1;
+                });
+            });
+            document.querySelectorAll('article.exercise').forEach((oppgave, index) => {
+                const nummer = index + 1;
+                const overskrift = oppgave.querySelector('header h3');
+                if (overskrift) overskrift.textContent = `Oppgave ${nummer}`;
+                const svar = oppgave.querySelector('.screen-answer .answer');
+                const rad = document.createElement('div');
+                rad.className = 'print-answer';
+                const etikett = document.createElement('strong');
+                etikett.textContent = nummer;
+                const innhold = document.createElement('div');
+                if (svar) innhold.innerHTML = svar.innerHTML;
+                else innhold.textContent = 'Ingen fasit oppgitt.';
+                rad.append(etikett, innhold);
+                fasit.append(rad);
+            });
+        </script>
+    </body>
+</html>

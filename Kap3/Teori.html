@@ -16,6 +16,7 @@
 <body>
 <nav class="side-menu" aria-label="Innholdsfortegnelse">
   <a href="../index.html" class="back-link">👈 Tilbake til hovedsiden</a>
+  <a href="Oppgaver.html" class="back-link">🤓 Til oppgaver</a>
 <br>
 <strong>Innhold</strong>
 <a href="#del-0">Sammendrag</a>
@@ -367,6 +368,40 @@ En utvidelse av definisjonen til sinus og cosinus, er at sinus- og cosinusverdie
   </p>
 
   \[
+    2\cos(x)-1=0
+    \quad,\quad
+    x\in[0,2\pi]
+  \]
+
+  <div class="solution">
+    <strong>Løsning</strong>
+
+    <p>
+      Vi skriver om likningen slik at \(\cos(x)\) står alene:
+    </p>
+
+    \[
+      \cos(x)=\frac{1}{2}
+    \]
+
+    <p>
+      Vi bruker enhetssirkelen for å se hva som må stå inni "magen" til
+      \(\cos\):
+    </p>
+
+    <img src="cosmage.png" alt="Cosinus i enhetssirkelen" style="width: 30%;">
+<p>Altså er løsningene \(\frac{\pi}{3}\) og \(\frac{5\pi}{3}\).</p>
+  </div>
+</div>
+
+<div class="example">
+  <h3>Eksempel</h3>
+
+  <p>
+    Løs likningen
+  </p>
+
+  \[
     2\cos(4\pi x-\pi)-1=0
     \quad,\quad
     x\in[0,1]
@@ -494,24 +529,26 @@ For å slippe å skrive så mange parenteser, innfører vi følgende skrivemåte
 
 <div class="example">
   <h3>Eksempel</h3>
-
+<p>Bestem en eksakt verdi for \(\sin(105^{\text{o}})\).</p>
+<div class="solution">
+    <strong>Løsning</strong>
   \[
   \begin{aligned}
   \sin(105^{\text{o}})
-  &=
-  \sin(60^{\text{o}}+45^{\text{o}}) \\
-  &=
-  \sin 60^{\text{o}}\cdot \cos 45^{\text{o}}
+  =
+  \sin(60^{\text{o}}+45^{\text{o}}) 
+  &=\sin 60^{\text{o}}\cdot \cos 45^{\text{o}}
   +
   \cos 60^{\text{o}}\cdot \sin 45^{\text{o}} \\
   &=
   \frac{\sqrt{3}}{2}\cdot \frac{\sqrt{2}}{2}
   +
-  \frac{1}{2}\cdot \frac{\sqrt{2}}{2}
-  =
+  \frac{1}{2}\cdot \frac{\sqrt{2}}{2}\\
+  &=
   \frac{\sqrt{6}+\sqrt{2}}{4}
   \end{aligned}
   \]
+  </div>
 </div>
 </section>
 
@@ -862,5 +899,6 @@ Her må vi bruke delvis integrasjon:
 
 
 </div>
+<script src="solution.js"></script>
 </body>
 </html>

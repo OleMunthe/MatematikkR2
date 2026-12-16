@@ -15,6 +15,7 @@
 <body>
 <nav class="side-menu" aria-label="Innholdsfortegnelse">
   <a href="../index.html" class="back-link">👈 Tilbake til hovedsiden</a>
+      <a href="Oppgaver.html" class="back-link">🤓 Til oppgaver</a>
 <br>
 <strong>Innhold</strong>
 <a href="#del-0">Sammendrag</a>
@@ -433,23 +434,31 @@ print(S)                      # Skriver ut summen (integralet)
 
   <div class="example">
   <h3>Eksempel</h3>
-
+Deriver funksjonen
   \[
-    f(x)=3\cdot e^{2x}
-    \quad \Rightarrow \quad
-    f'(x)=6\cdot e^{2x}
+    f(x)=3\cdot e^{2x}    
   \]
+  <div class="solution">
+    <strong>Løsning</strong>
+    \[ f'(x)=3 \cdot e^{2x} \cdot 2 = 6\cdot e^{2x}\]
+    </div>
 </div>
 
 <div class="example">
   <h3>Eksempel</h3>
-
+Løs integralet
   \[
+    \int 3\cdot e^{2x}\,dx
+  \]
+  <div class="solution">
+    <strong>Løsning</strong>
+    \[
     \int 3\cdot e^{2x}\,dx
     =
     \frac{3}{2}\cdot e^{2x} +C
   \]
-
+    </div>
+</div>
 </div>
 
 
@@ -518,11 +527,11 @@ hvor \(C=0\) siden startstrekningen er null.
 <div class="example">
   <h3>Eksempel</h3>
       <img src="basehopper.png" alt="Basehopper" style="width: 42%;">
-En basehopper hopper fra Prekestolen. Ved \(t=0\) sekunder er farten null.<br><br>
+<p>En basehopper hopper fra Prekestolen. Ved \(t=0\) sekunder er farten null.<br><br>
 
 Akselerasjonen, målt i m/s\(^2\), er \(a\) = 9,81\(e^{-0\text{,}10 \cdot t}\).<br><br>
 
-Bestem strekningen han har tilbakelagt etter 3,0 sekunder.
+Bestem strekningen han har tilbakelagt etter 3,0 sekunder.</p>
 
   <div class="solution">
     <strong>Løsning</strong><br>
@@ -760,7 +769,11 @@ Variabelbytte kan forstås best ved å studere noen eksempler:
 
 <div class="example">
   <h3>Eksempel</h3>
-
+Bestem integralet 
+ \[
+  \int \frac{2}{x^2+5x+6}\,dx \]
+  <div class="solution">
+    <strong>Løsning</strong>
   \[
   \int \frac{2}{x^2+5x+6}\,dx
   =
@@ -806,6 +819,7 @@ Variabelbytte kan forstås best ved å studere noen eksempler:
     =
     2\ln(x+2)-2\ln(x+3)+C
   \]
+  </div>
 </div>
 
 
@@ -856,7 +870,7 @@ Variabelbytte kan forstås best ved å studere noen eksempler:
   <h3>Eksempel</h3>
 <img src="Rotasjon.png" alt="Omdreiningslegeme" style="width: 50%;">
 
-Bestem volumet og overflatearealet av omdreiningslegemet i intervallet \(x \in [1, 5]\).
+<p>Bestem volumet og overflatearealet av omdreiningslegemet i intervallet \(x \in [1, 5]\).</p>
 
   <div class="solution">
     <strong>Løsning</strong>
@@ -901,5 +915,6 @@ Integralet for å bestemme overflateareal er ofte veldig vanskelig å løse, men
 
 </section>
 </div>
+<script src="solution.js"></script>
 </body>
 </html>

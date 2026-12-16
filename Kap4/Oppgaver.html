@@ -1,0 +1,1591 @@
+<!DOCTYPE html>
+<html lang="no">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Oppgaver – Romgeometri</title>
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" defer></script>
+        <link rel="stylesheet" href="styleOppgaver.css">
+    </head>
+    <body>
+        <nav class="side-menu" aria-label="Innholdsfortegnelse">
+            <a href="../index.html" class="back-link">👈 Tilbake til hovedsiden</a>
+            <a href="Teori.html" class="back-link">🧐 Til teorisiden</a>
+            <strong>Innhold</strong>
+            <a href="#del-1">Grunnleggende vektorregning</a>
+            <a href="#del-2">Skalar- og vektorprodukt</a>
+            <a href="#del-3">Areal og volum</a>
+            <a href="#del-4">Linjer og kurver</a>
+            <a href="#del-5">Likningen for et plan</a>
+            <a href="#del-6">Vinkler</a>
+            <a href="#del-7">Avstander</a>
+            <a href="#del-8">Likningen for en kuleflate</a>
+        </nav>
+        <main>
+            <button class="print-button" onclick="window.print()">🖨️ Skriv til PDF</button>
+            <h1>Oppgaver – Romgeometri</h1>
+
+            <section id="del-1">
+                <h2>Grunnleggende vektorregning</h2>
+
+                <article class="exercise" id="oppgave-5A1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>To punkter er gitt ved \(A(-1, 2, 3)\) og \(B(2, 1, 6)\).</p>
+                    <div class="subtask"><strong>a)</strong> Bestem vektoren \(\overrightarrow{AB}\) mellom punktene.</div>
+                    <div class="subtask"><strong>b)</strong> Bestem avstanden \(|\overrightarrow{AB}|\) mellom punktene.</div>
+                    <div class="subtask"><strong>c)</strong> Bestem en vektor som er parallell med \(\overrightarrow{AB}\), men dobbelt så lang.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\overrightarrow{AB}\) = \([3, -1, 3]\)  &emsp;  <strong>b)</strong> \(\sqrt{19}\)  &emsp;  <strong>c)</strong> \([6, -2, 6]\) eller \([-6, 2, -6]\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5A2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En pyramide med grunnflate \(ABC\) og toppunkt i \(T\) har koordinater som vist nedenfor.</p>
+                    <figure><img src="3Dgrafikkfelt.png" alt="3Dgrafikkfelt" style="width: 333px;"></figure>
+                    <div class="subtask"><strong>a)</strong> Bestem arealet \(G\) av grunnflata i pyramiden.</div>
+                    <div class="subtask"><strong>b)</strong> Bruk \(V\) = \(\frac{Gh}{3}\) for å bestemme volumet av pyramiden.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 6  &emsp;  <strong>b)</strong> 6</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5A3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Tre punkter er gitt ved \(A(1, -1, 3)\), \(B(2, -1, 2)\) og \(C(2, 3, 2)\).</p>
+                    <div class="subtask"><strong>a)</strong> Bestem omkretsen til \(\Delta ABC\)</div>
+                    <p>Punktet \(D\) er plassert slik at \(\Delta ABCD\) er et parallellogram.</p>
+                    <div class="subtask"><strong>b)</strong> Bestem koordinatene til \(D\).</div>
+                    <div class="subtask">NB: Punktene \(ABCD\) skal gå alfabetisk, mot klokka.</div>
+                    <p>Et punkt \(S\) ligger i skjæringen til diagonalene i parallellogrammet.</p>
+                    <div class="subtask"><strong>c)</strong> Bestem koordinatene til \(S\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(4\sqrt{2}\) + \(4\)  &emsp;  <strong>b)</strong>  \(D(1, 3, 3)\)  &emsp;  <strong>c)</strong> \(S\left( \frac{3}{2}, 1, \frac{5}{2} \right)\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5A4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem \(t\) og \(s\) slik at \(\vec{a}\) \(\parallel\) \(\vec{b}\).</p>
+                    <div class="subtask"><strong>a)</strong> \(\vec{a}\) = [6, 12, \(t\)] og \(\vec{b}\) = [\(s\), \(-\)4, 3].</div>
+                    <div class="subtask"><strong>b)</strong> \(\vec{a}\) = [\(t\) \(-\) 1, 3, 5 \(-\) \(s\)] og \(\vec{b}\) = [\(s\) + 8, 6, \(t\)].</div>
+                    <div class="subtask"><strong>c)</strong> \(\vec{a}\) = [8, \(t\) \(-\) 2, \(s\) + 4] og \(\vec{b}\) = [4, \(t^2\) \(-\) 6, \(s\) + 3].</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(t\) = \(-9\) og \(s\) = \(-2\)  &emsp;  <strong>b)</strong> \(t\) = \(6\) og \(s\) = \(2\)</p>
+                            <p><strong>c)</strong> \(t\) = \(-2\) og \(s\) = \(-2\), eller \(t\) = \(\frac{5}{2}\) og \(s\) = \(-2\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5A5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Gitt punktene \(A(1, 2, 3)\), \(B(t, 1, -1)\) og \(C(2, -1, t)\).</p>
+                    <div class="subtask"><strong>a)</strong> Bestem \(\overrightarrow{AB}\), \(\overrightarrow{AC}\) og \(\overrightarrow{BC}\).</div>
+                    <div class="subtask"><strong>b)</strong> For hvilken verdi av \(t\) er avstanden mellom \(B\) og \(C\) minst?</div>
+                    <div class="subtask"><strong>c)</strong> Finnes det noen verdi for \(t\) slik at \(\overrightarrow{AB}\) \(\parallel\) \(\overrightarrow{AC}\)?</div>
+                    <div class="subtask"><strong>d)</strong> Finnes det noen verdi for \(t\) slik at \(A\), \(B\) og \(C\) ligger på en linje?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\overrightarrow {AB}\) = \([t-1, -1, -4]\), \(\overrightarrow {AC}\) = \([1, -3, t-3]\) og \(\overrightarrow {BC}\) = \([2-t, -2, t+1]\)  &emsp;  <strong>b)</strong> \(\frac{1}{2}\)</p>
+                            <p><strong>c)</strong> nei  &emsp;  <strong>d)</strong> nei</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5A6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Gitt vektorene \(\vec{u}\) = [1, 2, 3] og \(\vec{v}\) = [1, \(-2\), 1]. Regn ut</p>
+                    <div class="math-grid">
+                        <div><strong>a)</strong>  \(\vec{u}\) + 2\(\vec{v}\)</div>
+                        <div><strong>b)</strong>  \(\vec{u}\) \(-\) \(\vec{v}\)</div>
+                        <div><strong>c)</strong>  \(\vec{u}\) \(-\) 2(\(\vec{v}\) + \(\vec{u}\))</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \([3, -2, 5]\)  &emsp;  <strong>b)</strong> \([0, 4, 2]\)  &emsp;  <strong>c)</strong> \([-3, 2, -5]\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5A7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>I parallellogrammet \(ABCD\) er \(\vec{a}\) = \(\overrightarrow{AB}\) og \(\vec{b}\) = \(\overrightarrow{AD}\). Vi lar \(M\) være midtpunktet på linjestykket \(AC\) og vi lar \(N\) være midtpunktet på linjestykket \(BD\).</p>
+                    <figure><img src="parallellogram.png" alt="parallellogram" style="width: 333px;"></figure>
+                    <div class="subtask"><strong>a)</strong> Bestem \(\overrightarrow{AM}\) og \(\overrightarrow{BN}\) uttrykt ved \(\vec{a}\) og \(\vec{b}\).</div>
+                    <div class="subtask"><strong>b)</strong> Forklar at \(M\) = \(N\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\overrightarrow{AM}\) = \(\frac{1}{2}(\vec{a} + \vec{b})\) og \(\overrightarrow{BN}\) = \(\frac{1}{2}(-\vec{a} + \vec{b})\)</p>
+                            <p><strong>b)</strong> \(\overrightarrow{AN}\) = \(\overrightarrow{AB}\) + \(\overrightarrow{BN}\) = \(\vec{a}\) + \(\frac{1}{2}(-\vec{a} + \vec{b})\) = \(\frac{1}{2}(\vec{a} + \vec{b})\) = \(\overrightarrow{AM}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5A8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Et parallellepiped \(ABCDEFGH\) er en tredimensjonal versjon av et parallellogram. Det består av 6 sideflater, hvor hver sideflate er et parallellogram som er parallell og lik sideflaten på motstående side.</p>
+                    <figure><img src="parallellepiped.png" alt="parallellepiped" style="width: 333px;"></figure>
+                    <p>Vi har gitt \(A(1, -1, 3)\), \(B(2, -1, 2)\), \(C(2, 3, 2)\) og \(E(2, -1, 6)\).</p>
+                    <div class="subtask"><strong>a)</strong> Bestem koordinatene til \(G\) og \(H\) i parallellepipedet.</div>
+                    <div class="subtask"><strong>b)</strong> Vis at \(\overrightarrow{AG}\) og \(\overrightarrow{BH}\) skjærer hverandre i et punkt.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(G(3, 3, 5)\) og \(H(2, 3, 6)\)  &emsp;  <strong>b)</strong> tilsvarende som oppgave <a href="#oppgave-5A7" data-oppgave-ref="5A7">5A7</a>.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5A9">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>I parallellepipedet \(ABCDEFGH\) setter vi \(\vec{a}\) = \(\overrightarrow{AB}\), \(\vec{b}\) = \(\overrightarrow{AD}\) og \(\vec{c}\) = \(\overrightarrow{AE}\).</p>
+                    <p>Vis at alle diagonalene i parallellepipedet møtes i et punkt.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>tilsvarende som oppgave <a href="#oppgave-5A7" data-oppgave-ref="5A7">5A7</a> og <a href="#oppgave-5A8" data-oppgave-ref="5A8">5A8</a>.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5A10">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En pyramide har grunnflate \(\Delta ABC\) og toppunkt \(T\). Grunnflata er likesidet og toppunktet er like langt fra alle hjørnene i grunnflata.</p>
+                    <p>Vi definerer \(\vec{a}\) = \(\overrightarrow{AB}\), \(\vec{b}\) = \(\overrightarrow{AC}\) og \(\vec{c}\) = \(\overrightarrow{AT}\).</p>
+                    <p>La \(M\) være et punkt i \(\Delta ABC\) som befinner seg like langt fra alle hjørnene i trekanten.</p>
+                    <div class="subtask"><strong>a)</strong> Bestem \(\overrightarrow{AM}\) uttrykt ved hjelp av \(\vec{a}\) og \(\vec{b}\).</div>
+                    <p>La \(N\) være et punkt som befinner seg midt mellom \(M\) og \(T\).</p>
+                    <div class="subtask"><strong>b)</strong> Bestem \(\overrightarrow{AN}\) uttrykt ved hjelp av \(\vec{a}\), \(\vec{b}\) og \(\vec{c}\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\overrightarrow{AM}\) = \(\frac{1}{3}(\vec{a} + \vec{b})\)  
+                                &emsp;  <strong>b)</strong> \(\overrightarrow{AN}\) = \(\frac{1}{6}(\vec{a} + \vec{b})\) + \(\frac{1}{2}\vec{c}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section id="del-2">
+                <h2>Skalar- og vektorprodukt</h2>
+
+                <article class="exercise" id="oppgave-5B1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Gitt to vektorer \(\vec{u}\) = [4, 2, 4] og \(\vec{v}\) = [0, 1, 1].</p>
+                    <div class="subtask"><strong>a)</strong> Bestem \(\vec{u}\) \(\cdot\) \(\vec{v}\) og \(\vec{u}\) \(\times\) \(\vec{v}\).</div>
+                    <div class="subtask"><strong>b)</strong> Bestem \(\vec{v}\) \(\cdot\) \(\vec{u}\) og \(\vec{v}\) \(\times\) \(\vec{u}\).</div>
+                    <div class="subtask"><strong>c)</strong> Bestem \(\vec{u}\) \(\cdot\) \(\vec{u}\) og \(\vec{u}\) \(\times\) \(\vec{u}\).</div>
+                    <div class="subtask"><strong>d)</strong> Bestem vinkelen mellom vektorene \(\vec{u}\) og \(\vec{v}\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 6 og \([-2, -4, 4]\)  &emsp;  <strong>b)</strong> 6 og \([2, 4, -4]\)  &emsp;  <strong>c)</strong> 36 og \([0, 0, 0]\)  &emsp;  <strong>d)</strong> 45\(^{\text{o}}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5B2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem \(\vec{a}\) \(\cdot\) \(\vec{b}\) når |\(\vec{a}\)| = 2, |\(\vec{b}\)| = 3 og vinkelen mellom vektorene er</p>
+                    <div class="math-grid">
+                        <div><strong>a)</strong> 30\(^{\text{o}}\)</div>
+                        <div><strong>b)</strong> 45\(^{\text{o}}\)</div>
+                        <div><strong>c)</strong> 60\(^{\text{o}}\)</div>
+                        <div><strong>d)</strong> 90\(^{\text{o}}\)</div>
+                        <div><strong>e)</strong> 120\(^{\text{o}}\)</div>
+                        <div><strong>f)</strong> 180\(^{\text{o}}\)</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(3\sqrt{3}\)  &emsp;  <strong>b)</strong> \(3\sqrt{2}\)  &emsp;  <strong>c)</strong> \(3\)  &emsp;  <strong>d)</strong> 0  &emsp;  <strong>e)</strong> \(-3\)  &emsp;  <strong>f)</strong> \(-6\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5B3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Gitt to vektorer \(\vec{u}\) = [1, 2, 2] og \(\vec{v}\) = [\(k\), 0, 0], hvor \(k > 0 \).</p>
+                    <div class="subtask"><strong>a)</strong> Vis at vinkelen mellom vektorene er uavhengig av verdien til \(k\).</div>
+                    <p>Gitt vektoren \(\vec{w}\) = [\(k\), 1, 0].</p>
+                    <div class="subtask"><strong>b)</strong> Bestem \(k\) slik at vinkelen mellom \(\vec{u}\) og \(\vec{w}\) blir 90\(^{\text{o}}\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\vec{u}\cdot\vec{v}\) = \(|\vec{u}|\cdot|\vec{v}|\,\cos \alpha\) \(\;\Rightarrow\;\) \(k\) = \(3k\,\cos \alpha\)</p>
+                            <p><strong>b)</strong> \(-2\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5B4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>To punkter er gitt ved \(A(-1, 2, 3)\) og \(B(2, 1, 6)\).</p>
+                    <div class="subtask"><strong>a)</strong> Bestem skalarproduktet
+                    <div class="display-math">\[\overrightarrow{OA} \cdot \overrightarrow{OB}\]</div>
+                    og avgjør om \(\angle AOB\) er lik, over eller under 90\(^{\text{o}}.\)</div>
+                    <p>Et punkt \(C\) ligger på \(z\)-aksen slik at \(\angle C = 90^{\text{o}}\) i trekanten \(\Delta ABC\).</p>
+                    <div class="subtask"><strong>b)</strong> Bestem mulige koordinater for punktet \(C\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 18, under 90\(^{\text{o}}\)  &emsp;  <strong>b)</strong> \(C(0, 0, 3)\) eller \(C(0, 0, 6)\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5B5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Gitt punktene \(A\)(1, \(-\)1, 0), \(B\)(3, 1, 1) og \(C\)(0, 0, 0).</p>
+                    <div class="subtask"><strong>a)</strong> Bestem \(\overrightarrow{AB}\) \(\times\) \(\overrightarrow{AC}\) og \(\overrightarrow{AB}\) \(\cdot\) \(\overrightarrow{AC}\).</div>
+                    <div class="subtask"><strong>b)</strong> Bestem arealet av \(\Delta ABC\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \([-1, -1, 4]\) og 0  &emsp;  <strong>b)</strong> \(\frac{\sqrt{18}}{2}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5B6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Regn ut \(\vec{a}\) \(\times\) \(\vec{b}\) når</p>
+                    <div class="math-grid">
+                        <div><strong>a)</strong>  \(\vec{a}\) = [1, 4, 1] og \(\vec{b}\) = [1, 2, 3]</div>
+                        <div><strong>b)</strong>  \(\vec{a}\) = [1, 4, 1] og \(\vec{b}\) = [1, \(-\)2, 3]</div>
+                        <div><strong>c)</strong>  \(\vec{a}\) = [1, 2, 3] og \(\vec{b}\) = [1, 2, 3]</div>
+                        <div><strong>d)</strong>  \(\vec{a}\) = [1, 2, 3] og \(\vec{b}\) = [3, 2, 1]</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \([10, -2, -2]\)  &emsp;  <strong>b)</strong> \([14, -2, -6]\)  &emsp;  <strong>c)</strong> \([0, 0, 0]\)  &emsp;  <strong>d)</strong> \([-4, 8, -4]\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5B7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Gitt to vektorer \(\vec{u}\) = [1, 2, 3] og \(\vec{v}\) = [\(-\)1, 0, 2].</p>
+                    <div class="subtask"><strong>a)</strong> Vis at \(\vec{u}\) \(\cdot\) \(\vec{v}\) = \(\vec{v}\) \(\cdot\) \(\vec{u}\) og at \(\vec{u}\) \(\times\) \(\vec{v}\) = \(-\) \(\vec{v}\) \(\times\) \(\vec{u}\).</div>
+                    <div class="subtask"><strong>b)</strong> Vis at \(\vec{a}\) \(\times\) \(\vec{b}\) = \(-\) \(\vec{b}\) \(\times\) \(\vec{a}\) for to vilkårlige vektorer \(\vec{a}\) og \(\vec{b}\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> regn ut...  &emsp;  <strong>b)</strong> bruk \([x, y, z]\) og \([æ, ø, å]\) og regn ut...</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5B8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Gitt to vektorer \(\vec{u}\) = [1, 2, 3] og \(\vec{v}\) = [\(-\)1, 0, 2].</p>
+                    <div class="subtask"><strong>a)</strong> Vis at \(\vec{u}\) \(\cdot\) (\(\vec{u}\) \(\times\) \(\vec{v}\)) = 0 og at \(\vec{v}\) \(\cdot\) (\(\vec{u}\) \(\times\) \(\vec{v}\)) = 0.</div>
+                    <div class="subtask"><strong>b)</strong> Vis at \(\vec{a}\) \(\cdot\) (\(\vec{a}\) \(\times\) \(\vec{b}\)) = 0 for to vilkårlige vektorer \(\vec{a}\) og \(\vec{b}\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> regn ut...  &emsp;  <strong>b)</strong> bruk \([x, y, z]\) og \([æ, ø, å]\) og regn ut...</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5B9">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Gitt \(\vec{u}\) \(\times\) \(\vec{v}\) = [1, 2, 3]. Bestem</p>
+                    <div class="math-grid">
+                        <div><strong>a)</strong> \(\vec{v}\) \(\times\) \(\vec{u}\)</div>
+                        <div><strong>b)</strong> 2\(\vec{u}\) \(\times\) \(\vec{v}\)</div>
+                        <div><strong>c)</strong> (\(\vec{u}\) \(\times\) \(\vec{v}\)) \(\cdot\) \(\vec{v}\)</div>
+                        <div><strong>d)</strong> (\(\vec{u}\) \(\times\) \(\vec{v}\))\(^2\)</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \([-1, -2, -3]\)  &emsp;  <strong>b)</strong> \([2, 4, 6]\)  &emsp;  <strong>c)</strong> 0  &emsp;  <strong>d)</strong> 14</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5B10">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En vektor \(\vec{w}\) har lengde 2 og er ortogonal med \(\vec{u}\) = [1, 2, 3] og \(\vec{v}\) = [3, 1, 3].</p>
+                    <p>Bestem \(\vec{w}\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(\pm\frac{2}{\sqrt{70}}[3, 6, -5]\) eller \(\pm\frac{2}{\sqrt{70}}[-3, -6, 5]\)</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section id="del-3">
+                <h2>Areal og volum</h2>
+
+                <article class="exercise" id="oppgave-5C1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Gitt punktene \(A\)(\(-2\), 3, 2), \(B\)(1, 2, 1), \(C\)(\(-1\), 1, 0) og \(T\)(\(-1\), \(-6\), 8).</p>
+                    <div class="subtask"><strong>a)</strong> Vis at \(\overrightarrow{AB}\) \(\times\) \(\overrightarrow{AC}\) = [0, 5, \(-5\)] og bestem arealet av \(\Delta ABC\).</div>
+                    <div class="subtask"><strong>b)</strong> Bestem volumet av pyramiden som har \(\Delta ABC\) som grunnflate og \(T\) som toppunkt.</div>
+                    <div class="subtask"><strong>c)</strong> Bruk resultatene fra <strong>a)</strong> og <strong>b)</strong>, sammen med formelen \(V\) = \(\frac{1}{3}Gh\)
+                    for å bestemme avstanden fra \(T\) ned til \(\Delta ABC\)</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\frac{5\sqrt{2}}{2}\)  &emsp;  <strong>b)</strong> \(\frac{25}{2}\)  &emsp;  <strong>c)</strong> \(\frac{15\sqrt{2}}{2}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5C2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En pyramide har grunnflate \(\Delta ABC\), hvor \(A\)(1, 1, 0), \(B\)(4, 2, 0) og \(C\)(3, 5, 0). Toppunktet i pyramiden er gitt ved \(T\)(2, 3, 4).</p>
+                    <div class="subtask"><strong>a)</strong> Forklar at høyden i pyramiden er 4.</div>
+                    <div class="subtask"><strong>b)</strong> Bestem arealet av grunnflata \(\Delta ABC\).</div>
+                    <div class="subtask"><strong>c)</strong> Bruk formelen \(V\) = \(\frac{1}{3}Gh\) for å bestemme volumet av pyramiden.</div>
+                    <div class="subtask"><strong>d)</strong> Bruk formelen med kryssprodukt for å bestemme \(V\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(A\), \(B\) og \(C\) ligger i \(xy\)-planet, og \(T\) har \(z\) = 4.</p>
+                            <p><strong>b)</strong> 5  &emsp;  <strong>c)</strong> \(\frac{20}{3}\)  &emsp;  <strong>d)</strong> \(\frac{20}{3}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5C3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Gitt de fire punktene \(A(2, -3, 0)\), \(B(t, 0, 2t)\), \(C(2, -3, t)\) og \(T(1, -3, 10)\).</p>
+                    <div class="subtask"><strong>a)</strong> Avgjør om \(\Delta ABC\) er rettvinklet for noen verdi av \(t\).</div>
+                    <div class="subtask"><strong>b)</strong> Bestem \(t\) slik at pyramiden med grunnflate \(\Delta ABC\) og toppunkt \(T\) får volum lik 1.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> nei (NB: \(t\) \(\neq\) 0, siden det gir \(A\) = \(C\))   &emsp;  <strong>b)</strong> \(\pm\)2</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5C4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Grunnflata i en pyramide er gitt av punktene \(A(0, 0, 0)\), \(B(1, 0, -1)\) og \(C(1, 1, 0)\). Toppunktet i pyramiden er gitt ved \(T(t, 2t+1, t^2+2)\).</p>
+                    <div class="subtask"><strong>a)</strong> Bestem \(T\) slik at volumet av pyramiden blir \(\frac{7}{2}\).</div>
+                    <div class="subtask"><strong>b)</strong> Bestem \(T\) slik at volumet av pyramiden blir minst mulig.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(T(-4, -7, 18)\) eller \(T(5, 11, 27)\)  &emsp;  <strong>b)</strong> \(T\left(\frac{1}{2}, 2, \frac{9}{4}  \right)\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5C5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Gitt punktene \(A\)(\(0\), 3, 2), \(B\)(3, 2, 1), \(C\)(\(1\), 1, 0) og \(T\)(\(1\), \(-6\), 8).</p>
+                    <p>Et punkt \(D\) er gitt ved at \(ABCD\) er et parallellogram.</p>
+                    <p>Parallellogrammet er grunnflata i en pyramide som har \(T\) som toppunkt.</p>
+                    <div class="subtask"><strong>a)</strong> Bestem koordinatene til punktet \(D\).</div>
+                    <div class="subtask"><strong>b)</strong> Bestem volumet av pyramiden.</div>
+                    <div class="subtask"><strong>c)</strong> Endre \(z\)-koordinaten til \(T\) slik at volumet av pyramiden blir null.</div>
+                    <div class="subtask">Avgjør om \(T\) nå ligger inni parallellogrammet \(ABCD\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(D(-2, 2, 1)\)  &emsp;  <strong>b)</strong> 25  &emsp;  <strong>c)</strong> \(-7\), ikke inni</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5C6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En pyramide med grunnflate \(ABC\) og toppunkt i \(T\) har koordinater som vist nedenfor.</p>
+                    <figure><img src="3Dgrafikkfelt.png" alt="3Dgrafikkfelt" style="width: 265px;"></figure>
+                    <div class="subtask"><strong>a)</strong> Bestem volumet av pyramiden.</div>
+                    <p>Et punkt \(D\) ligger på \(z\)-aksen og er plassert slik at punktene \(A\), \(B\), \(C\), \(D\) og \(T\) er hjørnene i en</p>
+                    <p>romfigur med rette sidevegger, som har volum lik 10.</p>
+                    <div class="subtask"><strong>b)</strong> Bestem koordinatene til \(D\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 6  &emsp;  <strong>b)</strong> \(D(0, 0, -9)\) og \(D(0, 0, 3)\)</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section id="del-4">
+                <h2>Linjer og kurver</h2>
+
+                <article class="exercise" id="oppgave-5D1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Tre punkter er gitt ved \(A(-2, 3, 2)\), \(B(1, 2, 1)\) og \(C(-1, 1, 0)\).</p>
+                    <div class="subtask"><strong>a)</strong> Bestem en parameterfremstilling for linja \(l\) gjennom \(A\) og \(B\).</div>
+                    <div class="subtask"><strong>b)</strong> Bestem en parameterfremstilling for linja \(m\) gjennom \(A\) og \(C\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> F.eks. \(\textit{l} = 
+                            \begin{cases}
+                            x=-2 + 3\cdot t \\
+                            y=3 - t\\
+                            z=2 - t
+                            \end{cases}\)  &emsp;  <strong>b)</strong> F.eks. \(\textit{m} = 
+                            \begin{cases}
+                            x=-2 + t \\
+                            y=3 - 2\cdot t\\
+                            z=2 - 2\cdot t
+                            \end{cases}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5D2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <div class="display-math">\[\textit{l} = 
+                    \begin{cases}
+                    x=1 + 2\cdot t \\
+                    y=2 - t\\
+                    z=6 + t
+                    \end{cases}\]</div>
+                    <div class="subtask"><strong>a)</strong> Avgjør om \(A(-1, 3, 5)\) eller \(B(1, -3, -5)\) ligger på linja \(l\).</div>
+                    <div class="subtask"><strong>b)</strong> Når \(z\) = 0 treffer linja \(xy\)-planet; Hvor treffer linja \(xy\)-planet?</div>
+                    <p>Vi kan tegne projeksjonen av linja ned i \(xy\)-planet ved å sette \(z\) = 0 og legge inn \(x\)- og \(y\)-koordinatene for ulike verdier av \(t\).</p>
+                    <div class="subtask"><strong>c)</strong> Tegn projeksjonen av linja ned i \(xy\)-planet.</div>
+                    <div class="subtask"><strong>d)</strong> Tegn projeksjonen av linja ned i \(xz\)-planet.</div>
+                    <div class="subtask"><strong>e)</strong> Tegn projeksjonen av linja ned i \(yz\)-planet.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(A\) på linja  &emsp;  \(B\) ikke på linja  &emsp;  <strong>b)</strong> \((-11, 8, 0)\)</p>
+                            <p><strong>c)</strong>, <strong>d)</strong> og <strong>e)</strong> Lag verditabell og tegn...</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5D3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Gitt punktene \(A(0, 7, 5)\), \(B(1, 7, 2)\), \(C(-2, 2, 0)\) og \(D(1, 1, h)\).</p>
+                    <ul>
+                    <li>Linja \(l\) går gjennom \(A\) og \(B\).</li>
+                    <li>Linja \(m\) går gjennom \(C\) og \(D\).</li>
+                    </ul>
+                    <p>Bestem en eksakt verdi for \(h\) slik at linjene skjærer hverandre.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(-\frac{56}{5}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5D4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Figuren viser ballbanen til en fotball når Ole Henrik tar et frispark, hvor han skrur ballen elegant opp i krysset.</p>
+                    <figure><img src="fotball.png" alt="fotball" style="width: 666px;"></figure>
+                    <div class="subtask"><strong>a)</strong> Bestem posisjonen etter 0 s og etter 1 s.</div>
+                    <div class="subtask"><strong>b)</strong> Bestem farten etter 0 s og etter 1 s.</div>
+                    <div class="subtask"><strong>c)</strong> Forklar at strekningen ballen tilbakelegger mellom 0 s og 1 s er</div>
+                    <div class="display-math">\[s = \int_0^1 \sqrt{400t^2 - 800t + 804} \,dt\]</div>
+                    <p>Grafikkfeltet viser grafen til \(y\) = \(\sqrt{400t^2 - 800t + 804}\).</p>
+                    <figure><img src="OleH.png" alt="OleH" style="width: 555px;"></figure>
+                    <div class="subtask"><strong>d)</strong> Omtrent hvor langt \(s\) beveger ballen seg mellom 0 s og 1 s?</div>
+                    <div class="subtask"><strong>e)</strong> Forklar at \(s\) &gt; \(|\vec{r}(1) - \vec{r}(0)|\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \((20, 10, 0)\) og \((0, 0, 2)\)  &emsp;  <strong>b)</strong> \(2\sqrt{201}\) m/s og \(2\sqrt{101}\) m/s</p>
+                            <p><strong>c)</strong> \(s\) = \(\int\) \(v(t)\) \(dt\), hvor \(v(t)\) = \(|l'(t)|\) (den deriverte av parameterfremstillingen) </p>
+                            <p><strong>d)</strong> ca. 22 m (arealet under grafen)</p>
+                            <p><strong>e)</strong> \(s\) er en bue, mens \(|\vec{r}(1)-\vec{r}(0)|\) er en rett linje, fra start til slutt.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5D5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En bil kjører opp en spiralformet vei inne i et parkeringshus. Etter \(t\) sekunder er posisjonen til bilen</p>
+                    <div class="display-math">\[\vec{r}(t) = \left[ 4\cos\left( \frac{1}{2}t \right), 4\sin\left( \frac{1}{2}t \right) + 2, \frac{t}{3} \right] \;\;\; , \;\;\; t \in [0, 8\pi]\]</div>
+                    <p>der bakkenivået er \(xy\)-planet i et koordinatsystem med meter som enhet langs aksene.</p>
+                    <div class="subtask"><strong>a)</strong> Omtrent hvor høyt over bakken er bilen etter 3,14 sekunder?</div>
+                    <div class="subtask"><strong>b)</strong> Vis at bilen kjører med konstant fart.</div>
+                    <div class="subtask"><strong>c)</strong> Gjør rimelige antagelser og bestem avstanden mellom etasjene i parkeringshuset.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> ca. \(z(3)\) = 1 meter  &emsp;  <strong>b)</strong> \(|\vec{r}&#x27;(t)|\) = \(\frac{\sqrt{13}}{3}\) = konstant.</p>
+                            <p><strong>c)</strong> en periode (4\(\pi\) <strong>s)</strong> mellom hver etasje gir ca. 4 meter</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5D6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Gitt punktene \(A(3, 0, 0)\), \(B(0, 4, 0)\) og \(C(0, 0, 1)\).</p>
+                    <div class="subtask"><strong>a)</strong> Bestem arealet av \(\Delta ABC\).</div>
+                    <p>Et punkt er gitt ved \(T\) = \((t, 4t^2, -3t)\).</p>
+                    <div class="subtask"><strong>b)</strong> Bestem et uttrykk for volumet \(V\) av pyramiden med \(ABC\) som grunnflate og \(T\) som toppunkt.</div>
+                    <div class="subtask"><strong>c)</strong> Bestem koordinatene til \(T\) når \(V\) = 0.</div>
+                    <p>Posisjonen til en partikkel er \(\vec{r}(t)\) = \(\left[t, 4t^2 , -3t \right]\) , \(t\) \(\geq\) 0.</p>
+                    <div class="subtask"><strong>d)</strong> Avgjør om partikkelen treffer \(\Delta ABC\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\frac{13}{2}\)  &emsp;  <strong>b)</strong> \(|2t^2\) \(-\) \(\frac{16}{3}t\) \(-\) \(2|\)  &emsp;  <strong>c)</strong> \(\left( -\frac{1}{3}, \frac{4}{9}, 1 \right)\) eller \((3, 36, -9)\)</p>
+                            <p><strong>d)</strong> Nei. Partikkelen skjærer planet i \((3,36,-9)\), som ligger utenfor trekanten \(ABC\).</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5D7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Et bord har en bordplate med en form som en trekant \(\Delta ABC\). Dersom vi tenker oss bordet</p>
+                    <p>plassert i et tredimensjonalt koordinatsystem der enhetene langs aksene er desimeter, vil</p>
+                    <p>hjørnene ha koordinatene \(A(0, 0, 0)\), \(B(2, 3, 0)\) og \(C(1, 4, 1)\).</p>
+                    <div class="subtask"><strong>a)</strong> Er noen av vinklene større enn 90\(^{\text{o}}\)?</div>
+                    <div class="subtask"><strong>b)</strong> Bestem arealet av bordplata.</div>
+                    <p>En plante på veggen har en gren som vokser slik at den følger en rett linje gjennom punktene</p>
+                    <p>\(D(3, 7, 3)\) og \(E(2, 3, 2)\).</p>
+                    <div class="subtask"><strong>c)</strong> Vis at grenen aldri vil treffe bordplata.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> ja, \(\angle B\)  &emsp;  <strong>b)</strong> \(\frac{\sqrt{38}}{2}\)</p>
+                            <p><strong>b)</strong> Hint: Tegn alle punktene i \(xy\)-planet og argumenter...</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5D8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Posisjonen til en partikkel er gitt ved</p>
+                    <div class="display-math">\[\vec{r}(t) = [3 \cos t, 5 \sin t, 4 \cos t] \;\; , \;\; t \in [0, 2\pi \rangle\]</div>
+                    <div class="subtask"><strong>a)</strong> Vis at partikkelen alltid er i samme avstand fra origo.</div>
+                    <div class="subtask"><strong>b)</strong> Når er partikkelen i \(xy\)-planet?</div>
+                    <div class="subtask"><strong>c)</strong> Vis at banefarten er konstant.</div>
+                    <div class="subtask"><strong>d)</strong> Når beveger partikkelen seg parallelt med \(xy\)-planet?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(|\vec{r}(t)|\) = 5  &emsp;  <strong>b)</strong> \(t\) = \(\frac{\pi}{2}\) og \(\frac{3\pi}{2}\)  &emsp; </p>
+                            <p><strong>c)</strong> \(|\vec{r}&#x27;(t)|\) = 5  &emsp;  <strong>d)</strong> \(t\) = 0 og \(\pi\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5D9">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En maur kryper på en donut. Posisjonen etter \(t\) sekunder er</p>
+                    <div class="display-math">\[\vec{r}(t) = \left[ 6 \cos\left( \frac{2\pi}{3}\cdot t \right) , 6 \sin\left( \frac{2\pi}{3}\cdot t \right) , 2 \cos\left( \frac{2\pi}{3}\cdot t \right) \right]\]</div>
+                    <p>Enhetene på aksene er cm.</p>
+                    <figure><img src="donutMaur.png" alt="donutMaur" style="width: 400px;"></figure>
+                    <div class="subtask"><strong>a)</strong> Hvor lang tid bruker mauren på et omløp?</div>
+                    <div class="subtask"><strong>b)</strong> Finn et uttrykk for banefarten til mauren.</div>
+                    <div class="subtask"><strong>c)</strong> Når er banefarten størst? Hvor stor er da banefarten?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 3 s  &emsp;  <strong>b)</strong> \(v(t)\) = \(4\pi\sqrt{1 + \frac{1}{9}\sin^2\left( \frac{2\pi}{3} \cdot t \right)}\)</p>
+                            <p><strong>c)</strong> \(t\) = \(\frac{3}{4}\) s og \(\frac{9}{4}\), farten er da \(\frac{4\pi\sqrt{10}}{3}\) cm/s</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5D10">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Posisjonen til en partikkel er gitt ved</p>
+                    <div class="display-math">\[\vec{r}(t) = [3\cos t, \;\; 3 \sin t, \;\; 2]\]</div>
+                    <p>hvor \(z\)-aksen viser høyde over bakken, og enhetene på aksene er meter og tiden måles i sekunder.</p>
+                    <div class="subtask"><strong>a)</strong> Forklar at partikkelen beveger seg i en sirkelbane.</div>
+                    <div class="subtask"><strong>b)</strong> Bestem radius og rundetid i sirkelbanen.</div>
+                    <p>En annen partikkel beveger seg i en sirkelbane 5 meter over bakken. Radius i sirkelbanen er 2 meter og rundetiden er 1,0 sekunder.</p>
+                    <div class="subtask"><strong>c)</strong> Bestem en mulig vektorfunksjon som beskriver bevegelsen.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> Definisjonen av sin og cos...,  &emsp;  <strong>b)</strong> radius er 3 m og rundetiden er 2\(\pi\) s</p>
+                            <p><strong>c)</strong> F.eks. \(\vec{r}(t)\) = \([2\cos\,2\pi\,t,\) \(2\sin\,2\pi\,t,\) \(5]\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5D11">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Et fly flyr gjennom en vertikal loop med radius 200 m.</p>
+                    <figure><img src="FlyLoopen.png" alt="FlyLoopen" style="width: 400px;"></figure>
+                    <p>Posisjonen til flyet \(t\) sekunder etter at det har begynt på loopen er</p>
+                    <div class="display-math">\[\vec{r}(t) = \left[ 200 \cos\left(0,25t - \frac{\pi}{2}\right) , \;\; 200 \sin\left(0,25t - \frac{\pi}{2}\right)  \right]\]</div>
+                    <p>Enhetene på aksene er meter og \(y\)-komponenten viser høyden over sentrum av sirkelen.</p>
+                    <div class="subtask"><strong>a)</strong> Hvor lang tid bruker flyet fra bunnen til toppen av loopen?</div>
+                    <div class="subtask"><strong>b)</strong> Vis at banefarten er konstant. Hvor stor er banefarten?</div>
+                    <div class="subtask"><strong>c)</strong> Vis at akselerasjonen og farten alltid står normalt på hverandre.</div>
+                    <p>I en fysikkbok står det at sammenhengen mellom akselerasjon \(a\) og fart \(v\) i en sirkelbane med radius \(r\) er gitt ved</p>
+                    <div class="display-math">\[a = \frac{v^2}{r}\]</div>
+                    <div class="subtask"><strong>d)</strong> Vis at formelen er riktig når
+                    <div class="display-math">\[\vec{r}(t) = \left[ 200 \cos\left(0,25t - \frac{\pi}{2}\right) , \;\; 200 \sin\left(0,25t - \frac{\pi}{2}\right)  \right]\]</div></div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 4\(\pi\) s \(\approx\) 12 s  &emsp;  <strong>b)</strong> 50 m/s  &emsp;  <strong>c)</strong> Hint: \(\vec{r}\) \(\cdot\) \(\vec{v}\) = 0  &emsp;  <strong>d)</strong> Hint: \(|\vec{r}&#x27;&#x27;(t)|\) = \(\frac{|\vec{r}&#x27;(t)|^2}{200}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section id="del-5">
+                <h2>Likningen for et plan</h2>
+
+                <article class="exercise" id="oppgave-5E1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Et plan \(\alpha\) inneholder \(A(1, 2, 3)\) og har normalvektor \(\vec{n}\) = [1, 1, 3].</p>
+                    <div class="subtask"><strong>a)</strong> Bestem likningen for planet \(\alpha\).</div>
+                    <div class="subtask"><strong>b)</strong> Bestem likningen for et plan \(\beta\) som er parallelt med \(\alpha\) og som går gjennom origo.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(x\) + \(y\) + 3\(z\) = 12  &emsp;  <strong>b)</strong> \(x\) + \(y\) + 3\(z\) = 0</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5E2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Vi har gitt tre punkter \(A(2, 1, 0)\), \(B(0, 1, -2)\) og \(C(-3, 2, 1)\).</p>
+                    <div class="subtask"><strong>a)</strong> Bestem \(\overrightarrow{AB}\) \(\cdot\) \(\overrightarrow{AC}\) og \(\overrightarrow{AB}\) \(\times\) \(\overrightarrow{AC}\)</div>
+                    <div class="subtask"><strong>b)</strong> Bestem likningen til planet \(\alpha\) som inneholder \(A\), \(B\) og \(C\).</div>
+                    <div class="subtask"><strong>c)</strong> Bestem skjæringen mellom koordinataksene og \(\alpha\).</div>
+                    <div class="subtask"><strong>d)</strong> Sett inn \(z\) = 0 og tegn \(\alpha\) i \(xy\)-planet.</div>
+                    <div class="subtask"><strong>e)</strong> Bestem en parameterfremstilling for skjæringen mellom \(\alpha\) og \(xy\)-planet.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 8 og \([2, 12, -2]\)  &emsp;  <strong>b)</strong> \(x\) + 6\(y\) - \(z\) = 8  &emsp;  <strong>c)</strong> \((8, 0, 0)\), \(\left( 0, \frac{4}{3}, 0 \right)\) og \((0, 0, -8)\)  &emsp;  <strong>d)</strong> ...</p>
+                            <p><strong>e)</strong> F.eks. \(\textit{l} = 
+                            \begin{cases}
+                            x=2 + 6t \\
+                            y=1 - t\\
+                            z=0
+                            \end{cases}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5E3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Et plan er gitt ved \(x + 2y - z = 2\).</p>
+                    <div class="subtask"><strong>a)</strong> Bestem skjæringen mellom koordinataksene og planet.</div>
+                    <div class="subtask"><strong>b)</strong> Ligger \(P(1, 2, 3)\) i planet?</div>
+                    <div class="subtask"><strong>c)</strong> Bestem \(k\) slik at \(Q(1, k, 0)\) ligger i planet.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \((2, 0, 0)\), \((0, 1, 0)\) og \((0, 0, -2)\)  &emsp;  <strong>b)</strong> ja  &emsp;  <strong>c)</strong> \(\frac{1}{2}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5E4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Et plan er gitt ved \(2x + 3y - z = 2\).</p>
+                    <div class="subtask"><strong>a)</strong> Bestem en normalvektor for planet.</div>
+                    <div class="subtask"><strong>b)</strong> Bestem en parameterfremstilling for en linje som står normalt på planet og går gjennom \(P(1, 2, 3)\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \([2, 3, -1]\)  &emsp;  <strong>b)</strong> \(\textit{l} = 
+                            \begin{cases}
+                            x=1 + 2t \\
+                            y=2 + 3t\\
+                            z=3 - t
+                            \end{cases}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5E5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Et plan går gjennom \(A(1, 2, 0)\), \(B(2, 2, 0)\) og \(C(1, 2, 3)\).</p>
+                    <div class="subtask"><strong>a)</strong> Bestem en likning for planet.</div>
+                    <div class="subtask"><strong>b)</strong> Tegn linja i \(xy\)-planet.</div>
+                    <div class="subtask"><strong>c)</strong> Bestem likninga for linja gjennom \(P(1, 2)\) og \(Q(2, 2)\).</div>
+                    <div class="subtask">Kommenter sammenhengen med resultatet i <strong>b)</strong>.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(y\) = 2  &emsp;  <strong>b)</strong> ...  &emsp;  <strong>c)</strong> Lik som linja i <strong>b)</strong>, siden \(A\) = \(P\) og \(B\) = \(Q\) i \(xy\)-planet.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5E6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Et plan er gitt ved \(x + 2y + 3z = 6\). En pyramide er avgrenset av planet, \(xy\)-planet, \(xz\)-planet og \(yz\)-planet.</p>
+                    <p>Bestem volumet av pyramiden.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>6</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5E7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Posisjonen til en partikkel er gitt ved</p>
+                    <div class="display-math">\[\vec{r}(t) = [\cos t, 2 \sin t , 2 - \cos t] \; , \;\; t \in [0 , 2\pi \rangle\]</div>
+                    <div class="subtask"><strong>a)</strong> Bestem banefarten til partikkelen når \(t = \pi\).</div>
+                    <p>Et plan \(\alpha\) er gitt ved</p>
+                    <div class="display-math">\[3x + y + 5z = d \; , \;\; d \in \mathbb{R}\]</div>
+                    <p>Det finnes verdier for \(d\) som gjør at posisjonskurven til partikkelen tangerer planet \(\alpha\).</p>
+                    <p>Hver av disse verdiene gir oss et punkt på kurven.</p>
+                    <div class="subtask"><strong>b)</strong> Forklar hvorfor 
+                    <div class="display-math">\[\vec{r}\,&#x27;(t) \perp [3, 1, 5]\]</div>
+                    når \(t\) svarer til et av tangeringspunktene.</div>
+                    <div class="subtask"><strong>c)</strong> Bestem koordinatene til tangeringspunktene.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 2  &emsp;  <strong>b)</strong> farten er vinkelrett på normalvektoren når farten er parallell med planet</p>
+                            <p><strong>c)</strong> \(\left( -\frac{\sqrt{2}}{2}, \sqrt{2}, 2+\frac{\sqrt{2}}{2} \right)\) og \(\left( \frac{\sqrt{2}}{2}, -\sqrt{2}, 2 - \frac{\sqrt{2}}{2} \right)\)</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section id="del-6">
+                <h2>Vinkler</h2>
+
+                <article class="exercise" id="oppgave-5F1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>To linjer \(l\) og \(m\) går begge gjennom \(P(1, 2, 3)\). Retningsvektoren til linja \(l\) er \(\vec{u}\) = [4, 2, 4] og retningsvektoren til linja \(m\) er \(\vec{v}\) = [0, 1, 1].</p>
+                    <p>Bestem vinkelen mellom linjene.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>45\(^{\text{o}}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5F2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Et plan \(\alpha\) og et plan \(\beta\) er gitt ved</p>
+                    <div class="display-math">\[\alpha : \; 2x + y + 2z = 3 \;\;\;\; \text{og} \;\;\;\; \beta : \; y + z = 2\]</div>
+                    <p>Bestem vinkelen mellom \(\alpha\) og \(\beta\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>45\(^{\text{o}}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5F3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En linje \(l\) og et plan \(\alpha\) er gitt ved</p>
+                    <div class="display-math">\[l: \; 
+                    \begin{cases}
+                    	x = 1\\
+                    	y = 2 + t\\
+                    	z = 3 + t
+                    \end{cases}
+                    \;\;\;\; \text{og} \;\;\;\; \alpha : \; 2x + y + 2z = 3\]</div>
+                    <p>Bestem vinkelen mellom \(l\) og \(\alpha\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>45\(^{\text{o}}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5F4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>To linjer \(l\) og \(m\) er gitt ved</p>
+                    <div class="display-math">\[l: \;
+                    \begin{cases}
+                    	x = 2 + t\\
+                    	y = 2t\\
+                    	z = 1 +2t
+                    \end{cases}
+                    \;\;\;\;\;,\;\;\;\;
+                    m: \;
+                    \begin{cases}
+                    	x = -3 + k\cdot t\\
+                    	y = 1\\
+                    	z = 1
+                    \end{cases}\]</div>
+                    <div class="subtask"><strong>a)</strong> Vis at vinkelen mellom \(l\) og \(m\) er uavhengig av verdien til \(k\).</div>
+                    <p>En tredje linje \(n\) er gitt ved</p>
+                    <div class="display-math">\[n: \;
+                    \begin{cases}
+                    	x = 2 + k \cdot t\\
+                    	y = 1 + t\\
+                    	z = 1
+                    \end{cases}\]</div>
+                    <div class="subtask"><strong>b)</strong> Bestem \(k\) slik at vinkelen mellom \(l\) og \(n\) blir 45\(^{\text{o}}\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \([1, 2, 2]\) \(\cdot\) \([k, 0, 0]\) = \(|[1, 2, 2]|\) \(\cdot\) \(|[k, 0, 0]|\) \(\cos\alpha\) \(\Rightarrow\) \(k\) = \(3k\) \(\cos\alpha\) (forkorte bort \(k\))</p>
+                            <p><strong>b)</strong> 1 eller \(\frac{1}{7}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5F5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En linje \(l\) er gitt ved</p>
+                    <div class="display-math">\[l: \;
+                    \begin{cases}
+                    	x = 1\\
+                    	y = 2 + k \cdot t\\
+                    	z = 3 + t
+                    \end{cases}\]</div>
+                    <p>Bestem \(k\) slik at vinkelen mellom \(l\) og</p>
+                    <div class="subtask"><strong>a)</strong> \(y\)-aksen blir 30\(^{\text{o}}\).</div>
+                    <div class="subtask">Hint: Retningen til \(y\)-aksen er \(\vec{e}_y\) = [0, 1, 0]</div>
+                    <div class="subtask"><strong>b)</strong> \(z\)-aksen blir 30\(^{\text{o}}\).</div>
+                    <div class="subtask"><strong>c)</strong> \(z\)-aksen blir 45\(^{\text{o}}\).</div>
+                    <div class="subtask"><strong>d)</strong> \(z\)-aksen blir 60\(^{\text{o}}\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\pm\sqrt{3}\)  &emsp;  <strong>b)</strong> \(\pm\frac{\sqrt{3}}{3}\)  &emsp;  <strong>c)</strong> \(\pm\)1  &emsp;  <strong>d)</strong> \(\pm\sqrt{3}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5F6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Tre punkter er gitt ved \(A(-1, 2, 3)\), \(B(2, 1, 2)\), \(C(1, 2, 2)\).</p>
+                    <p>En linje \(l\) går gjennom \(A\) og \(C\), og en linje \(m\) går gjennom origo og \(B\).</p>
+                    <p>Avgjør om \(l\) og \(m\) står normalt på hverandre.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>de står ikke normalt på hverandre</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5F7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Gitt tre punkter \(A(1, 1, 3)\), \(B(5, 3, 7)\) og \(C(1, 2, 4)\).</p>
+                    <p>En linje \(l\) går gjennom \(A\) og \(B\), og en linje \(m\) går gjennom \(A\) og \(C\).</p>
+                    <div class="subtask"><strong>a)</strong> Bestem vinkelen mellom \(l\) og \(m\).</div>
+                    <div class="subtask"><strong>b)</strong> Bestem en likning for et plan \(\alpha\) som inneholder begge linjene \(l\) og \(m\).</div>
+                    <div class="subtask"><strong>c)</strong> Bestem en likning for et plan \(\beta\) som inneholder \(l\) og står vinkelrett på \(\alpha\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 45\(^{\text{o}}\)  &emsp;  <strong>b)</strong> \(x\) + 2\(y\) \(-\) 2\(z\) + 3 = 0  &emsp;  <strong>c)</strong> 2\(x\) \(-\) 2\(y\) \(-\) \(z\) + 3 = 0</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5F8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Et plan \(\alpha\) går gjennom punktene \(A(1, 0, 0)\), \(B(0, 1, 0)\) og \(C(0, 0, k)\). Vinkelen mellom \(\alpha\) og \(xy\)-planet er 60\(^{\text{o}}\).</p>
+                    <p>Bestem \(k\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(\pm\frac{\sqrt{6}}{2}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section id="del-7">
+                <h2>Avstander</h2>
+
+                <article class="exercise" id="oppgave-5G1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <div class="subtask"><strong>a)</strong> Bestem avstanden fra \(P(1, 2, 3)\) til linja \(l\), gitt ved</div>
+                    <div class="display-math">\[\textit{l} : 
+                    \begin{cases}
+                    	x = 1 - 2t\\
+                    	y = 2 + 2t\\
+                    	z = 1 + t
+                    \end{cases}\]</div>
+                    <div class="subtask"><strong>b)</strong> Bestem avstanden fra \(P(1, 2, 3)\) til \(x+2y+3z=0\).</div>
+                    <div class="subtask"><strong>c)</strong> Bestem avstanden fra \(P(1, 2, 3)\) til \(2+2y+3z=x\).</div>
+                    <div class="subtask"><strong>d)</strong> Bestem avstanden fra origo til \(2y+z=2x-6\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\frac{4\sqrt{2}}{3}\)  &emsp;  <strong>b)</strong> \(\sqrt{14}\)  &emsp;  <strong>c)</strong> \(\sqrt{14}\)  &emsp;  <strong>d)</strong> 2</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5G2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem avstanden fra punktet \(P(4, 6, 1)\) til</p>
+                    <div class="subtask"><strong>a)</strong> planet \(2x + 2y + z = 2\).</div>
+                    <div class="subtask"><strong>b)</strong> \(xy\)-planet, \(xz\)-planet og til \(yz\)-planet.</div>
+                    <div class="subtask"><strong>c)</strong> \(x\)-aksen, \(y\)-aksen og til \(z\)-aksen.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\frac{19}{3}\)  &emsp;  <strong>b)</strong> 1, 6 og 4  &emsp;  <strong>c)</strong> \(\sqrt{37}\), \(\sqrt{17}\) og \(2\sqrt{13}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5G3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En linje \(l\) går gjennom \(P(4, 6, 1)\) og står normalt på planet \(2x + 2y + z = 3\).</p>
+                    <div class="subtask"><strong>a)</strong> Bestem en parameterfremstilling for linja \(l\).</div>
+                    <p>Linja \(l\) skjærer planet i et punkt \(Q\).</p>
+                    <div class="subtask"><strong>b)</strong> Bestem koordinatene til \(Q\).</div>
+                    <div class="subtask"><strong>c)</strong> Bestem \(|\overrightarrow{PQ}|\) på to ulike måter.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\textit{l} = 
+                            \begin{cases}
+                            x=4 + 2t \\
+                            y=6 + 2t\\
+                            z=1 + t
+                            \end{cases}\)  &emsp;  <strong>b)</strong> \((0, 2, -1)\)</p>
+                            <p><strong>c)</strong> 6 (to måter: direkte og avstand fra punkt til plan)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5G4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem avstanden fra origo til linja</p>
+                    <div class="display-math">\[l: \;
+                    \begin{cases}
+                    	x = 2 + 2t\\
+                    	y = 1 + t\\
+                    	z = 1 - 2t
+                    \end{cases}\]</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(\sqrt{5}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5G5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En trekant har hjørner \(A(2, 1, 1)\), \(B(4, 3, -1)\) og \(C(4, 6, 1)\).</p>
+                    <div class="subtask"><strong>a)</strong> Bruk \(\frac{1}{2}|\overrightarrow{AB} \times \overrightarrow{AC}|\) for å bestemme arealet av \(\Delta ABC\).</div>
+                    <div class="subtask"><strong>b)</strong> Forklar at arealet også er gitt ved</div>
+                    <div class="display-math">\[\text{Areal}_{\Delta ABC} = \frac{1}{2} |\overrightarrow{AB}| \cdot h\]</div>
+                    <div class="subtask">hvor \(h\) er avstanden fra \(C\) til linja gjennom \(AB\).</div>
+                    <div class="subtask"><strong>c)</strong> Bruk resultatene fra <strong>a)</strong> og <strong>b)</strong> til å forklare at</div>
+                    <div class="display-math">\[h = \frac{|\overrightarrow{AB} \times \overrightarrow{AC}|}{|\overrightarrow{AB}|}\]</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\sqrt{38}\)  &emsp;  <strong>b)</strong> \(\frac{gh}{2}\)  
+                                &emsp;  <strong>c)</strong> Arealet = \(\frac{|\overrightarrow{AB} \times \overrightarrow{AC} |}{2}\) = \(\frac{|\overrightarrow{AB}| \cdot h}{2}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5G6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En linje \(l\) er gitt ved</p>
+                    <div class="display-math">\[l: 
+                    \begin{cases}
+                    	x = 1 - 2t\\
+                    	y = 2 + 2t\\
+                    	z = 1 + t
+                    \end{cases}\]</div>
+                    <div class="subtask"><strong>a)</strong> Vis at normalvektoren til planet \(2x\) + \(y\) + \(2z\) = 1 er vinkelrett på retningsvektoren til linja.</div>
+                    <div class="subtask"><strong>b)</strong> Forklar at linja aldri skjærer \(2x + y + 2z = 1\).</div>
+                    <div class="subtask"><strong>c)</strong> Bestem avstanden mellom linja og \(2x + y + 2z = 1\).</div>
+                    <div class="subtask"><strong>d)</strong> Bestem skjæringspunktet \(P\) mellom linja og \(2x + y + z = 1\).</div>
+                    <div class="subtask"><strong>e)</strong> Bestem avstanden fra \(P\) til \(Q(1, 2, 1)\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \([-2, 2, 1]\cdot[2, 1, 2]\) = 0  &emsp;  <strong>b)</strong> parallell  &emsp;  <strong>c)</strong> \(\frac{5}{3}\)  &emsp;  <strong>d)</strong> \((-7, 10, 5)\)  &emsp;  <strong>e)</strong> 12</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5G7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Gitt to plan</p>
+                    <div class="display-math">\[\alpha: \;\; 6x - y + 4z = 20 \;\;\;\;,\;\;\;\; \beta: \;\; 6x - y + 4z = 5\]</div>
+                    <div class="subtask"><strong>a)</strong> Forklar at planene ikke skjærer hverandre.</div>
+                    <div class="subtask"><strong>b)</strong> Bestem avstanden mellom planene.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> de er parallelle (pga. normalvektorene...)  &emsp;  <strong>b)</strong> \(\frac{15}{\sqrt{53}}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section id="del-8">
+                <h2>Likningen for en kuleflate</h2>
+
+                <article class="exercise" id="oppgave-5H1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem likningen for en kuleflate</p>
+                    <div class="subtask"><strong>a)</strong> med sentrum \((1, 2, -3)\) og radius 3.</div>
+                    <div class="subtask"><strong>b)</strong> med sentrum \((0, 0, 0)\) og radius \(\sqrt{2}\).</div>
+                    <div class="subtask"><strong>c)</strong> med sentrum \((1, 2, -3)\) og \((3, 0, -2)\) på overflaten.</div>
+                    <div class="subtask"><strong>d)</strong> med \(AB\) som diameter, hvor \(A(1, 2, 0)\) og \(B(3, 0, 2)\).</div>
+                    <div class="subtask"><strong>e)</strong> med \(AB\) som diameter, hvor \(A(1, 2, 0)\) og \(B(2, 1, 3)\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \((x-1)^2\) + \((y-2)^2\) + \((z+3)^2\) = 9  &emsp;  <strong>b)</strong> \(x^2\) + \(y^2\) + \(z^2\) = 2</p>
+                            <p><strong>c)</strong> \((x-1)^2\) + \((y-2)^2\) + \((z+3)^2\) = 9   &emsp;  <strong>d)</strong> \((x-2)^2\) + \((y-1)^2\) + \((z-1)^2\) = 3</p>
+                            <p><strong>e)</strong> \(\left(x-\frac{3}{2}\right)^2\) + \(\left(y-\frac{3}{2}\right)^2\) + \(\left(z-\frac{3}{2}\right)^2\) = \(\frac{11}{4}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5H2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem sentrum og radius til kuleflata</p>
+                    <div class="subtask"><strong>a)</strong> \((x-1)^2 + y^2 + (z+3)^2 = 16\)</div>
+                    <div class="subtask"><strong>b)</strong> \((x+1)^2 + y^2 + (z-3)^2 = 8\)</div>
+                    <div class="subtask"><strong>c)</strong> \(x^2 - 2x + y^2 + 4y + z^2 + 6z + 5 = 0\)</div>
+                    <div class="subtask"><strong>d)</strong> \(x^2 - 2x + y^2 + 4y + z^2 + 6z = 11\)</div>
+                    <div class="subtask"><strong>e)</strong> \(x^2 + y^2 + z^2 = 9\)</div>
+                    <div class="subtask"><strong>f)</strong> \(x^2 + y^2 + 12y + z^2 + 6z = 36\)</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \((1, 0, -3)\) og 4  &emsp;  <strong>b)</strong> \((-1, 0, 3)\) og \(2\sqrt{2}\)  &emsp;  <strong>c)</strong> \((1, -2, -3)\) og 3</p>
+                            <p><strong>d)</strong> \((1, -2, -3)\) og 5  &emsp;  <strong>e)</strong> \((0, 0, 0)\) og 3  &emsp;  <strong>f)</strong> \((0, -6, -3)\) og 9</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5H3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En kuleflate med sentrum i \(S\) er gitt ved</p>
+                    <div class="display-math">\[(x-2)^2 + (y + 4)^2 + (z - 1)^2 = 7^2\]</div>
+                    <p>Tre punkter er gitt ved \(A(1, 2, 3)\), \(B(3, 2, 1)\) og \(C(2, 3, 2)\).</p>
+                    <div class="subtask"><strong>a)</strong> Bestem \(|\overrightarrow{AS}|\), \(|\overrightarrow{BS}|\) og \(|\overrightarrow{CS}|\).</div>
+                    <div class="subtask"><strong>b)</strong> Avgjør om \(A\), \(B\) og/eller \(C\) ligger innenfor kuleflata.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\sqrt{41}\), \(\sqrt{37}\) og \(\sqrt{50}\) = \(5\sqrt{2}\)  &emsp;  <strong>b)</strong> \(A\) og \(B\) er innenfor</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5H4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En kule K har radius 4 og sentrum i \(P(1, 2, 3)\), og en kule L har radius 3 og sentrum i \(Q(5, -1, 3)\).</p>
+                    <div class="subtask"><strong>a)</strong> Bestem avstanden mellom \(P\) og \(Q\).</div>
+                    <div class="subtask"><strong>b)</strong> Forklar at kuleflatene skjærer hverandre i en sirkel.</div>
+                    <div class="subtask"><strong>c)</strong> Bestem radien i skjæringssirkelen.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 5  &emsp;  <strong>b)</strong> to baller som presses mot hverandre...  &emsp;  <strong>c)</strong> \(\frac{12}{5}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5H5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Planet \(x\) + \(2y\) + \(2z\) = 14 skjærer kuleflata \((x-2)^2\) + \((y+1)^2\) + \((z-4)^2\) = 9. Skjæringskurven er en sirkel.</p>
+                    <figure><img src="plaskjæring.png" alt="plaskjæring" style="width: 666px;"></figure>
+                    <p>En trekant \(ABC\) har hjørner \(A\) i sentrum av kula, \(B\) på skjæringssirkelen og \(C\) i sentrum av skjæringssirkelen.</p>
+                    <div class="subtask"><strong>a)</strong> Forklar at \(AB\) = 3.</div>
+                    <div class="subtask"><strong>b)</strong> Forklar at 
+                    <div class="display-math">\[AC = \frac{|2 + 2\cdot (-1) + 2 \cdot 4 - 14|}{\sqrt{1^2 + 2^2 + 2^2}}\]</div>
+                    og regn ut denne avstanden.</div>
+                    <div class="subtask"><strong>c)</strong> Bestem radiusen i skjæringssirkelen.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> radien til kula  &emsp;  <strong>b)</strong> avstanden fra \(A\) til planet, 2  &emsp;  <strong>c)</strong> \(\sqrt{5}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5H6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En kuleflate er gitt ved</p>
+                    <div class="display-math">\[(x-2)^2 + (y-2)^2 + (z-1)^2 = 9\]</div>
+                    <p>Gitt tre plan:</p>
+                    <div class="display-math">\[\alpha : \, 2x + 2y + z = 18\;\;\;\;\;\; \beta : \, 2x + 2y + z = 6 \;\;\;\;\;\; \gamma : \, 2x + 2y + z = 20\]</div>
+                    <div class="subtask"><strong>a)</strong> Hvilket av planene tangerer kuleflata?</div>
+                    <div class="subtask"><strong>b)</strong> Hvilket plan skjærer kuleflata? Bestem radiusen til skjæringssirkelen.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\alpha\)  &emsp;  <strong>b)</strong> \(\beta\), \(\sqrt{8}\) = \(2\sqrt{2}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5H7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En kuleflate har sentrum i origo og radius 10.</p>
+                    <p>Et plan er gitt ved \(x + 2y - 2z + 18 = 0\).</p>
+                    <p>Bestem sentrum og radius i skjæringssirkelen.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Sentrum: \((-2, -4, 4)\) &emsp; Radius: 8</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5H8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En kuleflate har sentrum i (4, 3, \(-\)2).</p>
+                    <p>Kula tangerer planet \(2x\) + \(y\) \(-\) \(2z\) = 20.</p>
+                    <p>Bestem likningen til kula.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\((x - 4)^2\) + \((y-3)^2\) + \((z+2)^2\) = \(\frac{25}{9}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5H9">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Kuleflata K har sentrum i (2, 9, 2), og planet \(\alpha\) tangerer K i (0, 8, 4).</p>
+                    <div class="subtask"><strong>a)</strong> Bestem likningen for K og likningen for \(\alpha\).</div>
+                    <p>Et plan \(\beta\) er parallelt med \(\alpha\) og tangerer kula i et annet punkt.</p>
+                    <div class="subtask"><strong>b)</strong> Bestem likningen for \(\beta\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \((x - 2)^2\) + \((y-9)^2\) + \((z-2)^2\) = 9 og \(2x\) + \(y\) \(-\) \(2z\) = 0  &emsp;  <strong>b)</strong> \(2x\) + \(y\) \(-\) \(2z\) = 18</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5H10">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En linje \(l\) er gitt ved</p>
+                    <div class="display-math">\[\textit{l} = 
+                    \begin{cases}
+                    x=4 - 6t \\
+                    y=2 + 2t \\
+                    z=-1 + 3t
+                    \end{cases}\]</div>
+                    <p>Linja skjærer kula \((x-4)^2+(y-2)^2+(z+1)^2=49\) i to punkter \(A\) og \(B\).</p>
+                    <div class="subtask"><strong>a)</strong> Bestem koordinatene til \(A\) og \(B\).</div>
+                    <p>Et plan \(\alpha\) tangerer kula i \(A\) og et plan \(\beta\) tangerer kula i \(B\).</p>
+                    <div class="subtask"><strong>b)</strong> Bestem likningene for \(\alpha\) og \(\beta\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \((-2, 4, 2)\) og \((10, 0, -4)\)  &emsp;  <strong>b)</strong> \(6x\) \(-\) \(2y\) \(-\) \(3z\) + 26 = 0 og  \(6x\) \(-\) \(2y\) \(-\) \(3z\) = 72</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section class="print-answers" id="fasit">
+                <h2>Fasit</h2>
+            </section>
+        </main>
+        <script>
+            // Nummerer oppgavene og bygg utskriftsfasiten fra samme kilde.
+            // Kjøres ved innlasting, før MathJax behandler formlene.
+            const fasit = document.getElementById('fasit');
+            document.querySelectorAll('article.exercise').forEach((oppgave, index) => {
+                document.querySelectorAll('[data-oppgave-ref]').forEach(ref => {
+                    if ('oppgave-' + ref.dataset.oppgaveRef === oppgave.id) ref.textContent = index + 1;
+                });
+            });
+            document.querySelectorAll('article.exercise').forEach((oppgave, index) => {
+                const nummer = index + 1;
+                const overskrift = oppgave.querySelector('header h3');
+                if (overskrift) overskrift.textContent = `Oppgave ${nummer}`;
+                const svar = oppgave.querySelector('.screen-answer .answer');
+                const rad = document.createElement('div');
+                rad.className = 'print-answer';
+                const etikett = document.createElement('strong');
+                etikett.textContent = nummer;
+                const innhold = document.createElement('div');
+                if (svar) innhold.innerHTML = svar.innerHTML;
+                else innhold.textContent = 'Ingen fasit oppgitt.';
+                rad.append(etikett, innhold);
+                fasit.append(rad);
+            });
+        </script>
+    </body>
+</html>

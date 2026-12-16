@@ -1,0 +1,989 @@
+<!DOCTYPE html>
+<html lang="no">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Oppgaver – Integrasjon</title>
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" defer></script>
+        <link rel="stylesheet" href="styleOppgaver.css">
+    </head>
+    <body>
+        <nav class="side-menu" aria-label="Innholdsfortegnelse">
+            <a href="../index.html" class="back-link">👈 Tilbake til hovedsiden</a>
+            <a href="Teori.html" class="back-link">🧐 Til teorisiden</a>
+            <strong>Innhold</strong>
+            <a href="#del-1">Bestemt integral</a>
+            <a href="#del-2">Numerisk integrasjon</a>
+            <a href="#del-3">Bruk av bestemt integrasjon</a>
+            <a href="#del-4">Fundamentalteoremet</a>
+            <a href="#del-5">Integrasjonsmetoder</a>
+            <a href="#del-6">Omdreiningslegemer</a>
+        </nav>
+        <main>
+            <button class="print-button" onclick="window.print()">🖨️ Skriv til PDF</button>
+            <h1>Oppgaver – Integrasjon</h1>
+
+            <section id="del-1">
+                <h2>Bestemt integral</h2>
+
+                <article class="exercise" id="oppgave-2A1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="arealoppg.png" alt="arealoppg" style="width: 500px;"></figure>
+                    <div class="subtask"><strong>a)</strong> Bruk figuren til å bestemme tilnærmingsverdier for integralene</div>
+                    <div class="display-math">\[ \int_6^7 f(x) \,dx \;\;\;\;,\;\;\;\; \int_3^6 f(x) \,dx \;\;\;\;,\;\;\;\; \int_0^6 f(x) \,dx  \]</div>
+                    <div class="subtask"><strong>b)</strong> Bestem en tilnærmingsverdi (&quot;ca.-verdi&quot;) for det totale arealet mellom grafen til \(f\) og \(x\)-aksen fra \(x\) = 0 til \(x\) = 6.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 3,5  &emsp;  4,5  &emsp;  3  &emsp;   &emsp;  <strong>b)</strong> 6</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2A2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="BestemtAreal.png" alt="BestemtAreal" style="width: 500px;"></figure>
+                    <p>Bruk grafen til å bestemme integralet</p>
+                    <div class="display-math">\[ \int_2^7 f(x) \; dx \]</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>3,5</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2A3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>La \(f(x)\) være funksjonen fra <a href="#oppgave-2A2" data-oppgave-ref="oppgave 2">oppgave 2</a>, og la \(x\) \(\in\) [0, 9].</p>
+                    <div class="subtask"><strong>a)</strong> Bestem \(k\) slik at \(\int_3^k\) \(f(x)\) \(dx\) = 0.</div>
+                    <div class="subtask"><strong>b)</strong> Bestem \(k\) slik at \(\int_0^k\) \(f(x)\) \(dx\) blir størst mulig.</div>
+                    <div class="subtask"><strong>c)</strong> Bestem \(k\) slik at \(\int_3^k\) \(f(x)\) \(dx\) blir minst mulig.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 4 eller 6  &emsp;  <strong>b)</strong> 9  &emsp;  <strong>c)</strong> 5</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2A4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bruk grafen til å bestemme verdien av \(k\) slik at \(\int_1^k\) \(f(x)\) \(dx\) \(=\) \(0\).</p>
+                    <figure><img src="sinInt.png" alt="sinInt" style="width: 500px;"></figure>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>7</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2A5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>La \(f(x)\) være funksjonen fra <a href="#oppgave-2A4" data-oppgave-ref="oppgave 4">oppgave 4</a>, og la \(x\) \(\in\) [0, 7].</p>
+                    <div class="subtask"><strong>a)</strong> Forklar at likningen</div>
+                    <div class="display-math">\[ \int_1^x f(x) \; dx = 2 \]</div>
+                    <div class="subtask">har to løsninger. Bestem tilnærmingsverdier for løsningene.</div>
+                    <div class="subtask"><strong>b)</strong> Bestem en tilnærmingsverdi for \(x\) når</div>
+                    <div class="display-math">\[ \int_3^x f(x) \; dx = -1 \]</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> ca. 3,5 eller ca. 4,5  &emsp;  <strong>b)</strong> litt mer enn 6</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2A6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <div class="subtask"><strong>a)</strong> Forklar at \(\int_{-a}^{a}\) \(x^3\) \(dx\) = 0 for alle verdier av \(a\).</div>
+                    <div class="subtask"><strong>b)</strong> Hvilke verdier kan \(n\) ha hvis \(\int_{-1}^{1}\) \(x^n\) \(dx\) = 0?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> antisymmetri (*tegner graf*)  &emsp;  <strong>b)</strong> positive oddetall, pga. antisymmetri</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2A7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Grafikkfeltet nedenfor viser grafene til to halvsirkler.</p>
+                    <figure><img src="halvsirkler.png" alt="halvsirkler" style="width: 600px;"></figure>
+                    <p>Bestem hvert av integralene</p>
+                    <div class="display-math">\[ \int_1^5 f(x) \, dx \;\;\;\text{ og }\;\;\;\; \int_6^{10} g(x) \, dx \]</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(2\pi\) og \(8\) \(-\) \(2\pi\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2A8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Grafene til \(f\) og \(g\) er gitt i grafikkfeltet.</p>
+                    <figure><img src="arealoppg2.png" alt="arealoppg2" style="width: 555px;"></figure>
+                    <div class="subtask"><strong>a)</strong> Forklar at arealet av det skraverte området er</div>
+                    <div class="display-math">\[ \int_0^6 g(x) \,dx - \int_0^6 f(x) \, dx \]</div>
+                    <div class="subtask"><strong>b)</strong> Bestem en tilnærmingsverdi for arealet.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> *tegning av hvert av arealene*  &emsp;  <strong>b)</strong> ca. 23</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section id="del-2">
+                <h2>Numerisk integrasjon</h2>
+
+                <article class="exercise" id="oppgave-2B1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="IntegralRek.png" alt="IntegralRek" style="width: 500px;"></figure>
+                    <p>Hvor mange rektangler deler programkoden arealet opp i?</p>
+                    <pre class="codebox" style="background:#0f172a;color:#e5e7eb;padding:1em;border-radius:8px;white-space:pre-wrap;overflow-wrap:anywhere;"><code>def f(x):
+   return -x**2 + 8*x + 20 # Funksjonen som skal integreres
+
+S, x = 0, -1 # Startverdier
+dx = 0.0001 # Rektangelbredde
+while x &lt; 7:
+    S = S + f(x)*dx # Summen øker med arealet av et rektangel
+    x = x + dx  # x-verdien øker
+print(S) # Skriver ut summen (integralet)</code></pre>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>80 000</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2B2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Programkoden nedenfor skal bestemme en tilnærmingsverdi for integralet</p>
+                    <div class="display-math">\[ \int_0^3 \left( x + 1 \right) \; dx  \]</div>
+                    <div class="subtask"><strong>a)</strong> Hva skriver programkoden ut?</div>
+                    <div class="subtask"><strong>b)</strong> Hvordan kan vi justere koden for å gi en bedre verdi?</div>
+                    <div class="subtask">Omtrent hva skriver da programmet ut?</div>
+                    <pre class="codebox" style="background:#0f172a;color:#e5e7eb;padding:1em;border-radius:8px;white-space:pre-wrap;overflow-wrap:anywhere;"><code>def f(x):
+   return x + 1 
+
+S, x = 0, 0 
+dx = 1 
+while x &lt; 3:
+    S = S + f(x)*dx 
+    x = x + dx  
+print(S)</code></pre>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 6  &emsp;  <strong>b)</strong> dx = 0.00001 gir ca. 7,5</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2B3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <div class="subtask"><strong>a)</strong> Hva skriver programkoden ut?</div>
+                    <div class="subtask"><strong>b)</strong> Hva skriver programkoden ut hvis linje 5 endres til <strong>N = 1000</strong>?</div>
+                    <pre class="codebox" style="background:#0f172a;color:#e5e7eb;padding:1em;border-radius:8px;white-space:pre-wrap;overflow-wrap:anywhere;"><code>def f(x):
+   return x + 1
+
+a, b = 0, 2 # Start- og sluttverdi
+N = 2 # Antall rektangler
+dx = (b - a)/N # Rektangelbredde
+S = 0
+for n in range(0, N):
+    x = a + n*dx
+    S = S + f(x)*dx
+print(S)</code></pre>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 3  &emsp;  <strong>b)</strong> ca. 4</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2B4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="BestInt14.png" alt="BestInt14" style="width: 550px;"></figure>
+                    <div class="subtask"><strong>a)</strong> Forklar omtrent hva programkoden nedenfor skriver ut.</div>
+                    <div class="subtask"><strong>b)</strong> Forklar omtrent hva programkoden skriver ut hvis den nederste linja i for-løkka endres til <strong>S = S + abs(f(x))*dx</strong>.</div>
+                    <pre class="codebox" style="background:#0f172a;color:#e5e7eb;padding:1em;border-radius:8px;white-space:pre-wrap;overflow-wrap:anywhere;"><code>def f(x):
+   return -x**2/9 + 1 
+
+a, b = 0, 6 # Start- og sluttverdi
+N = 100 # Antall rektangler
+x = a
+dx = (b - a)/N # Rektangelbredde
+S = 0
+for n in range(0, N):
+    x = x + dx
+    S = S + f(x)*dx
+print(S)</code></pre>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> ca. \(-\)2  &emsp;  <strong>b)</strong> ca. 6</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section id="del-3">
+                <h2>Bruk av bestemt integrasjon</h2>
+
+                <article class="exercise" id="oppgave-2C1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Mia tjente 400 000 kr i år 2000 og har hatt en årlig lønnsvekst på 4,3 %.</p>
+                    <div class="subtask"><strong>a)</strong> Forklar at den samlede inntekten fra starten av 2000 til starten av 2010 er omtrent arealet av det skraverte området nedenfor.</div>
+                    <div class="subtask"><strong>b)</strong> Omtrent hvor mye tjente hun til sammen disse årene?</div>
+                    <figure><img src="årslønn.png" alt="årslønn" style="width: 550px;"></figure>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> ...  &emsp;  <strong>b)</strong> 5 millioner</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2C2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Grafen nedenfor viser at en ball som faller i 3 sekunder får en fart på 12,3 m/s.</p>
+                    <figure><img src="Fart.png" alt="Fart" style="width: 550px;"></figure>
+                    <div class="subtask"><strong>a)</strong> Omtrent hvor stor er akselerasjonen etter ett sekund?</div>
+                    <div class="subtask"><strong>b)</strong> Omtrent hvor stor er farten etter ett sekund?</div>
+                    <div class="subtask"><strong>c)</strong> Omtrent hvor langt har ballen falt på ett sekund?</div>
+                    <div class="subtask"><strong>d)</strong> Hva må stå på linje 7 og linje 8?</div>
+                    <pre class="codebox" style="background:#0f172a;color:#e5e7eb;padding:1em;border-radius:8px;white-space:pre-wrap;overflow-wrap:anywhere;"><code>def a(t):
+   return 9.81*2.71828**(-0.7*t) 
+
+s, v, t = 0, 0, 0
+dt = 0.0001 
+while t &lt; 2:
+    v =    
+    s = 
+    t = t + dt  
+print(&#x27;Ballen har falt&#x27;, s, &#x27;meter i løpet av 2 sekunder&#x27;)</code></pre>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> ca. 5 m/s\(^2\)  &emsp;  <strong>b)</strong> ca. 7 m/s  &emsp;  <strong>c)</strong> ca. 4 m  &emsp;  <strong>d)</strong> v = v + a(t)*dt og s = s + v*dt</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2C3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En stein kastes vertikalt oppover med en startfart 20 m/s. Grafen viser farten til steinen som funksjon av tid.</p>
+                    <figure><img src="Stein.png" alt="Stein" style="width: 550px;"></figure>
+                    <div class="subtask"><strong>a)</strong> Hvor høyt er steinen på sitt høyeste?</div>
+                    <div class="subtask"><strong>b)</strong> Når er steinen 15 meter over utgangspunktet?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 20 meter over utgangspunktet  &emsp;  <strong>b)</strong> 1 s og 3 s</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2C4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>I starten av 2018 slipper en bedrift ut CO\(_2\) med en hastighet på 20 000 kg per år. Bedriften blir pålagt å redusere utslippet med 8 % per år.</p>
+                    <div class="subtask"><strong>a)</strong> Forklar at det totale utslippet fra starten av 2018 til starten av 2028 både kan representeres ved arealene av rektanglene nedenfor, og ved arealet under grafen nedenfor.</div>
+                    <figure><img src="CO2.png" alt="CO2" style="width: 550px;"></figure>
+                    <p>Bedriften velger å redusere utslippet slik at det totale utslippet fra starten av 2018 til starten av 2028 blir arealet under grafen.</p>
+                    <div class="subtask"><strong>b)</strong> Bestem en tilnærmingsverdi for det totale utslippet.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> Rektangler: Reduksjon 1. januar hvert år.</p>
+                            <p>&emsp;  \(\) Under grafen: Kontinuerlig reduksjon gjennom årene.</p>
+                            <p><strong>b)</strong> litt over 100 000 kg</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2C5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Lars løper 60 meter på 8,93 sekunder. Grafen nedenfor viser sammenhengen mellom fart og tid.</p>
+                    <figure><img src="Strekning.png" alt="Strekning" style="width: 550px;"></figure>
+                    <div class="subtask"><strong>a)</strong> Omtrent hvor langt løper han det første sekundet?</div>
+                    <div class="subtask"><strong>b)</strong> Hvor lang tid vil han bruke på 100 meter?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> ca. 2 meter  &emsp;  <strong>b)</strong> 13,9 s (hvis han holder farten)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2C6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Hvis vi ser bort fra luftmotstand, er farten til en stein som slippes fra ro</p>
+                    <div class="display-math">\[ v(t) = 9\text{,}81 \cdot t \]</div>
+                    <p>hvor \(v\) måles i m/s og tiden \(t\) i sekunder.</p>
+                    <div class="subtask"><strong>a)</strong> Tegn grafen til \(v(t)\) for \(t \in [0, 10]\).</div>
+                    <div class="subtask"><strong>b)</strong> Bestem arealet under grafen i oppgave a). Gi en praktisk tolkning av svaret.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> ...  &emsp;  <strong>b)</strong> steinen faller 491 meter de 10 første sekundene</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section id="del-4">
+                <h2>Fundamentalteoremet</h2>
+
+                <article class="exercise" id="oppgave-2D1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Deriver funksjonene</p>
+                    <div class="math-grid">
+                        <div><strong>a)</strong> &ensp;  \(f(x) = 2x\)  &ensp;  &ensp;  &ensp;</div>
+                        <div><strong>b)</strong> &ensp;  \(f(x) = x^2\)  &ensp;  &ensp;  &ensp;</div>
+                        <div><strong>c)</strong> &ensp;  \(f(x) = x^3 + 2x^2 + 3x\)</div>
+                        <div><strong>d)</strong> &ensp;  \(f(x) = e^x\)  &ensp;  &ensp;  &ensp;</div>
+                        <div><strong>e)</strong> &ensp;  \(f(x) = e^{2x}\)  &ensp;  &ensp;  &ensp;</div>
+                        <div><strong>f)</strong> &ensp;  \(f(x) = e^{3x} + 3x\)</div>
+                        <div><strong>g)</strong> &ensp;  \(f(x) = \frac{1}{x}\)  &ensp;  &ensp;  &ensp;</div>
+                        <div><strong>h)</strong> &ensp;  \(f(x) = \ln x\)  &ensp;  &ensp;  &ensp;</div>
+                        <div><strong>i)</strong> &ensp;  \(f(x) = \ln (2x-3)\)</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 2   &emsp;  <strong>b)</strong> \(2x\)   &emsp;  <strong>c)</strong> \(3x^2 + 4x + 3\)</p>
+                            <p><strong>d)</strong> \(e^x\)   &emsp;  <strong>e)</strong> \(2e^{2x}\)    &emsp;  <strong>f)</strong> \(3e^{3x} + 3\)</p>
+                            <p><strong>g)</strong> \(-\frac{1}{x^2}\)   &emsp;  <strong>h)</strong> \(\frac{1}{x}\)   &emsp;  <strong>i)</strong> \(\frac{2}{2x-3}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2D2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem de ubestemte integralene.</p>
+                    <div class="math-grid">
+                        <div><strong>a)</strong> &ensp;  \(\int 2x \, dx\)  &ensp;  &ensp;  &ensp;</div>
+                        <div><strong>b)</strong> &ensp;  \(\int x^2 \, dx\)  &ensp;  &ensp;  &ensp;</div>
+                        <div><strong>c)</strong> &ensp;  \(\int \left( x^3 + 2x^2 + 3x \right) \, dx\)</div>
+                        <div><strong>d)</strong> &ensp;  \(\int e^x \; dx\)  &ensp;  &ensp;  &ensp;</div>
+                        <div><strong>e)</strong> &ensp;  \(\int e^{2x} \; dx\)  &ensp;  &ensp;  &ensp;</div>
+                        <div><strong>f)</strong> &ensp;  \(\int \left( e^{3x} + 3x \right) \, dx\)</div>
+                        <div><strong>g)</strong> &ensp;  \(\int \frac{1}{x} \, dx\)  &ensp;  &ensp;  &ensp;</div>
+                        <div><strong>h)</strong> &ensp;  \(\int \frac{1}{x^3}\, dx\)  &ensp;  &ensp;  &ensp;</div>
+                        <div><strong>i)</strong> &ensp;  \(\int \frac{1}{2x-3} \, dx\)</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(x^2 + C\)   &emsp;  <strong>b)</strong> \(\frac{x^3}{3} + C\)    &emsp;  <strong>c)</strong> \(\frac{x^4}{4} + \frac{2x^3}{3} + \frac{3x^2}{2} + C\)</p>
+                            <p><strong>d)</strong> \(e^x + C\)    &emsp;  <strong>e)</strong> \(\frac{e^{2x}}{2} + C\)    &emsp;  <strong>f)</strong> \(\frac{e^{3x}}{3} + \frac{3x^2}{2}+C\)</p>
+                            <p><strong>g)</strong> \(\ln x + C\)   &emsp;  <strong>h)</strong> \(-\frac{1}{2x^2}+C\)    &emsp;  <strong>i)</strong> \(\frac{\ln(2x-3)}{2}+C\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2D3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="arealoppg.png" alt="arealoppg" style="width: 500px;"></figure>
+                    <div class="subtask"><strong>a)</strong> Bestem en eksakt verdi for integralet \(\int_0^6\) \(f(x)\) \(dx\).</div>
+                    <div class="subtask"><strong>b)</strong> Bestem en eksakt verdi for arealet av området mellom grafen til \(f\) og \(x\)-aksen mellom \(x\) = 0 og \(x\) = 6.</div>
+                    <div class="subtask"><strong>c)</strong> Løs likningen</div>
+                    <div class="display-math">\[ \int_0^x f(x)\, dx = 0 \;\;\;,\text{ hvor }\;\; x &gt; 0 \]</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 2  &emsp;  <strong>b)</strong> 6  &emsp;  <strong>c)</strong> \(3\sqrt{3}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2D4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Grafene til \(f\) og \(g\) er gitt i grafikkfeltet.</p>
+                    <figure><img src="arealoppg2.png" alt="arealoppg2" style="width: 500px;"></figure>
+                    <p>Bestem en eksakt verdi for arealet av det skraverte området.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>25</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2D5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Grafene til \(F\) og \(f\) er gitt i grafikkfeltet.</p>
+                    <figure><img src="fundamental.png" alt="fundamental" style="width: 222px;"></figure>
+                    <p>Det er gitt at \(F&#x27;(x)\) = \(f(x)\).</p>
+                    <p>Bestem arealet av det markerte flatestykket.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(\int_1^4 f(x) dx\) = \(F(4)-F(1)\) = \(6-(-1)\) = 7</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2D6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="fundamental2.png" alt="fundamental2" style="width: 400px;"></figure>
+                    <p>Figuren viser grafen til en funksjon \(f(x)\).</p>
+                    <p>En annen funksjon \(g\) er gitt ved</p>
+                    <div class="display-math">\[ g(t) = \int_0^t f(x) \, dx \;\;\;, \text{ der } t \in [0, 9] \]</div>
+                    <div class="subtask"><strong>a)</strong> Bestem \(g(2)\).</div>
+                    <div class="subtask"><strong>b)</strong> Hva er den største verdien til \(g\)?</div>
+                    <div class="subtask"><strong>c)</strong> Bestem nullpunktet til \(g\).</div>
+                    <div class="subtask"><strong>d)</strong> Tegn en skisse av grafen til \(g\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 8  &emsp;  <strong>b)</strong> 10  &emsp;  <strong>c)</strong> 6  &emsp;  <strong>d)</strong> ...</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2D7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = x \cdot \sqrt{e^{x}} + 5 \]</div>
+                    <p>Funksjonen \(g\) er gitt ved</p>
+                    <div class="display-math">\[ g(x) = f&#x27;(x) \;\;\;,\;\;\; D_g = [0, \; \ln 4]\]</div>
+                    <p>Bestem integralet</p>
+                    <div class="display-math">\[ \int_0^{\ln 4} g(x) \, dx \]</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(f(\ln 4) - f(0)\) = \(2\ln 4\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2D8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Nedenfor har vi tegnet grafen til \(f(x)\).</p>
+                    <figure><img src="fundaEks.png" alt="fundaEks" style="width: 400px;"></figure>
+                    <p>Funksjonen \(g\) er gitt ved</p>
+                    <div class="display-math">\[ g(x) = f&#x27;(x) \;\;\;,\;\;\; D_g = [-1, \; 4]\]</div>
+                    <div class="subtask"><strong>a)</strong> Bruk grafen til å bestemme</div>
+                    <div class="display-math">\[ \int_{-1}^1 g(x) \, dx \]</div>
+                    <div class="subtask"><strong>b)</strong> Bruk grafen til å løse likningen</div>
+                    <div class="display-math">\[ \int_{-1}^x g(x) \, dx = 0 \]</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 4  &emsp;  <strong>b)</strong> 3</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2D9">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="arealDel.png" alt="arealDel" style="width: 500px;"></figure>
+                    <p>Rektangelet \(OABC\) har hjørnet \(O\) i origo, hjørnet \(A\) i nullpunktet til \(f\) og hjørnet \(C\) i skjæringen mellom \(y\)-aksen og \(f\).</p>
+                    <p>Vis at det skraverte området utgjør \(\frac{2}{3}\) av rektangelets areal.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(\frac{\int_0^a f(x) \, dx}{a \cdot f(0)}\) = ... = \(\frac{2}{3}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section id="del-5">
+                <h2>Integrasjonsmetoder</h2>
+
+                <article class="exercise" id="oppgave-2E1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bruk derivasjon for å vise at</p>
+                    <div class="math-grid">
+                        <div><strong>a)</strong> \(\int \ln x \, dx\) = \(x\ln x\) \(-\) \(x\) + \(C\)</div>
+                        <div><strong>b)</strong> \(\int 2xe^{x} \, dx\) = \(2xe^x\) \(-\) \(2e^x\) + \(C\)</div>
+                        <div><strong>c)</strong> \(\int 2xe^{x^2} \, dx\) = \(e^{x^2}\) + \(C\)</div>
+                        <div><strong>d)</strong> \(\int 6x(x^2 + 1)^2 \, dx\) = \((x^2 + 1)^3\) + \(C\)</div>
+                        <div><strong>e)</strong> \(\int \frac{1}{x + 3} \, dx\) = \(\ln(x + 3)\) + \(C\)</div>
+                        <div><strong>f)</strong> \(\int \frac{2x}{x^2 + 3} \, dx\) = \(\ln(x^2 + 3)\) + \(C\)</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> ...  &emsp;  <strong>b)</strong> ...  &emsp;  <strong>c)</strong> ...</p>
+                            <p><strong>d)</strong> ...  &emsp;  <strong>e)</strong> ...  &emsp;  <strong>f)</strong> ...</p>
+                            <p>(deriver høyre side og vis at det blir det som skal integreres)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2E2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Løs integralene med delvis integrasjon.</p>
+                    <div class="math-grid">
+                        <div><strong>a)</strong> \(\int xe^x \, dx\)</div>
+                        <div><strong>b)</strong> \(\int xe^{2x} \, dx\)</div>
+                        <div><strong>c)</strong> \(\int xe^{2x-1} \, dx\)</div>
+                        <div><strong>d)</strong> \(\int (x-2)e^x \, dx\)</div>
+                        <div><strong>e)</strong> \(\int e^{2x}(2-x) \, dx\)</div>
+                        <div><strong>f)</strong> \(\int 4xe^{-x} \, dx\)</div>
+                        <div><strong>g)</strong> \(\int x\ln x \, dx\)</div>
+                        <div><strong>h)</strong> \(\int 2\ln x \, dx\)</div>
+                        <div><strong>i)</strong> \(\int \ln x \, dx\)</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(xe^x-e^x+C\)  &emsp;  <strong>b)</strong> \(\frac{xe^{2x}}{2}-\frac{e^{2x}}{4}+C\)  &emsp;  <strong>c)</strong> \(\frac{xe^{2x-1}}{2}-\frac{e^{2x-1}}{4}+C\)</p>
+                            <p><strong>d)</strong> \(xe^x-3e^x+C\)  &emsp;  <strong>e)</strong> \(\frac{5e^{2x}}{4}-\frac{xe^{2x}}{2}+C\)  &emsp;  <strong>f)</strong> \(-4xe^{-x}-4e^{-x}+C\)</p>
+                            <p><strong>g)</strong> \(\frac{x^2\ln x}{2}-\frac{x^2}{4} + C\)  &emsp;  <strong>h)</strong> \(2x\ln x - 2x + C\)  &emsp;  <strong>i)</strong> \(x\ln x - x + C\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2E3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Løs integralene med variabelbytte.</p>
+                    <div class="math-grid">
+                        <div><strong>a)</strong> \(\int xe^{x^2} \, dx\)</div>
+                        <div><strong>b)</strong> \(\int xe^{x^2+1} \, dx\)</div>
+                        <div><strong>c)</strong> \(\int (x-1)e^{x^2-2x} \, dx\)</div>
+                        <div><strong>d)</strong> \(\int x(x^2 + 1)^{10} \, dx\)</div>
+                        <div><strong>e)</strong> \(\int \frac{2x}{x^2+1} \, dx\)</div>
+                        <div><strong>f)</strong> \(\int (x-1)(x^2-2x)^{10} \, dx\)</div>
+                        <div><strong>g)</strong> \(\int x\sqrt{x^2+1} \, dx\)</div>
+                        <div><strong>h)</strong> \(\int \frac{e^x}{e^x+1} \, dx\)</div>
+                        <div><strong>i)</strong> \(\int \frac{2x-2}{x^2-2x-3} \, dx\)</div>
+                    </div>
+                    <p>Hint til oppgave g): Kvadratrot er det samme som opphøyd i en halv.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\frac{e^{x^2}}{2} + C\)  &emsp;  <strong>b)</strong> \(\frac{e^{x^2+1}}{2}+ C\)  &emsp;  <strong>c)</strong> \(\frac{e^{x^2-2x}}{2}+C\)</p>
+                            <p><strong>d)</strong> \(\frac{(x^2+1)^{11}}{22}+C\)  &emsp;  <strong>e)</strong> \(\ln(x^2+1)+C\)  &emsp;  <strong>f)</strong> \(\frac{(x^2-2x)^{11}}{22}+C\)</p>
+                            <p><strong>g)</strong> \(\frac{\left(x^2+1\right)^{\frac{3}{2}}}{3}+C\)  &emsp;  <strong>h)</strong> \(\ln(e^x+1)+C\)  &emsp;  <strong>i)</strong> \(\ln(x^2-2x-3)+C\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2E4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Løs integralene med delbrøkoppspalting.</p>
+                    <div class="math-grid">
+                        <div><strong>a)</strong> \(\int \frac{2x-2}{x^2-2x-3} \, dx\)</div>
+                        <div><strong>b)</strong> \(\int \frac{1}{x^2-2x-3} \, dx\)</div>
+                        <div><strong>c)</strong> \(\int \frac{1}{x^2 + 3x} \, dx\)</div>
+                        <div><strong>d)</strong> \(\int \frac{1}{x^2 - 9} \, dx\)</div>
+                        <div><strong>e)</strong> \(\int \frac{2x}{x^2-1} \, dx\)</div>
+                        <div><strong>f)</strong> \(\int \frac{1}{x^2-1} \, dx\)</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\ln(x-3)+\ln(x+1)+C\)  &emsp;  <strong>b)</strong> \(\frac{\ln(x-3)-\ln(x+1)}{4}+C\)</p>
+                            <p><strong>c)</strong> \(-\frac{\ln(x+3)+\ln x}{3}+C\)  &emsp;  <strong>d)</strong> \(\frac{\ln(x-3)-\ln(x+3)}{6}+C\)</p>
+                            <p><strong>e)</strong> \(\ln(x-1)+\ln(x+1) + C\)  &emsp;  <strong>f)</strong> \(\frac{\ln(x-1)-\ln(x+1)}{2}+C\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2E5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Noen av integralene i oppgave <a href="#oppgave-2E4" data-oppgave-ref="2E4">2E4</a> kan løses med variabelbytte.</p>
+                    <p>Bestem hvilke dette er, og løs dem med variabelbytte.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\ln(x^2-2x-3)+C\) og <strong>e)</strong> \(\ln(x^2-1)+C\)</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section id="del-6">
+                <h2>Omdreiningslegemer</h2>
+
+                <article class="exercise" id="oppgave-2F1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Grafen til \(f(x)\) = \(\frac{x}{2}\) roteres \(\text{360}^{\text{o}}\) rundt \(x\)-aksen i intervallet \(x\) \(\in\) [0, 4].</p>
+                    <figure><img src="omdreiningRett.png" alt="omdreiningRett" style="width: 350px;"></figure>
+                    <div class="subtask"><strong>a)</strong> Bruk integrasjon for å bestemme volumet.</div>
+                    <div class="subtask"><strong>b)</strong> Bruk integrasjon for å bestemme overflatearealet.</div>
+                    <p>Formelen for volumet av en kjegle er \(V\) = \(\frac{G \cdot h}{3}\), hvor \(G\) er arealet av grunnflata og \(h\) er høyden.</p>
+                    <div class="subtask"><strong>c)</strong> Bruk formelen for \(V\) til å bestemme volumet.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\frac{16\pi}{3}\)  &emsp;  <strong>b)</strong> \(4\sqrt{5}\pi\)  &emsp;  <strong>c)</strong> \(\frac{16\pi}{3}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2F2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Grafen til \(f(x)\) = \(\frac{x}{2}\) + \(1\) roteres \(\text{360}^{\text{o}}\) rundt \(x\)-aksen i intervallet \(x\) \(\in\) [0, 2].</p>
+                    <figure><img src="omdreiningRett2.png" alt="omdreiningRett2" style="width: 350px;"></figure>
+                    <div class="subtask"><strong>a)</strong> Bruk integrasjon for å bestemme volumet.</div>
+                    <div class="subtask"><strong>b)</strong> Bruk integrasjon for å bestemme overflatearealet.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\frac{14\pi}{3}\)  &emsp;  <strong>b)</strong> \(3\sqrt{5}\pi\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2F3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Grafen til \(f(x)\) = \(\sqrt{9 + x}\) roteres \(\text{360}^{\text{o}}\) rundt \(x\)-aksen i intervallet \(x\) \(\in\) [0, 8].</p>
+                    <figure><img src="mumi.png" alt="mumi" style="width: 355px;"></figure>
+                    <p>Omdreiningslegemet som da fremkommer er volumet inni en mumikopp. Enhetene på aksene er cm.</p>
+                    <div class="subtask"><strong>a)</strong> Hvor mye te er det plass til i koppen?</div>
+                    <p>Volumet av materialet mumikoppen er laget av (uten hanken), er gitt ved</p>
+                    <div class="display-math">\[ V = \pi \left( \int_{-0,2}^8 \left( f(x) + 0,1 \right)^2 \,dx - \int_0^8 f(x)^2 \, dx \right) \]</div>
+                    <div class="subtask"><strong>b)</strong> Hvor tykke er veggene i mumikoppen?</div>
+                    <div class="subtask"><strong>c)</strong> Hvor tykk er bunnen i mumikoppen?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 104\(\pi\) cm\(^3\)  &emsp;  <strong>b)</strong> 1 mm  &emsp;  <strong>c)</strong> 2 mm</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2F4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En halvsirkel med sentrum i origo og radius \(r\), er gitt av</p>
+                    <div class="display-math">\[ f(x) = \sqrt{r^2 - x^2} \;\;\;,\;\;\; x \in [-r, r] \]</div>
+                    <p>Når grafen til \(f\) roteres \(\text{360}^{\text{o}}\) rundt \(x\)-aksen får vi en kule.</p>
+                    <p>Bruk integrasjon for å vise at</p>
+                    <div class="subtask"><strong>a)</strong> volumet til en kule er \(V\) = \(\frac{4\pi r^3}{3}\).</div>
+                    <div class="subtask"><strong>b)</strong> overflatearealet av en kule er \(A\) = \(4\pi r^2\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> ...  &emsp;  <strong>b)</strong> ...</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2F5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En rett linje går gjennom A(0, 0) og B(\(h\), \(r\)), hvor \(h\) &gt; 0 og \(r\) &gt; 0.</p>
+                    <div class="subtask"><strong>a)</strong> Bestem likningen for linja.</div>
+                    <div class="subtask"><strong>b)</strong> Bestem et uttrykk for arealet mellom linjestykket AB og \(x\)-aksen.</div>
+                    <p>Linjestykket AB roteres \(\text{360}^{\text{o}}\) rundt \(x\)-aksen.</p>
+                    <div class="subtask"><strong>c)</strong> Bestem et uttrykk for volumet av omdreiningslegemet.</div>
+                    <div class="subtask"><strong>d)</strong> Bestem et uttrykk for overflatearealet til omdreiningslegemet.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(y = \frac{r}{h}x\)  &emsp;  <strong>b)</strong> \(\frac{r \cdot h}{2}\)  &emsp;  <strong>c)</strong> \(\frac{h\cdot \pi \, r^2}{3}\)  &emsp;  <strong>d)</strong> \(\sqrt{h^2+r^2} \cdot \pi \, r\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2F6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Funksjonen \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = x + a \;\;\;,\;\;\; 0 \leq x \leq 2 \;\;\;,\;\;\; a &gt; 0 \]</div>
+                    <div class="subtask"><strong>a)</strong> Bestem \(a\) slik at arealet under grafen blir 3.</div>
+                    <p>Grafen til \(f\) dreies \(\text{360}^{\text{o}}\) rundt \(x\)-aksen.</p>
+                    <div class="subtask"><strong>b)</strong> Bestem \(a\) slik at volumet av omdreiningslegemet blir \(\frac{98\pi}{3}\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\frac{1}{2}\)  &emsp;  <strong>b)</strong> 3</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2F7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Funksjonen \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = \frac{1}{x} \;\;\;,\;\;\; 1 \leq x \leq k  \]</div>
+                    <p>Flatestykket \(F\) er området mellom \(f\) og \(x\)-aksen.</p>
+                    <div class="subtask"><strong>a)</strong> Bestem \(k\) slik at \(F\) = 2.</div>
+                    <p>\(F\) dreies \(\text{360}^{\text{o}}\) rundt \(x\)-aksen.</p>
+                    <div class="subtask"><strong>b)</strong> Bestem volumet av omdreiningslegemet når \(k\) = 4.</div>
+                    <div class="subtask"><strong>c)</strong> Bestem volumet av omdreiningslegemet når \(k\) \(\rightarrow\) \(\infty\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(e^2\)  &emsp;  <strong>b)</strong> \(\frac{3\pi}{4}\)  &emsp;  <strong>c)</strong> \(\pi\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2F8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Grafen til \(f(x)\) = \(\frac{x}{2}\) roteres \(\text{360}^{\text{o}}\) rundt \(x\)-aksen i intervallet \(x\) \(\in\) [0, 4].</p>
+                    <figure><img src="skiver.png" alt="skiver" style="width: 333px;"></figure>
+                    <p>For å bestemme en tilnærmingsverdi for volumet, uten å bruke formelen for volumet av omdreiningslegeme, kan vi bestemme volumet av diskene som er tegnet ovenfor.</p>
+                    <div class="subtask"><strong>a)</strong> Forklar at volumet av diskene er</div>
+                    <div class="display-math">\[ \pi \cdot f(0,5)^2 \cdot 0,5 + \pi \cdot f(1)^2 \cdot 0,5 + \pi \cdot f(1,5)^2 \cdot 0,5 + ... + \pi \cdot f(4)^2 \cdot 0,5 \]</div>
+                    <div class="subtask"><strong>b)</strong> Fullfør linje 10 i programmet nedenfor slik at det regner ut summen ovenfor.</div>
+                    <div class="subtask"><strong>c)</strong> Foreslå justeringer i programkoden slik at det skriver ut en mer nøyaktig verdi for volumet av omdreiningslegemet. Hva skriver da programmet ut?</div>
+                    <pre class="codebox" style="background:#0f172a;color:#e5e7eb;padding:1em;border-radius:8px;white-space:pre-wrap;overflow-wrap:anywhere;"><code>from math import pi
+
+def f(x):
+   return x/2 
+
+V, x = 0, 0
+dx = 0.5
+while x &lt; 4:
+    x = x + dx
+    V = V + ...
+print(V)</code></pre>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> Volumet til en skive er \(G \cdot h = \pi r^2 h\), hvor vi her har \(r=f(x)\) og \(h = dx\).</p>
+                            <p><strong>b)</strong> V = V + pi*f(x)**2*dx</p>
+                            <p><strong>c)</strong> dx = 0.000001  &emsp;  Programmet skriver da ut ca. 17 (\(\frac{16\pi}{3}\))</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section class="print-answers" id="fasit">
+                <h2>Fasit</h2>
+            </section>
+        </main>
+        <script>
+            // Nummerer oppgavene og bygg utskriftsfasiten fra samme kilde.
+            // Kjøres ved innlasting, før MathJax behandler formlene.
+            const fasit = document.getElementById('fasit');
+            document.querySelectorAll('article.exercise').forEach((oppgave, index) => {
+                document.querySelectorAll('[data-oppgave-ref]').forEach(ref => {
+                    if ('oppgave-' + ref.dataset.oppgaveRef === oppgave.id) ref.textContent = index + 1;
+                });
+            });
+            document.querySelectorAll('article.exercise').forEach((oppgave, index) => {
+                const nummer = index + 1;
+                const overskrift = oppgave.querySelector('header h3');
+                if (overskrift) overskrift.textContent = `Oppgave ${nummer}`;
+                const svar = oppgave.querySelector('.screen-answer .answer');
+                const rad = document.createElement('div');
+                rad.className = 'print-answer';
+                const etikett = document.createElement('strong');
+                etikett.textContent = nummer;
+                const innhold = document.createElement('div');
+                if (svar) innhold.innerHTML = svar.innerHTML;
+                else innhold.textContent = 'Ingen fasit oppgitt.';
+                rad.append(etikett, innhold);
+                fasit.append(rad);
+            });
+        </script>
+    </body>
+</html>

@@ -1,0 +1,1571 @@
+<!DOCTYPE html>
+<html lang="no">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Oppgaver – Følger og rekker</title>
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" defer></script>
+        <link rel="stylesheet" href="styleOppgaver.css">
+    </head>
+    <body>
+        <nav class="side-menu" aria-label="Innholdsfortegnelse">
+            <a href="../index.html" class="back-link">👈 Tilbake til hovedsiden</a>
+            <a href="Teori.html" class="back-link">🧐 Til teorisiden</a>
+            <strong>Innhold</strong>
+            <a href="#del-1">Følger og rekker</a>
+            <a href="#del-2">Bevis</a>
+            <a href="#del-3">Aritmetiske og geometriske rekker</a>
+            <a href="#del-4">Uendelige rekker</a>
+            <a href="#del-5">Praktiske anvendelser av rekker</a>
+        </nav>
+        <main>
+            <button class="print-button" onclick="window.print()">🖨️ Skriv til PDF</button>
+            <h1>Oppgaver – Følger og rekker</h1>
+
+            <section id="del-1">
+                <h2>Følger og rekker</h2>
+
+                <article class="exercise" id="oppgave-1A1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>I en følge er \(a_1\) = 2 og ledd \(n\) gitt ved \(a_n\) \(=\) \(2a_{n-1}-1\).</p>
+                    <div class="subtask"><strong>a)</strong> Bestem \(a_2\), \(a_3\), \(a_4\) og \(a_5\).</div>
+                    <div class="subtask"><strong>b)</strong> Bestem \(S_2\), \(S_3\), \(S_4\) og \(S_5\).</div>
+                    <p>Programmet skal skrive ut verdien av \(S_{100}\).</p>
+                    <pre class="codebox" style="background:#0f172a;color:#e5e7eb;padding:1em;border-radius:8px;white-space:pre-wrap;overflow-wrap:anywhere;"><code>a =   # Første ledd
+S = a # Startverdi for summen
+N = 100 # Antall ledd
+                    
+for n in range(2, N+1):
+    a = 
+    S = S + a  # Summen øker
+print(S)</code></pre>
+                    <div class="subtask"><strong>c)</strong> Hva må stå på linje 1 og på linje 6?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 3, 5, 9, 17  &emsp;  <strong>b)</strong> 5, 10, 19, 36  &emsp;  <strong>c)</strong> a = 2 og a = 2*a - 1</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1A2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Hva blir resultatet når programmet nedenfor blir kjørt?</p>
+                    <pre class="codebox" style="background:#0f172a;color:#e5e7eb;padding:1em;border-radius:8px;white-space:pre-wrap;overflow-wrap:anywhere;"><code>a = 2
+n = 5
+S = 0
+for i in range(1, n + 1):
+	print(a)    
+	S = S + a
+	a = a + (i + 2)
+print(S)</code></pre>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>2, 5, 9, 14, 20, 50</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1A3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem en rekursiv sammenheng mellom \(a_{n-1}\) og \(a_{n}\).</p>
+                    <div class="math-grid">
+                        <div><strong>a)</strong> &ensp;  2, 4, 6, 8, ...  &ensp;  &ensp;  &ensp; </div>
+                        <div><strong>b)</strong> &ensp;  1, 3, 5, 7, ...  &ensp;  &ensp;  &ensp; </div>
+                        <div><strong>c)</strong> &ensp;  1, 4, 9, 16, ...</div>
+                        <div><strong>d)</strong> &ensp;  -1, 1, -1, 1, ...  &ensp;  &ensp;  &ensp; </div>
+                        <div><strong>e)</strong> &ensp;  1, \(\dfrac{1}{2}\), \(\dfrac{1}{4}\), \(\dfrac{1}{8}\), ...  &ensp;  &ensp;  &ensp; </div>
+                        <div><strong>f)</strong> &ensp;  2, 5, 10, 17, ...</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(a_n = a_{n-1} + 2\)  &emsp;  <strong>b)</strong> \(a_n = a_{n-1} + 2\)  &emsp;  <strong>c)</strong> \(a_n = a_{n-1} + 2n - 1\)</p>
+                            <p><strong>d)</strong> \(a_n = a_{n-1} \cdot (-1)\)  &emsp;  <strong>e)</strong> \(a_n = a_{n-1}\cdot \frac{1}{2}\)  &emsp;  <strong>f)</strong> \(a_n = a_{n-1}  + 2n - 1\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1A4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem en eksplisitt formel for \(a_n\) i følgen.</p>
+                    <div class="math-grid">
+                        <div><strong>a)</strong> &ensp;  2, 4, 6, 8, ...  &ensp;  &ensp;  &ensp; </div>
+                        <div><strong>b)</strong> &ensp;  1, 3, 5, 7, ...  &ensp;  &ensp;  &ensp; </div>
+                        <div><strong>c)</strong> &ensp;  1, 4, 9, 16, ...</div>
+                        <div><strong>d)</strong> &ensp;  -1, 1, -1, 1, ...  &ensp;  &ensp;  &ensp; </div>
+                        <div><strong>e)</strong> &ensp;  1, \(\dfrac{1}{2}\), \(\dfrac{1}{4}\), \(\dfrac{1}{8}\), ...  &ensp;  &ensp;  &ensp; </div>
+                        <div><strong>f)</strong> &ensp;  2, 5, 10, 17, ...</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(a_n = 2n\)  &emsp;  <strong>b)</strong> \(a_n = 2n - 1\)  &emsp;  <strong>c)</strong> \(a_n = n^2\)</p>
+                            <p><strong>d)</strong> \(a_n = (-1)^n\)  &emsp;  <strong>e)</strong> \(a_n = \left( \frac{1}{2} \right)^{n-1}\)  &emsp;  <strong>f)</strong> \(a_n = n^2 + 1\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1A5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>I en følge er \(a_3 = 9\) og \(a_n = a_{n-1} + 2\).</p>
+                    <p>Bestem \(a_1\) og \(a_{100}\)</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>5 og 203</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1A6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>I en følge er \(a_3 = 1\) og \(a_n = 10 \cdot a_{n-1}\).</p>
+                    <p>Bestem \(a_1\) og \(a_{100}\)</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>0,01 og \(10^{97}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1A7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>I en følge er \(a_3 = 100\) og \(a_n = \left( a_{n-1} + 1 \right)^2\).</p>
+                    <p>Bestem \(a_1\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(2\) eller \(-4\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1A8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>Fibonacci-følgen</p>
+                    <div class="display-math">\[1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, ...\]</div>
+                    <p>er gitt ved at \(a_1\) \(=\) \(a_2\) \(=\) \(1\) og når \(n\) \(&gt;\) \(2\) er \(a_n\) \(=\) \(a_{n-2}\) \(+\) \(a_{n-1}\).</p>
+                    <div class="subtask"><strong>a)</strong> Bestem forholdene \(a_2/a_1\), \(a_3/a_2\), \(a_4/a_3\) og \(a_5/a_4\).</div>
+                    <div class="subtask"><strong>b)</strong> Forklar hvordan vi kan bruke programmering for å bestemme \(a_{100}/a_{99}\). Kan du si noe om omtrent hvor stort dette forholdet er, basert på det du regnet ut i oppgave a)?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 1, 2, \(1\text{,}5\), \(1\text{,}67\)</p>
+                            <p><strong>b)</strong> *programkode* Forholdet blir et tall mellom \(1\text{,}5\) og \(1\text{,}67\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1A9">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En tallfølge er gitt ved</p>
+                    <div class="display-math">\[a_{n+1} = 
+                         \begin{cases}
+                           \frac{a_n}{2} &amp;\quad\text{dersom $a_n$ er partall.}\\
+                           3\cdot a_n + 1 &amp;\quad\text{dersom $a_n$ er oddetall.} \\ 
+                         \end{cases}\]</div>
+                    <p>En påstand kalt <em>Collatz’ formodning</em> sier at uansett hvilket positive heltall vi velger for \(a_1\) vil vi ende i en &quot;loop&quot; hvor
+                        tallene 4, 2 og 1 gjentar seg selv (altså 4, 2, 1, 4, 2, 1, 4, 2, 1, ....) </p>
+                    <p>Forklar hvordan vi kan bruke programmering for å teste <em>Collatz’ formodning</em> for ulike, valgfrie verdier for \(a_1\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>*programkode* (bruk if-betingelse)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1A10">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med hjelpemidler</span>
+                    </header>
+
+                    <p>Ghassan undersøker hvor mange deler han maksimalt kan skjære opp en pizza i med \(n\) rette kutt.</p>
+                    <figure><img src="pizza.png" alt="pizza" style="width: 500px;"></figure>
+                    <p>\(a_n\) er antall deler pizzaen maksimalt kan være delt opp i med \(n\) rette kutt.</p>
+                    <div class="subtask"><strong>a)</strong> Bestem \(a_4\).</div>
+                    <div class="subtask"><strong>b)</strong> Forklar hvordan vi kan bruke programmering for å bestemme \(a_{100}\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 11  &emsp;  <strong>b)</strong> *programkode* \(a_n = a_{n-1} + n\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1A11">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Spillet «Hanois tårn» består av tre pinner og en mengde disker med ulik radius som skal tres på pinnene. Når spillet starter, skal alle diskene være plassert på samme pinne. 
+                        Ingen av diskene skal ha en større disk liggende oppå seg. Målet er å flytte alle diskene over på én av de to ledige pinnene. 
+                        Det er bare lov å flytte én disk om gangen. Diskene som ikke flyttes, må ligge på en pinne. Det er aldri lov å plassere en større disk oppå en mindre disk.</p>
+                    <p>Det minste antallet forflytninger du må gjøre for å flytte \(n\) disker er \(a_n\).</p>
+                    <figure><img src="Hanoi1.png" alt="Hanoi1" style="width: 700px;"></figure>
+                    <div class="subtask"><strong>a)</strong> Bestem \(a_3\).</div>
+                    <div class="subtask"><strong>b)</strong> Bestem en rekursiv sammenheng mellom \(a_n\) og \(a_{n-1}\).</div>
+                    <div class="subtask"><strong>c)</strong> Hvordan kan programmering brukes for å bestemme \(a_{100}\)?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 7  &emsp;  <strong>b)</strong> \(a_n = 2a_{n-1}\) + 1  &emsp;  <strong>c)</strong> *programkode*</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section id="del-2">
+                <h2>Bevis</h2>
+
+                <article class="exercise" id="oppgave-1B1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bevis at \(n^2\) er et oddetall dersom \(n\) er et oddetall.</p>
+                    <p>(Hint: Når \(n\) er et oddetall, så er \(n\) = \(2k\) + \(1\))</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\((2k+1)^2 = 4k^2 + 4k +1 = 2(2k^2 + 2k) + 1\)</p>
+                            <p>NB: På en prøve bør du ha med forklarende tekst i et bevis.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1B2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bevis at \(n\) er et oddetall dersom \(n^2\) er et oddetall.</p>
+                    <p>(Hint: Bruk kontrapositivt bevis)</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\((2k)^2 = 4k^2 = 2(2k^2)\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1B3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bevis at summen av to oddetall er et partall.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\((2n+1)+(2m+1) = 2(n+m+1)\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1B4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bevis at summen av et oddetall og et partall er et oddetall.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\((2n+1) + 2m = 2(n+m)+ 1\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1B5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bevis at produktet av et oddetall og et partall er et partall.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\((2n+1)\cdot 2m = 4nm+2m=2(2nm+m)\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1B6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bevis/forklar at \(n\) er delelig med 3 hvis \(n\) er delelig med 6.</p>
+                    <p>(&quot;Delelig på 3&quot; betyr at \(n\)/3 er et heltall)</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(n = 6k = 3\cdot 2k\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1B7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Mange dominobrikker står etter hverandre.</p>
+                    <figure><img src="dominoeffekt.png" alt="domino" style="width: 285px;"></figure>
+                    <p>Bruk prinsippet i induksjonsbevis til å forklare at alle brikkene faller dersom vi dytter den første brikka mot brikke nummer to.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Hvis den første brikka faller, faller den andre brikka.</p>
+                            <p>Hvis brikke \(k\) faller, faller brikke \(k+1\).</p>
+                            <p>Dermed faller alle brikkene.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1B8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bruk induksjonbevis for å vise at</p>
+                    <div class="display-math">\[1 + 2 + 3 + ... + n = \frac{n(1 + n)}{2}\]</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(1 = \frac{1\cdot (1 + 1)}{2}\)</p>
+                            <p>\(S_n + a_{n+1} = \frac{n(1+n)}{2} + n + 1 = ... = \frac{(n+1)(1+(n+1))}{2} = S_{n+1}\)</p>
+                            <p>NB: På prøver må du ha med forklarende tekst.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1B9">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bruk induksjonbevis for å vise at</p>
+                    <div class="display-math">\[1 + 3 + 5 + ... + (2n - 1) = n^2\]</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(1 = 1^2\)</p>
+                            <p>\(S_n + a_{n+1} = n^2 + (2(n+1) - 1) = (n+1)^2 = S_{n+1}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1B10">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bruk induksjonbevis for å vise at</p>
+                    <div class="display-math">\[1 + 4 + 9 + ... + n^2 = \frac{n(n+1)(2n+1)}{6}\]</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(1 = \frac{1(1+1)(2+1)}{6} = 1\)</p>
+                            <p>\(S_n + a_{n+1} = \frac{n(n+1)(2n+1)}{6} + (n+1)^2 = ... = \frac{(n+1)(n+1+1)(2(n+1)+1)}{6} = S_{n+1}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1B11">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bruk induksjonbevis for å vise at</p>
+                    <div class="display-math">\[3 + 7 + 11 + ... + (4n - 1) = n(2n + 1)\]</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(3 = 1 \cdot (2+1)\)</p>
+                            <p>\(S_n + a_{n+1} = n(2n + 1) + (4(n+1) - 1) = ... = (n+1)(2(n+1)+ 1) = S_{n+1}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1B12">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bruk induksjonbevis for å vise at</p>
+                    <div class="display-math">\[\frac{1}{1 \cdot 2} + \frac{1}{2 \cdot 3} + \frac{1}{3 \cdot 4} + \cdots + \frac{1}{n \cdot (n + 1)} = \frac{n}{n + 1}\]</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(\frac{1}{1 \cdot 2} = \frac{1}{1 + 1}\)</p>
+                            <p>\(S_{n} + a_{n+1} = \frac{n}{n+1} + \frac{1}{(n+1)(n+1+1)} = ... = \frac{n+1}{(n+1)+1} = S_{n+1}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1B13">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En rekke er gitt ved</p>
+                    <div class="display-math">\[S_n = \sum_{i = 0}^{n} 2^{i} = 1 + 2 + 2^2 + ... + 2^n\]</div>
+                    <div class="subtask"><strong>a)</strong> Bestem en formel for \(S_{n}\).</div>
+                    <div class="subtask"><strong>b)</strong> Bevis formelen din fra oppgave a).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(S_n = 2^{n+1}-1\)</p>
+                            <p><strong>b)</strong> \(2^0 = 2^{0+1} - 1\)</p>
+                            <p> &emsp;  \(S_n + a_{n+1} = 2^{n+1} - 1 + 2^{n+1} = ... = 2^{(n+1) + 1} - 1\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1B14">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>I en følge er \(a_1\) = \(1\) og \(a_n\) = \(a_{n-1}\) \(+\) \(2\).</p>
+                    <p>Bevis med induksjon at \(a_n\) = \(2n\) \(-\) \(1\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(a_1 = 2\cdot 1 - 1 = 1\)</p>
+                            <p>\(a_n = (2(n-1) - 1) + 2 = 2n - 2 - 1 + 2 = 2n - 1\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1B15">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>I en følge er \(a_1\) = \(1\) og \(a_n\) = \(a_{n-1}\) \(\cdot\) \(2\).</p>
+                    <p>Bevis med induksjon at \(a_n\) = \(2^{n-1}\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(a_1 = 2^{1-1} = 2^0 = 1\)</p>
+                            <p>\(a_{n} = 2^{(n-1)-1} \cdot 2 = ... = 2^{n-1}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1B16">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>I en følge er \(a_1\) = \(1\) og \(a_{n+1}\) = \(2a_{n}\) \(+\) \(1\).</p>
+                    <p>Bevis med induksjon at \(a_n\) = \(2^{n}\) \(-\) \(1\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(a_1 = 2^1 - 1 = 1\)</p>
+                            <p>\(a_{n+1} = 2(2^n - 1) + 1 = ... = 2^{n+1} - 1\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1B17">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bevis at \(n^2\) \(-\) \(n\) er delelig med 2.</p>
+                    <p>(&quot;Delelig på 2&quot; betyr at (\(n^2\) \(-\) \(n\))/2 er et heltall)</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Hvis \(n\) er partall: \((2k)^2 - 2k = 2(2k^2 - k)\)</p>
+                            <p>Hvis \(n\) er oddetall: \((2k-1)^2 - (2k-1) = ... = 2(2k^2 - 3k + 1)\)</p>
+                            <p>NB: Her finnes det et enklere bevis, nesten uten regning. Prøv å komme på hva det kan være 🙂 <br>
+                            (HINT: Skriv uttrykket som \(n(n-1)\) og forklar hvorfor dette er et partall...)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1B18">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Ghassan undersøker hvor mange deler han maksimalt kan skjære opp en pizza i med \(n\) rette kutt.</p>
+                    <figure><img src="pizza.png" alt="pizza" style="width: 380px;"></figure>
+                    <p>\(a_n\) er antall deler pizzaen maksimalt kan være delt opp i med \(n\) rette kutt.</p>
+                    <div class="subtask"><strong>a)</strong> Bestem en rekursiv sammenheng mellom \(a_{n-1}\) og \(a_n\).</div>
+                    <div class="subtask"><strong>b)</strong> Bestem en eksplisitt formel for \(a_n\).</div>
+                    <div class="subtask"><strong>c)</strong> Bruk induksjon for å vise at sammenhengen i oppgave <strong>a)</strong> og formelen i oppgave <strong>b)</strong> stemmer overens.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(a_n = a_{n-1} + n\)  &emsp;  <strong>b)</strong> \(a_n = \frac{n^2 + n + 2}{2}\)</p>
+                            <p> &emsp;  \(a_0 = \frac{0^2 + 0 + 2 }{2} = 1\)</p>
+                            <p> &emsp;  \(a_n = \frac{(n-1)^2 + (n-1) + 2}{2} + n = ... = \frac{n^2 + n + 2}{2}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section id="del-3">
+                <h2>Aritmetiske og geometriske rekker</h2>
+
+                <article class="exercise" id="oppgave-1C1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem en rekursiv sammenheng mellom \(a_n\) og \(a_{n+1}\), og avgjør om rekka er aritmetisk, geometrisk eller ingen av delene.</p>
+                    <div class="math-grid">
+                        <div><strong>a)</strong> 1 + 3 + 5 + 7 + ...</div>
+                        <div><strong>b)</strong> 1 + 3 + 9 + 27 + ...</div>
+                        <div><strong>c)</strong> 1 + 3 + 6 + 10 + ...</div>
+                        <div><strong>d)</strong> 1 \(-\) 1 + 1 \(-\) 1 + ...</div>
+                        <div><strong>e)</strong> 5 + 4 + 3 + 2 + ...</div>
+                        <div><strong>f)</strong> 10 + 9 + 7 + 4 + ...</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(a_{n+1} = a_n + 2\), rekka er aritmetisk</p>
+                            <p><strong>b)</strong> \(a_{n+1} = 3a_n\), rekka er geometrisk</p>
+                            <p><strong>c)</strong> \(a_{n+1} = a_n + n + 1\), rekka er verken aritmetisk eller geometrisk</p>
+                            <p><strong>d)</strong> \(a_{n+1} = -1 \cdot a_n\), rekka er geometrisk</p>
+                            <p><strong>e)</strong> \(a_{n+1} = a_n - 1\), rekka er aritmetisk</p>
+                            <p><strong>f)</strong> \(a_{n+1} = a_n - n\), rekka er verken aritmetisk eller geometrisk</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1C2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem \(a_{10}\) og \(S_{10}\) i en aritmetisk rekke når</p>
+                    <div class="math-grid">
+                        <div><strong>a)</strong> \(a_1\) = \(3\) og \(d\) = \(2\)</div>
+                        <div><strong>b)</strong> \(a_1\) = \(3\) og \(d\) = \(-1\)</div>
+                        <div><strong>c)</strong> \(a_1\) = \(10\) og \(d\) = \(3\)</div>
+                        <div><strong>d)</strong> \(a_2\) = \(3\) og \(d\) = \(2\)</div>
+                        <div><strong>e)</strong> \(a_1\) = \(3\) og \(S_3\) = \(15\)</div>
+                        <div><strong>f)</strong> \(S_3\) = \(21\) og \(S_4\) = \(36\)</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 21 og 120  &emsp;  <strong>b)</strong> -6 og -15  &emsp;  <strong>c)</strong> 37 og 235</p>
+                            <p><strong>d)</strong> 19 og 100  &emsp;  <strong>e)</strong> 21 og 120  &emsp;  <strong>f)</strong> 39 og 210</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1C3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem summen 1 + 2 + 3 + ... + 100.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>5050</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1C4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem summen 1 + 2 + 4 + 8 + 16 + ... + 1024.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>2047 (= \(2^{11} - 1\))</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1C5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Hva blir resultatet når programmet nedenfor blir kjørt?</p>
+                    <pre class="codebox" style="background:#0f172a;color:#e5e7eb;padding:1em;border-radius:8px;white-space:pre-wrap;overflow-wrap:anywhere;"><code>a = 2
+d = 3
+S = 0
+for i in range(1, 101):
+	print(a)    
+	S = S + a
+	a = a + d
+print(S)</code></pre>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>2, 5, 8, ..., 299, 15050</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1C6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Hva blir resultatet når programmet nedenfor blir kjørt?</p>
+                    <pre class="codebox" style="background:#0f172a;color:#e5e7eb;padding:1em;border-radius:8px;white-space:pre-wrap;overflow-wrap:anywhere;"><code>a = 3
+k = 2
+S = 0
+while a &lt; 100:
+	print(a)    
+	S = S + a
+ 	a = a * k
+print(S)</code></pre>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>3, 6, 12, 24, 48, 96, 189</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1C7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem summen av rekka 1 + 5 + 9 + ... + 157.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>3160</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1C8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem summen av rekka 7 + 11 + ... + 479 + 483.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>29400</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1C9">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <div class="display-math">\[S_n = 1 + 3 + 5 + 7 + ... + a_n\]</div>
+                    <p>Hvor mange ledd må rekka ha hvis \(S_n\) &gt; 400?</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>over 20</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1C10">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>I en aritmetisk rekke er \(a_1\) = 3, og summen av de første 5 leddene er 55.</p>
+                    <p>Hva er summen av de 10 første leddene?</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>210</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1C11">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>I en rekke \(a_1\) + \(a_2\) + \(a_3\) + ... + \(a_n\) er \(a_2\) = 8 og \(a_4\) = 2.</p>
+                    <div class="subtask"><strong>a)</strong> Bestem summen av de 6 første leddene i rekka dersom den er aritmetisk.</div>
+                    <div class="subtask"><strong>b)</strong> Bestem summen av de 6 første leddene i rekka dersom den er geometrisk.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 21  &emsp;  <strong>b)</strong> \(\frac{63}{2}\) eller \(-\frac{21}{2}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1C12">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En aritmetisk rekke \(a_1\) + \(a_2\) + \(a_3\) + ... + \(a_n\) har summen \(s_n\) = \(3n^2\) + \(4n\).</p>
+                    <p>Bestem \(a_3\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>19</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1C13">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En rekke \(a_1\) + \(a_2\) + \(a_3\) + ... + \(a_n\) har summen \(s_n\) = \(4\) \(-\) \(2\) \(\cdot\) \(\left( \frac{1}{2} \right)^n\).</p>
+                    <p>Bestem \(a_3\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(\frac{1}{4}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1C14">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>I en aritmetisk rekke er \(a_1\) + \(a_4\) + \(a_7\) = 114.</p>
+                    <p>Bestem \(a_4\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>38</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1C15">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>Simen holder på med et kunstprosjekt hvor han maler sirkler som vist nedenfor.</p>
+                    <figure><img src="kunst.png" alt="kunst" style="width: 650px;"></figure>
+                    <p>I hver figur er radien i den nye sirkelen 10 % mindre enn den nye sirkelen i figuren før.</p>
+                    <p>Arealet av den første blå sirkelen er 1,0 m\(^2\).</p>
+                    <p>Bestem summen av arealene av de synlige blå områdene i figur nummer 100.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>arealene reduseres med en faktor \(r^2 = 0\text{,}9^2 = 0\text{,}81\), som gir \(\frac{1 + 0\text{,}81^{100}}{1 + 0\text{,}81} \approx \frac{1}{1\text{,}81} \approx 0\text{,}55\)</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section id="del-4">
+                <h2>Uendelige rekker</h2>
+
+                <article class="exercise" id="oppgave-1D1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>I en uendelig geometrisk rekke er \(a_2\) = 8 og \(a_4\) = 2.</p>
+                    <p>Begrunn at rekka konvergerer, og bestem summen.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(k = \pm\frac{1}{2}\), mellom -1 og 1. \(S = 32\) eller \(-\frac{32}{3}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En uendelig geometrisk rekke er gitt ved \(7 + \frac{7}{2} + \frac{7}{4} + \cdots\)</p>
+                    <p>Begrunn at rekka konvergerer, og bestem summen.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(k = \frac{1}{2}\), mellom -1 og 1. \(S = 14\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>I en geometrisk rekke er \(a_3 = 1\) og \(a_6 = \frac{1}{27}\).</p>
+                    <p>Avgjør om den uendelige rekka \(a_1+a_2+a_3+...\) konvergerer.</p>
+                    <p>Bestem eventuelt summen av rekka.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(\frac{27}{2}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En uendelig geometrisk rekke konvergerer mot 6.</p>
+                    <p>Summen av de 3 første leddene er \(\frac{38}{9}\).</p>
+                    <p>Bestem \(a_4\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(\frac{16}{27}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Vis at tallet 0,75757575... kan skrives som en uendelig geometrisk rekke.</p>
+                    <p>Bruk dette til å vise at 1,75757575... = \(\frac{58}{33}\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(\sum_{n=1}^{\infty} \frac{75}{100^n} = \frac{25}{33}\), \(1 + \frac{25}{33} = \frac{58}{33}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem omtrent hvilket tall programmet nedenfor skriver ut.</p>
+                    <pre class="codebox" style="background:#0f172a;color:#e5e7eb;padding:1em;border-radius:8px;white-space:pre-wrap;overflow-wrap:anywhere;"><code>a = 8
+k = 0.25
+S = 0
+for i in range(1000):
+	S = S + a
+ 	a = a * k
+print(S)</code></pre>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>10,7</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>Forklar hva programmet skriver ut.</p>
+                    <pre class="codebox" style="background:#0f172a;color:#e5e7eb;padding:1em;border-radius:8px;white-space:pre-wrap;overflow-wrap:anywhere;"><code>a = 8
+k = a
+S = a
+while S > 7:
+	S = a / (1 - k)
+	k = k - 0.1
+print(S, k)</code></pre>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(S = 7\) og \(k= -\frac{1}{7}\), altså skriver det ut ca. 7 og 0,142857...</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <div class="display-math">\[1 - x + x^2 - x^3 + ...\]</div>
+                    <p>Bestem konvergensområdet og et uttrykk for summen av rekka.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(-1 &lt; x &lt; 1\) og \(S = \frac{1}{1+x}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D9">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <div class="display-math">\[1 - \frac{x}{2} + \frac{x^2}{4} - \frac{x^3}{8} + ...\]</div>
+                    <p>Bestem konvergensområdet og et uttrykk for summen av rekka.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(-2 &lt; x &lt; 2\) og \(S = \frac{2}{2+x}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D10">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <div class="display-math">\[1 + \frac{1}{x} + \frac{1}{x^2} + \frac{1}{x^3} + ...\]</div>
+                    <p>Bestem konvergensområdet og et uttrykk for summen av rekka.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(x &lt; -1\) eller \(x &gt; 1\), og \(S = \frac{x}{x-1}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D11">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <div class="display-math">\[1 + (1 - x) + (1 - x)^2 + (1 - x)^3 + ...\]</div>
+                    <div class="subtask"><strong>a)</strong> Bestem et uttrykk for summen \(s(x)\) av rekka.</div>
+                    <div class="subtask"><strong>b)</strong> Løs likningene \(s(x)\) = 2 og \(s(x)\) = \(\frac{1}{2}\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(S = \frac{1}{x}\), hvor \(x\in \langle 0, 2 \rangle \)  &emsp;  <strong>b)</strong> \(\frac{1}{2}\) og ingen løsning</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D12">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Lag en geometrisk rekke som har konvergensområde \(x\) \(\in\) \(\langle\)2, 4\(\rangle\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(2 &lt; x &lt; 4\) gir \(-1 &lt; x - 3 &lt; 1\), så f.eks. \(\sum_{k = 1}^{\infty} (x-3)^k\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D13">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem kvotienten \(k\) for en uendelig geometrisk rekke som konvergerer og som har \(a_1\) = 12 og sum = 18.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(\frac{1}{3}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D14">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <div class="display-math">\[1 + 2\ln(x) + 4\ln(x)^2 + 8\ln(x)^3 + ...\]</div>
+                    <p>Bestem konvergensområdet og et uttrykk for summen av rekka.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(\frac{1}{\sqrt{e}} &lt; x &lt; \sqrt{e}\) og \(S = \frac{1}{1 - 2\ln(x)}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D15">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <div class="subtask"><strong>a)</strong> Bestem summen av \(1\) + \(e^{-1}\) + \(e^{-2}\) + \(e^{-3}\) + ...</div>
+                    <div class="subtask"><strong>b)</strong> Bestem konvergensområdet til \(1\) + \(e^{-x}\) + \(e^{-2x}\) + \(e^{-3x}\) + ...</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\frac{e}{e-1}\)  &emsp;  <strong>b)</strong> \(x &gt; 0\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D16">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <div class="display-math">\[10^x + 100^{x} + 1000^{x} + ...\]</div>
+                    <div class="subtask"><strong>a)</strong> Bestem et uttrykk for summen av rekka.</div>
+                    <div class="subtask"><strong>b)</strong> Hva er den minste og største verdien summen kan bli?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\frac{10^x}{1 - 10^x}\)  &emsp;  <strong>b)</strong> minste: 0  &emsp;  største: \(\infty\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D17">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <div class="display-math">\[S(x) = 2 + \ln x + \frac{\left( \ln 	x \right)^2}{2} + \cdots\]</div>
+                    <p>For hvilke verdier av \(b\) har likningen \(S(x)\) = \(b\) løsninger?</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(b \in \langle 1 , \infty \rangle\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D18">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="sierTrekanter.png" alt="sierTrekanter" style="width: 380px;"></figure>
+                    <p>Sidekantene i trekanten i figur 1 har lengde 1.</p>
+                    <div class="subtask"><strong>a)</strong> Bestem totalt areal og omkrets til de svarte trekantene i figur 3.</div>
+                    <div class="subtask"><strong>b)</strong> Bestem totalt areal og omkrets til de svarte trekantene i figur \(n\).</div>
+                    <div class="subtask"><strong>c)</strong> Bestem det totale arealet og den totale omkretsen til de svarte trekantene i figur \(n\) når \(n\) \(\rightarrow\) \(\infty\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(\frac{9\sqrt{3}}{64}\) og \(\frac{27}{4}\)  &emsp;  <strong>b)</strong> \(\frac{\sqrt{3}}{4}\cdot \left( \frac{3}{4} \right)^{n-1}\) og \(3\left(\frac{3}{2}\right)^{n-1}\) &emsp;  <strong>c)</strong> 0 og \(\infty\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D19">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="2xunder.png" alt="2xunder" style="width: 500px;"></figure>
+                    <p>Under grafen til \(f(x)\) er det uendelig mange rektangler, slik figuren viser.</p>
+                    <p>Bestem det totale arealet av disse rektanglene.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>1</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D20">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En uendelig rekke er gitt ved</p>
+                    <div class="display-math">\[S(x) = 1 + x + x^2 + x^3 + \cdots\]</div>
+                    <div class="subtask"><strong>a)</strong> Vis at \(S(x)\) = \(\frac{1}{1 - x}\) når \(-\)1 &lt; \(x\) &lt; 1.</div>
+                    <div class="subtask"><strong>b)</strong> Vis ved hjelp av derivasjon at</div>
+                    <div class="display-math">\[1 + 2x + 3x^2 + \cdots = \frac{1}{(1 - x)^2}\]</div>
+                    <div class="subtask">når \(-\)1 &lt; \(x\) &lt; 1.</div>
+                    <div class="subtask"><strong>c)</strong> Bruk resultatet fra oppgave <strong>b)</strong> til å vise at</div>
+                    <div class="display-math">\[1 + \frac{2}{2^1} + \frac{3}{2^2} + \frac{4}{2^3} + \cdots = 4\]</div>
+                    <div class="subtask"><strong>d)</strong> Bruk induksjon for å vise at</div>
+                    <div class="display-math">\[1 + \frac{2}{2^1} + \frac{3}{2^2} + \frac{4}{2^3} + \cdots + \frac{n}{2^{n - 1}} = 4 - \frac{n+2}{2^{n-1}}\]</div>
+                    <div class="subtask"><strong>e)</strong> Bruk resultatet fra oppgave <strong>c)</strong> og <strong>d)</strong> for å bestemme</div>
+                    <div class="display-math">\[\lim_{x \rightarrow \infty} \frac{x+2}{2^{x-1}}\]</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> ...  &emsp;  <strong>b)</strong> ...  &emsp;  <strong>c)</strong> setter inn \(x = \frac{1}{2}\)  &emsp;  <strong>d)</strong> ...  &emsp;  <strong>e)</strong> 0</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D21">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En uendelig rekke er gitt ved</p>
+                    <div class="display-math">\[S(x) = 1 - x + x^2 - x^3 + \cdots\]</div>
+                    <div class="subtask"><strong>a)</strong> Vis at</div>
+                    <div class="display-math">\[S(x) = \frac{1}{x+1} \;\;, \;\; x \in \langle -1 ,\; 1 \rangle\]</div>
+                    <div class="subtask"><strong>b)</strong> Vis ved hjelp av derivasjon at</div>
+                    <div class="display-math">\[x - \frac{x^2}{2} + \frac{x^3}{3} - \frac{x^4}{4} + \cdots = \ln(x+1) + C\]</div>
+                    <div class="subtask">hvor \(C\) er et ukjent tall.</div>
+                    <div class="subtask"><strong>c)</strong> Forklar at \(C\) = 0 i uttrykket ovenfor.</div>
+                    <div class="subtask"><strong>d)</strong> Bestem summen av rekka</div>
+                    <div class="display-math">\[\frac{1}{2} - \frac{1}{2 \cdot 2^2} + \frac{1}{3\cdot 2^3} - \frac{1}{4 \cdot 2^4} + \cdots\]</div>
+                    <div class="subtask"><strong>e)</strong> Avgjør om rekka konvergerer: 1 \(-\) \(\frac{1}{2}\) + \(\frac{1}{3}\) \(-\) \(\frac{1}{4}\) + \(\cdots\)</div>
+                    <div class="subtask"><strong>f)</strong> Avgjør om rekka konvergerer: 1 + \(\frac{1}{2}\) + \(\frac{1}{3}\) + \(\frac{1}{4}\) + \(\cdots\)</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> ...  &emsp;  <strong>b)</strong> ...  &emsp;  <strong>c)</strong> setter inn \(x = 0\)  &emsp;  <strong>d)</strong> \(\ln \frac{3}{2}\)  &emsp;  <strong>e)</strong> ja, mot \(\ln 2\)  &emsp;  <strong>f)</strong> nei</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D22">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En uendelig rekke er gitt ved</p>
+                    <div class="display-math">\[S(x) = 1 + \frac{1}{x} + \frac{1}{x^2} + \frac{1}{x^3} + \cdots\]</div>
+                    <div class="subtask"><strong>a)</strong> Bestem definisjons- og verdimengden til \(S(x)\).</div>
+                    <div class="subtask"><strong>b)</strong> Bruk blant annet derivasjon for å bestemme summen av</div>
+                    <div class="display-math">\[\frac{1}{4} + \frac{2}{8} + \frac{3}{16} + \frac{4}{32} + \frac{5}{64} + \frac{6}{128} + \cdots\]</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(x &lt; -1\) eller \(x &gt; 1\), og \(S \in \langle \frac{1}{2}, 1 \rangle \cup \langle 1, \infty \rangle\)  &emsp;  <strong>b)</strong> 1</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D23">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Den største svarte sirkelen har radius lik 1, og den største hvite sirkelen har radius lik 0,9. Hver sirkel innover har radius som er 90 % av sirkelen på utsiden. Det er uendelig mange sirkler.</p>
+                    <figure><img src="sirkler.png" alt="sirkler" style="width: 190px;"></figure>
+                    <p>Bestem det totale arealet av det svarte området.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(\frac{100\pi}{181}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D24">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>I et kvadrat med side 1 er det innskrevet et annet kvadrat med hjørner midt på sidene i det første kvadratet. I det andre kvadratet er det innskrevet et tredje kvadrat med hjørner midt på sidene i det andre kvadratet. Slik fortsetter det i en uendelig prosess.</p>
+                    <figure><img src="Trekanter.png" alt="Trekanter" style="width: 380px;"></figure>
+                    <p>Vi lar \(A_1\), \(A_2\), \(A_3\), ... være en følge av arealer av rettvinklede trekanter. Disse danner en blå «spiral».</p>
+                    <p>Bestem summen av rekken \(A_1\) + \(A_2\) + \(A_3\) + ... på to måter:</p>
+                    <div class="subtask"><strong>a)</strong> ved hjelp av relevante formler</div>
+                    <div class="subtask"><strong>b)</strong> ved et geometrisk resonnement</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> og <strong>b)</strong> \(\frac{1}{4}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section id="del-5">
+                <h2>Praktiske anvendelser av rekker</h2>
+
+                <article class="exercise" id="oppgave-1E1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Tømmerstokker er stablet slik bildet viser. Det er 10 rader til sammen.</p>
+                    <figure><img src="tømmer.png" alt="tømmer" style="width: 190px;"></figure>
+                    <p>Hvor mange tømmerstokker er det til sammen?</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>55</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1E2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>En bedrift slipper ut 20 000 tonn CO\(_2\) i 2018. De har et mål om å redusere de årlige utslippene med 15 % hvert år fra og med 2019.</p>
+                    <figure><img src="co2.png" alt="co2" style="width: 266px;"></figure>
+                    <div class="subtask"><strong>a)</strong> Sett opp et geometrisk rekke du kan bruk til å bestemme hvor mye CO\(_2\) bedriften slipper ut til sammen i løpet av de ti årene 2018–2027.</div>
+                    <p>En annen bedrift slipper ut 30 000 tonn CO\(_2\) i 2018.</p>
+                    <div class="subtask"><strong>b)</strong> Hvor mange prosent må denne bedriften redusere utslippene med per år for at bedriftene til sammen skal slippe ut like mye i løpet av årene 2018–2027?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(20\,000 \left(1 + 0\text{,}85 + 0\text{,}85^2 + ... + 0\text{,}85^9  \right) = 107\,083\) tonn  &emsp;  <strong>b)</strong> 27 %</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1E3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med hjelpemidler</span>
+                    </header>
+
+                    <p>En bedrift slipper årlig ut 5000 kg av en gass. De får pålegg fra myndighetene om at de i løpet av 10 år må halvere de årlige utslippene. Bedriften vurderer to modeller for hvordan de kan gjennomføre dette.</p>
+                    <ul>
+                        <li><strong>Modell 1:</strong> De reduserer utslippet med et fast antall kg hvert år, slik at de det første året slipper ut 5000 kg, mens de det tiende året slipper ut 2500 kg.</li>
+                        <li><strong>Modell 2:</strong> De reduserer utslippet med en fast årlig prosent, slik at de det første året slipper ut 5000 kg, mens de det tiende året slipper ut 2500 kg.</li>
+                    </ul>
+                    <div class="subtask"><strong>a)</strong> Hvor mye slipper bedriften til sammen ut i løpet av disse 10 årene dersom de velger modell 1?</div>
+                    <div class="subtask"><strong>b)</strong> Hvor mye slipper bedriften til sammen ut i løpet av disse 10 årene dersom de velger modell 2?</div>
+                    <p>En annen bedrift slipper også årlig ut 5000 kg av denne gassen. De får beskjed av myndighetene om at de må redusere utslippet. Fra og med i år og så lenge bedriften eksisterer, får de ikke slippe ut mer enn til sammen 50 000 kg. Bedriften bestemmer seg for at de hvert år fremover vil redusere utslippet med en fast prosent \(p\).</p>
+                    <div class="subtask"><strong>c)</strong> Bestem den laveste verdien for \(p\) som gjør at de overholder myndighetenes krav.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 37 500 kg  &emsp;  <strong>b)</strong> 36 224 kg  &emsp;  <strong>c)</strong> 10 %</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1E4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med hjelpemidler</span>
+                    </header>
+
+                    <p>For fem år siden opprettet Rannveig en spareavtale. Hun satte hver måned inn 1000 kr på en konto med en fast månedlig rentefot på 0,25 prosent.</p>
+                    <div class="subtask"><strong>a)</strong> Hvor mye penger var det på kontoen like etter at beløp nummer 40 var satt inn?</div>
+                    <div class="subtask"><strong>b)</strong> Hvor lang tid tok det før det var 50 000 kr på kontoen?</div>
+                    <p>For fem år siden begynte også Iver å spare. Han satte hver måned inn 1000 kr i et aksjefond. Like etter at han hadde satt inn innskudd nummer 40, var verdien av hans andel i aksjefondet 50 000 kr.</p>
+                    <div class="subtask"><strong>c)</strong> Hva måtte den månedlige rentefoten ha vært dersom han skulle fått tilsvarende sum på en sparekonto med fast rente?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 42 013,20 kr  &emsp;  <strong>b)</strong> ca. 47 mnd.  &emsp;  <strong>c)</strong> 1,1 %</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1E5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med hjelpemidler</span>
+                    </header>
+
+                    <p>Nora blir 37 år i 2026 og vil begynne å spare til egen pensjon. Hun vil sette et fast beløp inn på en konto i banken 1. januar hvert år. Hun vil begynne sparingen 1. januar 2026 og holde på til og med januar 2055. Målet hennes er å ha 3 750 000 kroner i banken etter at rentene for 2055 er lagt til. Nora venter at den årlige rentesatsen på kontoen vil være 2,5 %.</p>
+                    <div class="subtask"><strong>a)</strong> Hvor stort beløp må Nora sette i banken hvert år for å nå målet?</div>
+                    <p>Nora har et huslån. Lånet har årlige terminer, og Nora betaler terminbeløpet i januar hvert år. I januar 2026 vil lånet være på 3 000 000 kroner. Nora vil betale ned lånet før det året hun fyller 70. Hun har regnet seg fram til at hun da årlig må betale 150 000 kroner fra og med januar 2026 til og med januar 2058.</p>
+                    <div class="subtask"><strong>b)</strong> Hvor høy har Nora regnet med at den årlige rentesatsen på lånet vil være?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 83 333 kr  &emsp;  <strong>b)</strong>  3,528 %</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1E6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med hjelpemidler</span>
+                    </header>
+
+                    <p>Svein jobber som lærer. I 2019 har han en årslønn på 478 400 kroner. <br>Han regner med å få en årlig lønnsøkning på 4,0 % per år i årene framover.</p>
+                    <div class="subtask"><strong>a)</strong> Vis at Sveins samlede inntekt i årene 2020–2029 da vil bli i overkant av 5,97 millioner kroner.</div>
+                    <p>Svein vurderer å videreutdanne seg i årene 2020 og 2021. Han vil da ikke ha noen inntekt disse to årene. Han regner så med å få en årslønn på 574 000 kroner i 2022 og en årlig lønnsøkning på 4,0 % hvert år etterpå.</p>
+                    <p>Selv om han vil få høyere årslønn dersom han tar videreutdanning, vil det ta noen år før den samlede inntekten i årene etter 2019 blir større enn om han ikke tar videreutdanning.</p>
+                    <div class="subtask"><strong>b)</strong> Bestem hvor lenge han må jobbe etter at han er ferdig med videreutdanningen, for at den samlede inntekten fra og med 2020 skal bli minst like stor som om han ikke tar videreutdanning.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(478400 \cdot 1\text{,}04\frac{1\text{,}04^{10}-1}{1\text{,}04-1}\) = 5973471  &emsp;  <strong>b)</strong> 20 år</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1E7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med hjelpemidler</span>
+                    </header>
+
+                    <p>I en by med 12 000 innbyggere sprer det seg en smittsom sykdom. Det viser seg at vekstfarten i antall smittede personer per uke til enhver tid er proporsjonal med antall personer som ennå ikke er smittet. Ved smitteutbruddet er én person smittet. Etter 10 uker er 4 000 personer smittet.</p>
+                    <p>Når er halvparten av innbyggerne smittet?</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>17 uker</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1E8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med hjelpemidler</span>
+                    </header>
+
+                    <p>Et firma skal sette opp en stolpe. Det gjør de ved å slå stolpen ned i jorda med en pælemaskin. Det første slaget slår stolpen 12 cm ned i jorda. De neste slagene fører stolpen videre nedover, men stadig kortere for hver gang. Det viser seg at lengden som stolpen blir slått ned i jorda, blir redusert med 6,0 % for hvert slag.</p>
+                    <div class="subtask"><strong>a)</strong> Hvor mange slag må de minst slå for å få stolpen mer enn 1,0 meter ned i jorda?</div>
+                    <div class="subtask"><strong>b)</strong> Kan firmaet klare å slå stolpen så mye som 2,2 meter ned i jorda med denne pælemaskinen?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 12  &emsp;  <strong>b)</strong> nei, maksimalt 2,0 meter</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1E9">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med hjelpemidler</span>
+                    </header>
+
+                    <p>Ved inngangen til 2015 var folketallet i Norge 5 200 000. I en modell for befolkningsveksten antar vi at</p>
+                    <ul>
+                        <li>netto innvandring per år vil være 44 000</li>
+                        <li>antall som blir født per år, vil være 1,1 % av folketallet</li>
+                        <li>antall som dør per år, vil være 0,8 % av folketallet</li>
+                    </ul>
+                    <p>Når vil folketallet passere 7 millioner ifølge denne modellen?</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>innen 2044 (i løpet av år 2043)</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section class="print-answers" id="fasit">
+                <h2>Fasit</h2>
+            </section>
+        </main>
+        <script>
+            // Nummerer oppgavene og bygg utskriftsfasiten fra samme kilde.
+            // Kjøres ved innlasting, før MathJax behandler formlene.
+            const fasit = document.getElementById('fasit');
+            document.querySelectorAll('article.exercise').forEach((oppgave, index) => {
+                document.querySelectorAll('[data-oppgave-ref]').forEach(ref => {
+                    if ('oppgave-' + ref.dataset.oppgaveRef === oppgave.id) ref.textContent = index + 1;
+                });
+            });
+            document.querySelectorAll('article.exercise').forEach((oppgave, index) => {
+                const nummer = index + 1;
+                const overskrift = oppgave.querySelector('header h3');
+                if (overskrift) overskrift.textContent = `Oppgave ${nummer}`;
+                const svar = oppgave.querySelector('.screen-answer .answer');
+                const rad = document.createElement('div');
+                rad.className = 'print-answer';
+                const etikett = document.createElement('strong');
+                etikett.textContent = nummer;
+                const innhold = document.createElement('div');
+                if (svar) innhold.innerHTML = svar.innerHTML;
+                else innhold.textContent = 'Ingen fasit oppgitt.';
+                rad.append(etikett, innhold);
+                fasit.append(rad);
+            });
+        </script>
+    </body>
+</html>
